@@ -78,9 +78,13 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 - [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
 - [ ] Confirm the web view caches proxied previews between launches
 - [ ] Open the last known shell straight away and check `describe` in the background, reloading only when Memories changed (last: the riskiest change)
-- [ ] Public TestFlight link (external testing group) and a "Join the beta" row in Settings, plus the link in the README and on the site
+- [x] Version 1.2; the App Store upload workflow takes the version from `config/project.yml` unless one is typed in
+- [ ] About a week of internal TestFlight testing (the maintainer only) before App Review
 
-### 1.3: Backup
+### 1.3: Backup and the public beta
+
+- [x] "Join the Beta" row in Settings (`Beta.joinURL`), hidden while the link is nil and in TestFlight builds
+- [ ] External testing group in TestFlight (its first build goes through Beta App Review), then its public link in `Beta.joinURL`, the README and on the site
 
 - [ ] Camera roll backup to Nextcloud in the background (background URLSession, `BGProcessingTask`), never overwriting, into the timeline folder
 - [ ] Share extension: "Upload to Nextcloud" from Photos and other apps

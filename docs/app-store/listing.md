@@ -79,6 +79,10 @@ nextcloud,memories,photos,gallery,self-hosted,photo backup,live photos,timeline,
 
 Cloudroll now runs on iPad and fills both screens on iPhone Duo. Alternate app icons work on iPad too. And if you're enjoying Cloudroll, there's a new Rate Cloudroll option in Settings.
 
+1.2 (draft):
+
+Cloudroll opens faster: it skips a server round trip on every launch and connects to Nextcloud while it gets ready. Thumbnails of photos on your iPhone load from the phone instead of waiting for iCloud.
+
 ## App Privacy
 
 - Data collection: **Data Not Collected**. Cloudroll talks only to servers the user adds; nothing reaches the developer.
