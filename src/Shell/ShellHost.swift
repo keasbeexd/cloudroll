@@ -37,7 +37,9 @@ final class ShellHost {
 
     /// Returns the source and, when the shell couldn't be used, why.
     func prepare(_ credential: Credential) async throws -> (source: MemoriesSource, notice: String?) {
+        var timer = StepTimer()
         let info = try await NextcloudAPI.describeMemories(credential)
+        timer.mark("describe")
         let direct = try info.entry(for: credential.server)
         guard let envelope = info.jsManifest else {
             await stop()
@@ -46,9 +48,17 @@ final class ShellHost {
 
         do {
             let assets = try SignedManifest.verify(envelope)
-            let scriptBase = try await NextcloudAPI.memoriesScriptBase(credential, page: direct)
-            let directory = try await AssetStore.appDefault().snapshot(for: assets, scriptBase: scriptBase)
-            let entry = try await start(credential, info: info, assets: directory)
+            // Fetching the token now opens the proxy's connection and Nextcloud session
+            // while the assets are checked, instead of when the page asks for it.
+            let proxy = try UpstreamProxy(credential: credential)
+            let token = PrefetchedToken(proxy: proxy, webRoot: info.webRoot)
+            let directory = try await AssetStore.appDefault().snapshot(for: assets) {
+                try await NextcloudAPI.memoriesScriptBase(credential, page: direct)
+            }
+            timer.mark("assets")
+            let entry = try await start(proxy: proxy, token: token, info: info, assets: directory)
+            timer.mark("local server")
+            DiagnosticsLog.record("timing", "Shell ready in \(timer.summary)")
             return (.shell(entry, webRoot: info.webRoot), nil)
         } catch let error as ManifestError {
             await stop()
@@ -73,13 +83,14 @@ final class ShellHost {
         await server.stop()
     }
 
-    private func start(_ credential: Credential, info: MemoriesInfo, assets: URL) async throws -> URL {
+    private func start(proxy: UpstreamProxy, token: PrefetchedToken, info: MemoriesInfo, assets: URL) async throws -> URL {
         let handler = LocalRequestHandler(
             authGuard: server.authGuard,
             assetDirectory: assets,
-            proxy: try UpstreamProxy(credential: credential),
+            proxy: proxy,
             shell: ShellConfig(info: info),
-            localOrigin: server.origin
+            localOrigin: server.origin,
+            prefetchedToken: token
         )
         // Restart so a different account or Memories version takes effect.
         await server.stop()
@@ -91,5 +102,42 @@ final class ShellHost {
             throw ProxyError(reason: "invalid local entry path \(entryPath)")
         }
         return entry
+    }
+}
+
+/// Durations of the steps of opening an account, for Diagnostics.
+struct StepTimer {
+    private let start = Date()
+    private var last = Date()
+    private var steps: [String] = []
+
+    mutating func mark(_ step: String) {
+        let now = Date()
+        steps.append("\(step) \(Self.milliseconds(now.timeIntervalSince(last)))")
+        last = now
+    }
+
+    /// e.g. "512 ms (describe 480 ms, assets 2 ms, local server 30 ms)".
+    var summary: String {
+        "\(Self.milliseconds(last.timeIntervalSince(start))) (\(steps.joined(separator: ", ")))"
+    }
+
+    static func milliseconds(_ interval: TimeInterval) -> String {
+        "\(Int((interval * 1000).rounded())) ms"
+    }
+}
+
+/// The request token for the first shell page, fetched while the app is still preparing.
+actor PrefetchedToken {
+    private var task: Task<String, Error>?
+
+    init(proxy: UpstreamProxy, webRoot: String) {
+        task = Task { try await proxy.requestToken(webRoot: webRoot) }
+    }
+
+    /// Hands the prefetch out once; later page loads fetch a fresh token.
+    func take() -> Task<String, Error>? {
+        defer { task = nil }
+        return task
     }
 }

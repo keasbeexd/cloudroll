@@ -26,6 +26,11 @@ jobs:
           fi
           xcodebuild -project Cloudroll.xcodeproj -scheme Cloudroll \
             -destination "id=$DEVICE_ID" test CODE_SIGNING_ALLOWED=NO
+      # The Screenshots scheme only runs by hand, so compile its tests here to catch breakage.
+      - name: Build the screenshot and layout tests
+        run: |
+          xcodebuild -project Cloudroll.xcodeproj -scheme Screenshots \
+            -destination 'generic/platform=iOS Simulator' build-for-testing CODE_SIGNING_ALLOWED=NO
       # Unsigned device build for sideloading with SideStore/AltStore, which
       # re-sign it with the user's own Apple ID. The run number makes each build
       # identifiable on the phone (Settings → General → iPhone Storage).

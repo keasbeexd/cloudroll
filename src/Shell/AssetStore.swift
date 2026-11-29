@@ -32,7 +32,9 @@ struct AssetStore {
     }
 
     /// Returns the directory holding every asset, downloading the snapshot if needed.
-    func snapshot(for assets: [WebAsset], scriptBase: URL) async throws -> URL {
+    /// `scriptBase` is only asked for when downloading: finding it loads the whole
+    /// Memories page, which isn't needed when the snapshot is already complete.
+    func snapshot(for assets: [WebAsset], scriptBase: () async throws -> URL) async throws -> URL {
         let id = Self.snapshotID(for: assets)
         let final = root.appending(path: id, directoryHint: .isDirectory)
         if FileManager.default.fileExists(atPath: final.appending(path: Self.completeMarker).path) {
@@ -43,7 +45,7 @@ struct AssetStore {
         try? FileManager.default.removeItem(at: staging)
         try FileManager.default.createDirectory(at: staging, withIntermediateDirectories: true)
 
-        try await download(assets, from: scriptBase, into: staging)
+        try await download(assets, from: try await scriptBase(), into: staging)
         try Data().write(to: staging.appending(path: Self.completeMarker))
         try? FileManager.default.removeItem(at: final)
         try FileManager.default.moveItem(at: staging, to: final)

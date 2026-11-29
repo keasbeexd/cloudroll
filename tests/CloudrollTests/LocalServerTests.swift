@@ -176,6 +176,28 @@ final class LocalServerTests: XCTestCase {
         XCTAssertEqual(StubUpstream.received.first?.headers["Authorization"], authorization)
     }
 
+    func testShellUsesPrefetchedTokenOnceThenFetchesAgain() async throws {
+        await server.stop()
+        let config = URLSessionConfiguration.ephemeral
+        config.protocolClasses = [StubUpstream.self]
+        let proxy = UpstreamProxy(origin: URL(string: "https://cloud.example.com")!, authorization: authorization, configuration: config)
+        let token = PrefetchedToken(proxy: proxy, webRoot: "")
+        let shell = ShellConfig(webRoot: "", user: "alice", stylesheets: [])
+        try await server.start(handler: LocalRequestHandler(
+            authGuard: server.authGuard, assetDirectory: assets, proxy: proxy, shell: shell,
+            localOrigin: server.origin, prefetchedToken: token
+        ))
+
+        for _ in 0..<2 {
+            let (data, _) = try await send("/index.php/apps/memories/", accept: "text/html")
+            XCTAssertTrue(String(decoding: data, as: UTF8.self).contains(#"data-requesttoken="tok123""#))
+        }
+        // One fetch for the prefetch, one for the second page load.
+        XCTAssertEqual(StubUpstream.received.map(\.url.path), ["/index.php/csrftoken", "/index.php/csrftoken"])
+        let again = await token.take()
+        XCTAssertNil(again)
+    }
+
     func testServesMemoriesChunksFromSnapshot() async throws {
         let (data, response) = try await send("/apps/memories/js/memories-main.js?v=abc")
 
