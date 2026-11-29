@@ -18,4 +18,4 @@ Date: 2026-11-23
 
 - The App Store needs 13-inch iPad screenshots for a universal app, and from April 2027 iPhone Duo screenshots for apps built with the iOS 27.1 SDK (outer display 1398 x 2034, inner 2007 x 2853). iPhone Duo screenshots before then add the "optimized for iPhone Duo" badge.
 - The `xcode-27` runner only installs the iOS 27.1 simulator for iPhone Duo, so unit tests run on iPhone Duo. The screenshot workflow stays on `macos-26` for its iPhone 17 Pro Max and iPad simulators.
-- Layout on iPad and iPhone Duo is checked by hand before release (glass bars, viewer, editor, settings sheets, split view sizes).
+- Before each release, the Screenshots workflow with suite `layout` (`LayoutTests`) captures the timeline, viewer, info and Settings in portrait and landscape. Split View and Stage Manager sizes and iPhone Duo's inner display are still checked by hand, since XCUITest on CI can't resize the window or open the Duo.

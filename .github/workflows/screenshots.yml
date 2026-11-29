@@ -1,6 +1,8 @@
 name: Screenshots
 
 # App Store screenshots (6.9" iPhone or 13" iPad, chosen when started) against the App Review demo account.
+# With suite "layout" it runs LayoutTests instead: portrait and landscape shots of the
+# timeline, viewer, info and Settings for checking the layout before a release.
 # Started by hand (Actions → Screenshots → Run workflow) or by pushing to the screenshots branch.
 # Needs three secrets: CLOUDROLL_DEMO_SERVER, CLOUDROLL_DEMO_LOGIN and
 # CLOUDROLL_DEMO_APP_PASSWORD (an app password for the demo user, revocable in its
@@ -19,6 +21,12 @@ on:
         default: macos-26
         type: choice
         options: [macos-26, xcode-27]
+      suite:
+        description: "screenshots (App Store set) or layout (portrait and landscape checks)"
+        required: true
+        default: screenshots
+        type: choice
+        options: [screenshots, layout]
   push:
     branches: [screenshots]
 
@@ -96,9 +104,11 @@ jobs:
           mkdir -p "$RUNNER_TEMP/shots"
           xcodebuild -project Cloudroll.xcodeproj -scheme Screenshots \
             -destination "id=$DEVICE_ID" -resultBundlePath "$RUNNER_TEMP/Screenshots.xcresult" \
+            -only-testing:"CloudrollScreenshots/$TEST_CLASS" \
             test CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= \
             SWIFT_ACTIVE_COMPILATION_CONDITIONS='DEBUG SCREENSHOTS'
         env:
+          TEST_CLASS: ${{ inputs.suite == 'layout' && 'LayoutTests' || 'ScreenshotTests' }}
           TEST_RUNNER_SCREENSHOT_DIR: ${{ runner.temp }}/shots
           TEST_RUNNER_CLOUDROLL_DEMO_SERVER: ${{ secrets.CLOUDROLL_DEMO_SERVER }}
           TEST_RUNNER_CLOUDROLL_DEMO_LOGIN: ${{ secrets.CLOUDROLL_DEMO_LOGIN }}

@@ -44,9 +44,9 @@ Released 2026-11-18: https://apps.apple.com/us/app/cloudroll-for-memories/id6834
 - [x] Upload with `.github/workflows/app-store-upload.yml` (needs four secrets, [0008](decisions/0008-testflight.md)); 1.0 goes straight to App Review, TestFlight starts with the next update
 - [x] Privacy manifest (`src/PrivacyInfo.xcprivacy`): no tracking, no data collected, reasons for UserDefaults and file attributes
 - [x] App Store listing draft, privacy label answers and review notes ([docs/app-store/listing.md](app-store/listing.md))
-- [ ] Register the bundle ID `io.github.keasbeexd.cloudroll` (reverse of keasbeexd.github.io, where the site lives; persisted identifiers such as the Keychain services and the PhotoKit edit format keep their `app.cloudroll` prefix)
-- [ ] Privacy policy (GitHub Pages) and privacy label ("Data not collected")
-- [ ] Screenshots generated in the simulator, store listing, a demo account for Apple's reviewers
+- [x] Register the bundle ID `io.github.keasbeexd.cloudroll` (reverse of keasbeexd.github.io, where the site lives; persisted identifiers such as the Keychain services and the PhotoKit edit format keep their `app.cloudroll` prefix)
+- [x] Privacy policy (https://keasbeexd.github.io/cloudroll/privacy/) and privacy label ("Data not collected")
+- [x] Screenshots generated in the simulator (`.github/workflows/screenshots.yml`), store listing, a demo account for Apple's reviewers
 - [x] Trademark: US CLOUDROLL (CITE, reg 5056909) is cancelled, but CITE's EU mark 014736896 (figurative, classes 9/35/42) is live until 2035, plus a Greek national mark. Checked on TMview 2026-11-10; decided to keep the name and launch everywhere. No Nextcloud or Memories logos in the listing or screenshots; "not affiliated" line in the listing and README
 
 ## Phase 4: Updates
@@ -57,16 +57,50 @@ Released 2026-11-18: https://apps.apple.com/us/app/cloudroll-for-memories/id6834
 - [x] iPhone Duo: built with the iOS 27.1 SDK so the app fills the inner display ([0009](decisions/0009-ipad-and-iphone-duo.md))
 - [x] Rating prompt and a Rate Cloudroll row in Settings ([0010](decisions/0010-review-prompt.md))
 - [x] iPad: Memories' desktop sidebar hidden under the native tabs and header, as on iPhone
-- [ ] Check the layout on iPad (portrait checked in the simulator; landscape, Split View, Stage Manager not yet) and iPhone Duo (closed checked in the simulator; open not yet)
+- [ ] Check the layout on iPad and iPhone Duo:
+  - [x] iPad portrait and iPhone Duo closed, in the simulator
+  - [ ] Portrait and landscape on iPad and iPhone: run the Screenshots workflow with suite `layout` (`LayoutTests`) and review the shots
+  - [ ] Split View and Stage Manager on iPad, iPhone Duo open: by hand on a device or a Mac's simulator; XCUITest on CI can't resize the window or open the Duo
 - [x] 13-inch iPad screenshots (required for a universal app) and iPhone Duo outer display screenshots (badge now, required from April 2027), from the Screenshots workflow; the Duo simulator can't be opened from CI, so there are no inner display shots
 - [x] Product page header asset (5244 x 2950) in the App Store "Header and Search Results" slot
 
-### 1.2
+### 1.2: Faster
 
+The first connection and thumbnails sometimes take a while. Measure first, then fix the slowest step.
+
+- [ ] Timing in Diagnostics: each step of opening an account (describe, script folder, assets, server start, request token, first page) and any proxied request slower than 500 ms
+- [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
+- [ ] Remember where the server publishes Memories' scripts per server and Memories version, instead of loading the whole Memories page on every launch
+- [ ] Fetch the request token while the assets are checked, and share one URLSession (one TLS connection) between `describe` and the proxy
+- [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today)
+- [ ] Phone thumbnails: `PHCachingImageManager`, fast delivery for small sizes, no iCloud download for a thumbnail, cache of encoded JPEGs
+- [ ] Confirm the web view caches proxied previews between launches
+- [ ] Open the last known shell straight away and check `describe` in the background, reloading only when Memories changed (last: the riskiest change)
 - [ ] Public TestFlight link (external testing group) and a "Join the beta" row in Settings, plus the link in the README and on the site
+
+### 1.3: Backup
+
+- [ ] Camera roll backup to Nextcloud in the background (background URLSession, `BGProcessingTask`), never overwriting, into the timeline folder
+- [ ] Share extension: "Upload to Nextcloud" from Photos and other apps
+
+### Translations
+
+Cloudroll's own text is English only, though the listing is in 174 countries and many Nextcloud users are in Germany and France. Memories' web interface is already translated by its own `memories-l10n.js`.
+
+- [ ] Move the app's text to a String Catalog (`Localizable.xcstrings`), with `InfoPlist.xcstrings` for the permission texts
+- [ ] Check that Memories' web interface follows the iPhone's language in the shell page
+- [ ] German and French first, then Spanish, Italian, Dutch; contributors through a translation platform (e.g. Weblate's free hosting for open source)
+- [ ] Translated App Store listing and screenshots for those languages
+
+### Widgets
+
+- [ ] Widget extension with an App Group shared with the app (the credential stays in a shared Keychain group)
+- [ ] "On this day" and random photo widgets, small to large, plus a Lock Screen size; tapping opens the photo in the viewer
+- [ ] Thumbnails cached on disk by the app for the widget, since a widget has little time and memory to fetch from Nextcloud
 
 ### Later
 
-- [ ] Home screen widgets ("On this day", random photo)
+- [ ] Mac (iPad app on Apple Silicon): check the layout, then allow it in App Store Connect
 - [ ] Offline albums served by the local server
 - [ ] Shortcuts and Siri actions
+- [ ] AirPlay and slideshows
