@@ -72,6 +72,11 @@ struct LocalRequestHandler: HTTPHandler {
     let shell: ShellConfig
     /// This server's own origin; Memories hands it back in download and share URLs.
     let localOrigin: URL
+    /// Started by `ShellHost` before the server, so the first page doesn't wait for it.
+    var prefetchedToken: PrefetchedToken? = nil
+
+    /// Proxied requests whose headers take longer than this are noted in Diagnostics.
+    static let slowRequest: TimeInterval = 0.5
 
     func handleRequest(_ request: HTTPRequest) async throws -> HTTPResponse {
         let cookies = request.headers.values(for: .cookie).joined(separator: "; ")
@@ -101,7 +106,12 @@ struct LocalRequestHandler: HTTPHandler {
             ) {
                 return HTTPResponse(statusCode: .ok, headers: [.contentType: "application/json"], body: Data("[]".utf8))
             }
+            let started = Date()
             let response = await forward(request)
+            let elapsed = Date().timeIntervalSince(started)
+            if elapsed >= Self.slowRequest {
+                DiagnosticsLog.record("timing", "\(request.method.rawValue) \(request.path) took \(StepTimer.milliseconds(elapsed)) to answer")
+            }
             if response.statusCode.code >= 400 {
                 DiagnosticsLog.record("proxy", "\(request.method.rawValue) \(request.path) -> \(response.statusCode.code)")
             }
@@ -111,9 +121,16 @@ struct LocalRequestHandler: HTTPHandler {
 
     private func serveShell() async -> HTTPResponse {
         let nonce = ShellPage.randomNonce()
+        let started = Date()
         let token: String?
         do {
-            token = try await proxy.requestToken(webRoot: shell.webRoot)
+            if let prefetched = await prefetchedToken?.take() {
+                token = try await prefetched.value
+                DiagnosticsLog.record("timing", "Shell page waited \(StepTimer.milliseconds(Date().timeIntervalSince(started))) for the prefetched request token")
+            } else {
+                token = try await proxy.requestToken(webRoot: shell.webRoot)
+                DiagnosticsLog.record("timing", "Shell page fetched a request token in \(StepTimer.milliseconds(Date().timeIntervalSince(started)))")
+            }
         } catch {
             // The page still renders from the snapshot; Memories fetches a token itself later.
             Self.log.notice("Shell rendered without a request token: \(error.localizedDescription, privacy: .public)")

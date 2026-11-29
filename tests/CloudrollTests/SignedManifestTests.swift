@@ -96,4 +96,25 @@ final class SignedManifestTests: XCTestCase {
         XCTAssertEqual(AssetStore.snapshotID(for: [a]), AssetStore.snapshotID(for: [a]))
         XCTAssertNotEqual(AssetStore.snapshotID(for: [a]), AssetStore.snapshotID(for: [b]))
     }
+
+    /// A complete snapshot is used as is, without loading the Memories page to find the scripts.
+    func testCompleteSnapshotSkipsScriptLookup() async throws {
+        let root = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+        defer { try? FileManager.default.removeItem(at: root) }
+        let asset = WebAsset(name: "a.js", href: "/a.js", sha256: String(repeating: "a", count: 64), length: 1)
+        let folder = root.appending(path: AssetStore.snapshotID(for: [asset]), directoryHint: .isDirectory)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        try Data().write(to: folder.appending(path: ".complete"))
+
+        let directory = try await AssetStore(root: root).snapshot(for: [asset]) {
+            XCTFail("The script folder was looked up for a complete snapshot")
+            throw MemoriesError.scriptsNotFound
+        }
+        XCTAssertEqual(directory.standardizedFileURL, folder.standardizedFileURL)
+    }
+
+    func testMillisecondsFormat() {
+        XCTAssertEqual(StepTimer.milliseconds(0.5124), "512 ms")
+        XCTAssertEqual(StepTimer.milliseconds(0), "0 ms")
+    }
 }

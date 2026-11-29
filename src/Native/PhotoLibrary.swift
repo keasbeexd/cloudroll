@@ -272,9 +272,32 @@ actor PhotoLibrary {
         return asset
     }
 
+    /// Encoded timeline thumbnails, so scrolling back doesn't render and encode them again.
+    /// Keyed by the photo's modification date too, so an edited photo gets a new one.
+    private static let previews: NSCache<NSString, NSData> = {
+        let cache = NSCache<NSString, NSData>()
+        cache.totalCostLimit = 40 * 1024 * 1024
+        return cache
+    }()
+
     func previewJPEG(fileID: Int, width: Int, height: Int) async throws -> Data {
         let asset = try asset(forFileID: fileID)
-        return try await Self.jpeg(of: asset, size: CGSize(width: max(width, 64), height: max(height, 64)), mode: .aspectFill)
+        let size = CGSize(width: max(width, 64), height: max(height, 64))
+        let modified = asset.modificationDate?.timeIntervalSince1970 ?? 0
+        let key = "\(asset.localIdentifier)|\(modified)|\(Int(size.width))x\(Int(size.height))" as NSString
+        if let cached = Self.previews.object(forKey: key) {
+            return cached as Data
+        }
+        // A thumbnail shouldn't wait for iCloud: PhotoKit usually has a small local
+        // version even when the original is in iCloud. Download only when it doesn't.
+        let data: Data
+        do {
+            data = try await Self.jpeg(of: asset, size: size, mode: .aspectFill, network: false)
+        } catch {
+            data = try await Self.jpeg(of: asset, size: size, mode: .aspectFill, network: true)
+        }
+        Self.previews.setObject(data as NSData, forKey: key, cost: data.count)
+        return data
     }
 
     func fullJPEG(auid: String, longEdge: Int?) async throws -> Data {
@@ -283,12 +306,12 @@ actor PhotoLibrary {
         return try await Self.jpeg(of: asset, size: size, mode: .aspectFit)
     }
 
-    /// iCloud originals are downloaded when needed.
-    private static func jpeg(of asset: PHAsset, size: CGSize, mode: PHImageContentMode) async throws -> Data {
+    /// iCloud originals are downloaded when needed, unless `network` is false.
+    private static func jpeg(of asset: PHAsset, size: CGSize, mode: PHImageContentMode, network: Bool = true) async throws -> Data {
         let options = PHImageRequestOptions()
         options.deliveryMode = .highQualityFormat
         options.resizeMode = .fast
-        options.isNetworkAccessAllowed = true
+        options.isNetworkAccessAllowed = network
         let image: UIImage = try await withCheckedThrowingContinuation { continuation in
             PHImageManager.default().requestImage(for: asset, targetSize: size, contentMode: mode, options: options) { image, info in
                 if let image {

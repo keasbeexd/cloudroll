@@ -60,7 +60,7 @@ Released 2026-11-18: https://apps.apple.com/us/app/cloudroll-for-memories/id6834
 - [ ] Check the layout on iPad and iPhone Duo:
   - [x] iPad portrait and iPhone Duo closed, in the simulator
   - [ ] Portrait and landscape on iPad and iPhone: run the Screenshots workflow with suite `layout` (`LayoutTests`) and review the shots
-  - [ ] Split View and Stage Manager on iPad, iPhone Duo open: by hand on a device or a Mac's simulator; XCUITest on CI can't resize the window or open the Duo
+  - [ ] Split View and Stage Manager on iPad, iPhone Duo open: XCUITest on CI can't resize the window or open the Duo, and there's no iPad, Duo or Mac to check by hand. Ask the 1.2 TestFlight testers with those devices instead
 - [x] 13-inch iPad screenshots (required for a universal app) and iPhone Duo outer display screenshots (badge now, required from April 2027), from the Screenshots workflow; the Duo simulator can't be opened from CI, so there are no inner display shots
 - [x] Product page header asset (5244 x 2950) in the App Store "Header and Search Results" slot
 
@@ -68,12 +68,14 @@ Released 2026-11-18: https://apps.apple.com/us/app/cloudroll-for-memories/id6834
 
 The first connection and thumbnails sometimes take a while. Measure first, then fix the slowest step.
 
-- [ ] Timing in Diagnostics: each step of opening an account (describe, script folder, assets, server start, request token, first page) and any proxied request slower than 500 ms
+- [x] Timing in Diagnostics: the steps of opening an account (describe, assets, local server), the shell page's wait for the request token, and any proxied request slower than 500 ms
 - [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
-- [ ] Remember where the server publishes Memories' scripts per server and Memories version, instead of loading the whole Memories page on every launch
-- [ ] Fetch the request token while the assets are checked, and share one URLSession (one TLS connection) between `describe` and the proxy
+- [x] Load the whole Memories page (to find where the scripts are) only when the assets need downloading, not on every launch
+- [x] Fetch the request token while the assets are checked, which also opens the proxy's connection and Nextcloud session early
+- [ ] Share one connection between `describe` and the proxy, if the timings show the second TLS handshake matters
 - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today)
-- [ ] Phone thumbnails: `PHCachingImageManager`, fast delivery for small sizes, no iCloud download for a thumbnail, cache of encoded JPEGs
+- [x] Phone thumbnails: no iCloud download unless PhotoKit has no local version, and a memory cache of encoded thumbnails
+- [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
 - [ ] Confirm the web view caches proxied previews between launches
 - [ ] Open the last known shell straight away and check `describe` in the background, reloading only when Memories changed (last: the riskiest change)
 - [ ] Public TestFlight link (external testing group) and a "Join the beta" row in Settings, plus the link in the README and on the site
