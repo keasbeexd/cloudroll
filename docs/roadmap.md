@@ -78,7 +78,7 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 - [x] Internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics; cut short to start the 1.3 beta sooner
 - [x] One connection for `describe`, the script lookup, the request token and the proxy (saves the second TLS handshake)
 - [x] A second TestFlight build with the translations and the shared connection
-- [ ] App Review, submitted by the App Store release workflow
+- [x] Submitted to App Review on 2026-11-30 by the App Store release workflow (build 202611300523)
 - [x] First timings (2026-11-30, Storage Share): describe 1035 ms, request token 416 ms more, days 515 ms, thumbnail batches 550 to 650 ms, assets and local server 12 ms. The server's own response time dominates
 
 #### Translations
@@ -95,6 +95,8 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [ ] Localized screenshots (English ones are shown for now)
 
 ### 1.3: Faster on slow servers
+
+- [x] Version 1.3; TestFlight builds from here go to the beta group
 
 - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today); the 1.2 timings measure headers only, so check body time first
 - [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
