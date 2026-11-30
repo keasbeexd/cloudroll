@@ -14,7 +14,9 @@ struct UpstreamProxy: Sendable {
     /// Scheme, host and port of the Nextcloud server; local paths map onto it unchanged.
     let origin: URL
     let authorization: String
-    private let session: URLSession
+    /// Also used for `describe` and the script lookup before the shell starts, so the
+    /// shell's own requests reuse that connection instead of opening a second one.
+    let session: URLSession
 
     /// `configuration` is replaceable so tests can stub the server with a URLProtocol.
     init(origin: URL, authorization: String, configuration config: URLSessionConfiguration = .ephemeral) {

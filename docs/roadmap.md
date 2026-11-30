@@ -76,7 +76,7 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 - [x] "Join the Beta" row in Settings with the external group's public link (`Beta.joinURL`), hidden in TestFlight builds; the link in the README
 - [ ] The link on the site
 - [ ] About a week of internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics
-- [ ] At most one more speed fix before App Review, whichever the timings point to (see 1.3)
+- [x] First timings (2026-11-30, Storage Share): describe 1035 ms, request token 416 ms more, days 515 ms, thumbnail batches 550 to 650 ms, assets and local server 12 ms. The server's own response time dominates; no further speed fix in 1.2, so the TestFlight build stays as it is
 
 ### 1.3: Translations
 
@@ -90,8 +90,8 @@ Cloudroll's own text is English only, though the listing is in 174 countries and
 - [ ] German and French checked by native-speaking beta testers; then Spanish, Italian, Dutch, with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [ ] Translated App Store listing and screenshots for those languages
 - [ ] Speed fixes the 1.2 timings call for:
-  - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today)
-  - [ ] Share one connection between `describe` and the proxy, if the second TLS handshake shows up
+  - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today); the 1.2 timings measure headers only, so check body time first
+  - [x] One connection for `describe`, the script lookup, the request token and the proxy (saves the second TLS handshake)
   - [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
   - [ ] Confirm the web view caches proxied previews between launches
 - [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
@@ -111,8 +111,11 @@ The biggest feature, and the one that can lose or duplicate photos if it's wrong
 
 ### Later
 
-- [ ] Open the last known shell straight away and check `describe` in the background, reloading only when Memories changed (the riskiest speed change)
 - [ ] Mac (iPad app on Apple Silicon): check the layout with beta testers on a Mac, then allow it in App Store Connect
 - [ ] Offline albums served by the local server
 - [ ] Shortcuts and Siri actions
 - [ ] AirPlay and slideshows
+
+### Decided against
+
+- Opening the last known shell straight away and checking `describe` in the background (about 1 s faster on the maintainer's server): a page from an outdated Memories could show before the reload, which isn't worth the second saved (2026-11-30)

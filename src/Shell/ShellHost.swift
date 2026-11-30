@@ -38,7 +38,9 @@ final class ShellHost {
     /// Returns the source and, when the shell couldn't be used, why.
     func prepare(_ credential: Credential) async throws -> (source: MemoriesSource, notice: String?) {
         var timer = StepTimer()
-        let info = try await NextcloudAPI.describeMemories(credential)
+        // One connection for describe, the request token and everything the shell proxies.
+        let proxy = try UpstreamProxy(credential: credential)
+        let info = try await NextcloudAPI.describeMemories(credential, session: proxy.session)
         timer.mark("describe")
         let direct = try info.entry(for: credential.server)
         guard let envelope = info.jsManifest else {
@@ -48,12 +50,11 @@ final class ShellHost {
 
         do {
             let assets = try SignedManifest.verify(envelope)
-            // Fetching the token now opens the proxy's connection and Nextcloud session
-            // while the assets are checked, instead of when the page asks for it.
-            let proxy = try UpstreamProxy(credential: credential)
+            // Fetching the token now starts Nextcloud's session while the assets are
+            // checked, instead of when the page asks for it.
             let token = PrefetchedToken(proxy: proxy, webRoot: info.webRoot)
             let directory = try await AssetStore.appDefault().snapshot(for: assets) {
-                try await NextcloudAPI.memoriesScriptBase(credential, page: direct)
+                try await NextcloudAPI.memoriesScriptBase(credential, page: direct, session: proxy.session)
             }
             timer.mark("assets")
             let entry = try await start(proxy: proxy, token: token, info: info, assets: directory)

@@ -7,7 +7,7 @@ enum NextcloudAPI {
 
     /// Authenticated so the response includes the user id; `manifest=1` asks Memories 9+
     /// for the signed asset manifest (older versions ignore it).
-    static func describeMemories(_ credential: Credential) async throws -> MemoriesInfo {
+    static func describeMemories(_ credential: Credential, session: URLSession = .shared) async throws -> MemoriesInfo {
         var components = URLComponents(url: ServerURL.memoriesDescribe(root: credential.server), resolvingAgainstBaseURL: false)
         components?.queryItems = [URLQueryItem(name: "manifest", value: "1")]
         guard let url = components?.url else {
@@ -17,20 +17,20 @@ enum NextcloudAPI {
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
         request.setValue(credential.authorizationHeader, forHTTPHeaderField: "Authorization")
 
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         if HTTP.status(of: response) == 404 { throw MemoriesError.notInstalled }
         try HTTP.require(200, response, context: String(localized: "Checking Memories"))
         return try JSONDecoder().decode(MemoriesInfo.self, from: data)
     }
 
     /// Reads the folder Memories' scripts are served from out of the server's Memories page.
-    static func memoriesScriptBase(_ credential: Credential, page: URL) async throws -> URL {
+    static func memoriesScriptBase(_ credential: Credential, page: URL, session: URLSession = .shared) async throws -> URL {
         var request = URLRequest(url: page, timeoutInterval: connectTimeout)
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
         request.setValue(credential.authorizationHeader, forHTTPHeaderField: "Authorization")
         request.setValue("text/html", forHTTPHeaderField: "Accept")
 
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         try HTTP.require(200, response, context: String(localized: "Loading the Memories page"))
         guard let base = MemoriesScripts.base(inPage: String(decoding: data, as: UTF8.self), server: credential.server) else {
             throw MemoriesError.scriptsNotFound
