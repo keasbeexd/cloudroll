@@ -134,11 +134,9 @@ def main():
         with open(path) as f:
             listings[os.path.basename(path)[:-5]] = json.load(f)
 
+    # App info first: adding a language there also creates that language on the version.
     info_locs = {l["attributes"]["locale"]: l["id"]
                  for l in asc.get(f"/v1/appInfos/{info['id']}/appInfoLocalizations", limit="50")["data"]}
-    version_locs = {l["attributes"]["locale"]: l["id"]
-                    for l in asc.get(f"/v1/appStoreVersions/{version['id']}/appStoreVersionLocalizations", limit="50")["data"]}
-
     for locale, listing in listings.items():
         info_attrs = attributes(listing, INFO_FIELDS)
         if locale in info_locs:
@@ -148,7 +146,12 @@ def main():
             asc.call("POST", "/v1/appInfoLocalizations", {"data": {
                 "type": "appInfoLocalizations", "attributes": {"locale": locale, **info_attrs},
                 "relationships": {"appInfo": {"data": {"type": "appInfos", "id": info["id"]}}}}})
+        print(f"App info {locale}: {'updated' if locale in info_locs else 'added'}")
 
+    # Read the version's languages only now, after the app info step may have added some.
+    version_locs = {l["attributes"]["locale"]: l["id"]
+                    for l in asc.get(f"/v1/appStoreVersions/{version['id']}/appStoreVersionLocalizations", limit="50")["data"]}
+    for locale, listing in listings.items():
         version_attrs = attributes(listing, VERSION_FIELDS)
         if locale in version_locs:
             asc.call("PATCH", f"/v1/appStoreVersionLocalizations/{version_locs[locale]}", {"data": {
@@ -157,7 +160,7 @@ def main():
             asc.call("POST", "/v1/appStoreVersionLocalizations", {"data": {
                 "type": "appStoreVersionLocalizations", "attributes": {"locale": locale, **version_attrs},
                 "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": version["id"]}}}}})
-        print(f"Listing {locale}: {'updated' if locale in version_locs else 'added'}")
+        print(f"Version listing {locale}: {'updated' if locale in version_locs else 'added'}")
 
     # App Review details (contact, demo account) carry over from the live version.
     detail = asc.get(f"/v1/appStoreVersions/{version['id']}/appStoreReviewDetail").get("data")
