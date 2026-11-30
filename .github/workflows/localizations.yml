@@ -1,7 +1,7 @@
 name: Localizations
 
 # Exports every translatable string (xcodebuild -exportLocalizations) and lists the
-# ones German, French, Spanish or Portuguese (Brazil) don't have yet (scripts/check-localizations.py), failing when
+# ones a translated language doesn't have yet (scripts/check-localizations.py), failing when
 # any are missing. The export
 # is kept as an artifact for translators. See docs/decisions/0011-translations.md.
 on:
@@ -24,7 +24,7 @@ jobs:
       - name: Export strings
         run: |
           xcodebuild -exportLocalizations -project Cloudroll.xcodeproj \
-            -localizationPath "$RUNNER_TEMP/loc" -exportLanguage de -exportLanguage fr -exportLanguage es -exportLanguage pt-BR \
+            -localizationPath "$RUNNER_TEMP/loc" -exportLanguage de -exportLanguage fr -exportLanguage es -exportLanguage pt-BR -exportLanguage it -exportLanguage nl \
             CODE_SIGNING_ALLOWED=NO
       - name: List missing translations
         run: python3 scripts/check-localizations.py "$RUNNER_TEMP/loc" --strict
