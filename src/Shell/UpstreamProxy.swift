@@ -67,7 +67,7 @@ struct UpstreamProxy: Sendable {
         var request = URLRequest(url: url)
         request.setValue(authorization, forHTTPHeaderField: "Authorization")
         let (data, response) = try await session.data(for: request)
-        try HTTP.require(200, response, context: "Fetching a request token")
+        try HTTP.require(200, response, context: String(localized: "Fetching a request token"))
         struct Token: Decodable { let token: String }
         return try JSONDecoder().decode(Token.self, from: data).token
     }
@@ -82,7 +82,7 @@ struct UpstreamProxy: Sendable {
         request.setValue(authorization, forHTTPHeaderField: "Authorization")
 
         let (temporary, response) = try await session.download(for: request)
-        try HTTP.require(200, response, context: "Downloading")
+        try HTTP.require(200, response, context: String(localized: "Downloading"))
         let destination = Self.uniqueDestination(in: folder, for: response.suggestedFilename)
         try FileManager.default.moveItem(at: temporary, to: destination)
         return destination
@@ -151,7 +151,7 @@ struct UpstreamProxy: Sendable {
         if HTTP.status(of: response) == 412 {
             (data, response) = try await session.data(for: request)
         }
-        try HTTP.require(200, response, context: "Reading Memories' settings")
+        try HTTP.require(200, response, context: String(localized: "Reading Memories' settings"))
         struct Config: Decodable { let timeline_path: String? }
         let path = try JSONDecoder().decode(Config.self, from: data).timeline_path ?? "/"
         let first = path.split(separator: ";").first.map(String.init) ?? "/"

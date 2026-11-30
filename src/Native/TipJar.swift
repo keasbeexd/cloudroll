@@ -69,9 +69,9 @@ final class TipJar {
             return nil
         case .success(.unverified(_, let error)):
             DiagnosticsLog.shared.add("tips", "Unverified tip: \(error.localizedDescription)")
-            return "The App Store couldn't verify this tip. Please try again later."
+            return String(localized: "The App Store couldn't verify this tip. Please try again later.")
         case .pending:
-            return "Your tip is waiting for approval. Thank you!"
+            return String(localized: "Your tip is waiting for approval. Thank you!")
         case .userCancelled:
             return nil
         @unknown default:

@@ -59,7 +59,7 @@ struct GlassTopBar: View {
             if hasTrailing {
                 HStack(spacing: 0) {
                     if showsSearch {
-                        iconButton("Search", "magnifyingglass") {
+                        iconButton(String(localized: "Search"), "magnifyingglass") {
                             isSearching = true
                             searchFocused = true
                         }
@@ -74,10 +74,10 @@ struct GlassTopBar: View {
                         uploadMenu
                     }
                     if let onSettings {
-                        iconButton("Cloudroll Settings", "gearshape", action: onSettings)
+                        iconButton(String(localized: "Cloudroll Settings"), "gearshape", action: onSettings)
                     }
                     if showsMore {
-                        iconButton("More", "ellipsis", action: onMore)
+                        iconButton(String(localized: "More"), "ellipsis", action: onMore)
                     }
                 }
                 .padding(.horizontal, 4)

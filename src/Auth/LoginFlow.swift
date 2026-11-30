@@ -7,9 +7,9 @@ enum LoginError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .insecureURL(let what):
-            "The server returned a non-https \(what), so sign-in was stopped."
+            String(localized: "The server returned a non-https \(what), so sign-in was stopped.")
         case .browserUnavailable:
-            "Couldn't open the sign-in page."
+            String(localized: "Couldn't open the sign-in page.")
         }
     }
 }
@@ -38,7 +38,7 @@ struct LoginFlow {
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
 
         let (data, response) = try await URLSession.shared.data(for: request)
-        try HTTP.require(200, response, context: "Starting sign-in")
+        try HTTP.require(200, response, context: String(localized: "Starting sign-in"))
         let start = try JSONDecoder().decode(Start.self, from: data)
         try Self.requireHTTPS(start.login, "sign-in page")
         try Self.requireHTTPS(start.poll.endpoint, "sign-in endpoint")
@@ -59,7 +59,7 @@ struct LoginFlow {
             try await Task.sleep(for: .seconds(2))
             let (data, response) = try await URLSession.shared.data(for: request)
             if HTTP.status(of: response) == 404 { continue }
-            try HTTP.require(200, response, context: "Finishing sign-in")
+            try HTTP.require(200, response, context: String(localized: "Finishing sign-in"))
 
             let result = try JSONDecoder().decode(PollResult.self, from: data)
             guard let server = ServerURL.root(from: result.server) else {

@@ -137,13 +137,13 @@ struct SignedInView: View {
                 ProgressView()
                 Text("Preparing Memories…").foregroundStyle(.secondary)
                 if showsCancel && loadError == nil {
-                    Text("Connecting to \(account.credential.server.host() ?? "your server")")
+                    Text("Connecting to \(account.credential.server.host() ?? String(localized: "your server"))")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                     Button("Cancel") {
                         cancelledToken = reloadToken
-                        loadError = "Cloudroll stopped trying to reach \(account.credential.server.host() ?? "the server"). "
-                            + "Check that it's online, then retry, or switch accounts in Settings."
+                        let host = account.credential.server.host() ?? String(localized: "the server")
+                        loadError = String(localized: "Cloudroll stopped trying to reach \(host). Check that it's online, then retry, or switch accounts in Settings.")
                     }
                     .buttonStyle(.bordered)
                     .padding(.top, 8)
@@ -325,7 +325,7 @@ struct SignedInView: View {
         do {
             try await ShellHost.shared.resume()
         } catch {
-            loadError = "The local Memories server couldn't restart: \(error.localizedDescription)"
+            loadError = String(localized: "The local Memories server couldn't restart: \(error.localizedDescription)")
         }
     }
 
@@ -399,7 +399,7 @@ struct SignedInView: View {
 
     private func perform(_ action: SelectionController.Action) async {
         guard await selection.perform(action) else {
-            toast = "\(action.title) isn't available here."
+            toast = String(localized: "\(action.title) isn't available here.")
             return
         }
     }
@@ -429,7 +429,7 @@ struct SignedInView: View {
             await PageState.shared.push()
             await PageState.shared.libraryChanged()
         } catch {
-            toast = "Couldn't save the album choice: \(error.localizedDescription)"
+            toast = String(localized: "Couldn't save the album choice: \(error.localizedDescription)")
         }
     }
 
@@ -444,7 +444,7 @@ struct SignedInView: View {
 
     private func download(_ href: String) async {
         guard let proxy = ShellHost.shared.proxy else {
-            toast = "Downloading needs the local Memories server, which isn't running."
+            toast = String(localized: "Downloading needs the local Memories server, which isn't running.")
             return
         }
         do {

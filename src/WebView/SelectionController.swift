@@ -27,11 +27,11 @@ final class SelectionController {
 
         var title: String {
             switch self {
-            case .share: "Share"
-            case .save: "Save to Photos"
-            case .addToAlbum: "Add to Album"
-            case .favorite: "Favorite"
-            case .delete: "Delete"
+            case .share: String(localized: "Share")
+            case .save: String(localized: "Save to Photos")
+            case .addToAlbum: String(localized: "Add to Album")
+            case .favorite: String(localized: "Favorite")
+            case .delete: String(localized: "Delete")
             }
         }
 

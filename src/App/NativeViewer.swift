@@ -183,7 +183,7 @@ struct NativeViewer: View {
                         }
                         Task {
                             if !(await controller.perform(.edit)) {
-                                onError("Editing isn't available for this photo.")
+                                onError(String(localized: "Editing isn't available for this photo."))
                             }
                         }
                     } label: {
@@ -200,9 +200,9 @@ struct NativeViewer: View {
             Spacer()
 
             HStack(spacing: 0) {
-                actionButton("Share", "square.and.arrow.up", .share)
+                actionButton(String(localized: "Share"), "square.and.arrow.up", .share)
                 actionButton(
-                    photo.favorite ? "Unfavorite" : "Favorite",
+                    photo.favorite ? String(localized: "Unfavorite") : String(localized: "Favorite"),
                     photo.favorite ? "star.fill" : "star",
                     .favorite,
                     tint: photo.favorite ? .yellow : nil
@@ -214,8 +214,8 @@ struct NativeViewer: View {
                         .contentShape(Rectangle())
                 }
                 .accessibilityLabel("Info")
-                actionButton("Add to Album", "rectangle.stack.badge.plus", .addToAlbum)
-                actionButton("Delete", "trash", .delete, tint: .red)
+                actionButton(String(localized: "Add to Album"), "rectangle.stack.badge.plus", .addToAlbum)
+                actionButton(String(localized: "Delete"), "trash", .delete, tint: .red)
             }
             .frame(height: 58)
             .padding(.horizontal, 6)
@@ -231,7 +231,7 @@ struct NativeViewer: View {
         Button {
             Task {
                 if !(await controller.perform(action)) {
-                    onError("\(title) isn't available for this photo.")
+                    onError(String(localized: "\(title) isn't available for this photo."))
                 }
             }
         } label: {

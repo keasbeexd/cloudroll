@@ -73,7 +73,7 @@ struct AssetStore {
         var request = URLRequest(url: scriptBase.appending(path: asset.name))
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
         let (data, response) = try await URLSession.shared.data(for: request)
-        try HTTP.require(200, response, context: "Downloading \(asset.name)")
+        try HTTP.require(200, response, context: String(localized: "Downloading \(asset.name)"))
 
         guard data.count == asset.length else {
             throw AssetIntegrityError(name: asset.name, reason: "expected \(asset.length) bytes, got \(data.count)")

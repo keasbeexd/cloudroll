@@ -32,7 +32,7 @@ final class AppModel {
     /// Signs in to a new account, or refreshes one that's already in the list, and opens it.
     func signIn(serverInput: String) async -> Bool {
         guard let server = ServerURL.root(from: serverInput) else {
-            errorMessage = "Enter the full https:// address of your Nextcloud, e.g. https://cloud.example.com"
+            errorMessage = String(localized: "Enter the full https:// address of your Nextcloud, e.g. https://cloud.example.com")
             return false
         }
         isSigningIn = true
@@ -95,8 +95,7 @@ final class AppModel {
         do {
             try await NextcloudAPI.revokeAppPassword(account.credential)
         } catch {
-            errorMessage = "Signed out, but the app password couldn't be revoked on the server "
-                + "(\(error.localizedDescription)). Remove it under Personal settings → Security."
+            errorMessage = String(localized: "Signed out, but the app password couldn't be revoked on the server (\(error.localizedDescription)). Remove it under Personal settings → Security.")
         }
     }
 

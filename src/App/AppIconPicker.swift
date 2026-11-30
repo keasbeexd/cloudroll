@@ -21,8 +21,16 @@ enum AppIcon: String, CaseIterable, Identifiable {
     var title: String {
         switch self {
         case .standard: "Cloudroll"
-        case .goldenHour: "Golden Hour"
-        default: rawValue
+        case .sunset: String(localized: "Sunset")
+        case .sky: String(localized: "Sky")
+        case .noir: String(localized: "Noir")
+        case .lens: String(localized: "Lens")
+        case .outline: String(localized: "Outline")
+        case .film: String(localized: "Film")
+        case .aperture: String(localized: "Aperture")
+        case .goldenHour: String(localized: "Golden Hour")
+        case .instant: String(localized: "Instant")
+        case .grid: String(localized: "Grid")
         }
     }
 

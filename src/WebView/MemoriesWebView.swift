@@ -5,7 +5,7 @@ enum SessionError: LocalizedError {
     case appPasswordRejected
 
     var errorDescription: String? {
-        "Nextcloud didn't accept the saved app password. It may have been revoked; sign out and sign in again."
+        String(localized: "Nextcloud didn't accept the saved app password. It may have been revoked; sign out and sign in again.")
     }
 }
 

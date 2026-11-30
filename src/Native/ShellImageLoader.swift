@@ -24,9 +24,9 @@ actor ShellImageLoader {
             var request = URLRequest(url: url)
             request.setValue(cookie, forHTTPHeaderField: "Cookie")
             let (data, response) = try await session.data(for: request)
-            try HTTP.require(200, response, context: "Loading the photo")
+            try HTTP.require(200, response, context: String(localized: "Loading the photo"))
             guard let decoded = UIImage(data: data) else {
-                throw PhotoLibraryError(reason: "The photo couldn't be decoded.")
+                throw PhotoLibraryError(reason: String(localized: "The photo couldn't be decoded."))
             }
             // Decode off the main thread so swiping stays smooth.
             return await decoded.byPreparingForDisplay() ?? decoded

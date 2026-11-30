@@ -17,9 +17,9 @@ enum TimelineSource: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .all: "All photos"
-        case .cloud: "Nextcloud only"
-        case .phone: "This \(ThisDevice.name) only"
+        case .all: String(localized: "All photos")
+        case .cloud: String(localized: "Nextcloud only")
+        case .phone: String(localized: "This \(ThisDevice.name) only")
         }
     }
 

@@ -28,7 +28,7 @@ struct SelectionToolbar: View {
                 ForEach(SelectionController.Action.allCases, id: \.self) { action in
                     let filled = action == .favorite && allFavorite
                     toolbarButton(
-                        filled ? "Unfavorite" : action.title,
+                        filled ? String(localized: "Unfavorite") : action.title,
                         symbol: filled ? "star.fill" : action.symbol,
                         role: action == .delete ? .destructive : nil,
                         tint: filled ? .yellow : nil
@@ -36,7 +36,7 @@ struct SelectionToolbar: View {
                         onAction(action)
                     }
                 }
-                toolbarButton("More", symbol: "ellipsis", role: nil, tint: nil, action: onMore)
+                toolbarButton(String(localized: "More"), symbol: "ellipsis", role: nil, tint: nil, action: onMore)
             }
             .padding(.horizontal, 6)
             .frame(height: 62)

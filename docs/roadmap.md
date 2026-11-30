@@ -82,9 +82,12 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 
 Cloudroll's own text is English only, though the listing is in 174 countries and many Nextcloud users are in Germany and France. Memories' web interface is already translated by its own `memories-l10n.js`.
 
-- [ ] Move the app's text to a String Catalog (`Localizable.xcstrings`), with `InfoPlist.xcstrings` for the permission texts
+- [x] App text through `String(localized:)` and SwiftUI literals; what's translated and what stays English ([0011](decisions/0011-translations.md))
+- [x] `InfoPlist.xcstrings` with the permission texts in German and French
+- [x] Localizations workflow: exports the strings on CI and lists what German and French are missing
+- [ ] German and French in `Localizable.xcstrings`, from the CI export
 - [ ] Check that Memories' web interface follows the iPhone's language in the shell page
-- [ ] German and French first, checked by native-speaking beta testers; then Spanish, Italian, Dutch, with contributors through a translation platform (e.g. Weblate's free hosting for open source)
+- [ ] German and French checked by native-speaking beta testers; then Spanish, Italian, Dutch, with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [ ] Translated App Store listing and screenshots for those languages
 - [ ] Speed fixes the 1.2 timings call for:
   - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today)

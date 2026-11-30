@@ -62,13 +62,13 @@ final class ShellHost {
             return (.shell(entry, webRoot: info.webRoot), nil)
         } catch let error as ManifestError {
             await stop()
-            return (.direct(direct), "Using Memories' web interface: \(error.localizedDescription)")
+            return (.direct(direct), String(localized: "Using Memories' web interface: \(error.localizedDescription)"))
         } catch let error as AssetIntegrityError {
             await stop()
-            return (.direct(direct), "Using Memories' web interface: \(error.localizedDescription)")
+            return (.direct(direct), String(localized: "Using Memories' web interface: \(error.localizedDescription)"))
         } catch MemoriesError.scriptsNotFound {
             await stop()
-            return (.direct(direct), "Using Memories' web interface: \(MemoriesError.scriptsNotFound.localizedDescription)")
+            return (.direct(direct), String(localized: "Using Memories' web interface: \(MemoriesError.scriptsNotFound.localizedDescription)"))
         }
     }
 

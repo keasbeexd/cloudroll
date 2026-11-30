@@ -8,11 +8,11 @@ enum MemoriesError: LocalizedError, Equatable {
     var errorDescription: String? {
         switch self {
         case .notInstalled:
-            "Memories isn't installed on this Nextcloud. Ask your admin to install it from the Nextcloud app store."
+            String(localized: "Memories isn't installed on this Nextcloud. Ask your admin to install it from the Nextcloud app store.")
         case .unexpectedBaseURL(let url):
-            "Memories reported an unexpected address (\(url)), so it wasn't opened."
+            String(localized: "Memories reported an unexpected address (\(url)), so it wasn't opened.")
         case .scriptsNotFound:
-            "Couldn't find where the server publishes Memories' scripts."
+            String(localized: "Couldn't find where the server publishes Memories' scripts.")
         }
     }
 }
