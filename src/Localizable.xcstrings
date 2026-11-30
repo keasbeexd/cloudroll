@@ -26,6 +26,18 @@
             "state": "translated",
             "value": "%1$@ falhou: o servidor respondeu com HTTP %2$lld."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ non riuscito: il server ha risposto con HTTP %2$lld."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ mislukt: de server antwoordde met HTTP %2$lld."
+          }
         }
       }
     },
@@ -53,6 +65,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ não está disponível para esta foto."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ non è disponibile per questa foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is niet beschikbaar voor deze foto."
           }
         }
       }
@@ -82,6 +106,18 @@
             "state": "translated",
             "value": "%@ não está disponível aqui."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ non è disponibile qui."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is hier niet beschikbaar."
+          }
         }
       }
     },
@@ -106,6 +142,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ · %2$@"
@@ -138,6 +186,18 @@
             "state": "translated",
             "value": "%1$lld já neste %2$@"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld già su questo %2$@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld al op deze %2$@"
+          }
         }
       }
     },
@@ -165,6 +225,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld não puderam ser baixados"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld non scaricati"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld konden niet worden gedownload"
           }
         }
       }
@@ -194,6 +266,18 @@
             "state": "translated",
             "value": "Contas"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Account"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accounts"
+          }
         }
       }
     },
@@ -221,6 +305,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adicionar conta"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi account"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voeg account toe"
           }
         }
       }
@@ -250,6 +346,18 @@
             "state": "translated",
             "value": "Adicionar ao álbum"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi all'album"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voeg toe aan album"
+          }
         }
       }
     },
@@ -277,6 +385,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajustar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regola"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas aan"
           }
         }
       }
@@ -306,6 +426,18 @@
             "state": "translated",
             "value": "Álbum"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album"
+          }
         }
       }
     },
@@ -333,6 +465,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Todas as fotos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutte le foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle foto's"
           }
         }
       }
@@ -362,6 +506,18 @@
             "state": "translated",
             "value": "Permitir acesso"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti accesso"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sta toegang toe"
+          }
         }
       }
     },
@@ -389,6 +545,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abertura"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diaframma"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diafragma"
           }
         }
       }
@@ -418,6 +586,18 @@
             "state": "translated",
             "value": "Ícone do app"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icona app"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-symbool"
+          }
         }
       }
     },
@@ -445,6 +625,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Arquivo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archivio"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archief"
           }
         }
       }
@@ -474,6 +666,18 @@
             "state": "translated",
             "value": "Proporção"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proporzioni"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verhouding"
+          }
         }
       }
     },
@@ -501,6 +705,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Voltar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indietro"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terug"
           }
         }
       }
@@ -530,6 +746,18 @@
             "state": "translated",
             "value": "Cancelar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleer"
+          }
         }
       }
     },
@@ -557,6 +785,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancelar seleção"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla selezione"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleer selectie"
           }
         }
       }
@@ -586,6 +826,18 @@
             "state": "translated",
             "value": "A verificação do Memories"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il controllo di Memories"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controleren van Memories"
+          }
         }
       }
     },
@@ -613,6 +865,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Escolher arquivos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli file"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies bestanden"
           }
         }
       }
@@ -642,6 +906,18 @@
             "state": "translated",
             "value": "Cromo"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cromo"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chroom"
+          }
         }
       }
     },
@@ -670,6 +946,18 @@
             "state": "translated",
             "value": "Fechar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiudi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sluit"
+          }
         }
       }
     },
@@ -694,6 +982,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Cloudroll"
@@ -726,6 +1026,18 @@
             "state": "translated",
             "value": "O Cloudroll pode mostrar as fotos e vídeos deste %@ na sua linha do tempo do Memories. Fotos que já estão no seu servidor aparecem só uma vez. Nada é enviado."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll può mostrare le foto e i video di questo %@ nella tua cronologia di Memories. Le foto già sul tuo server compaiono una sola volta. Non viene caricato nulla."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll kan de foto's en video's op deze %@ in je Memories-tijdlijn tonen. Foto's die al op je server staan, verschijnen maar één keer. Er wordt niets geüpload."
+          }
         }
       }
     },
@@ -753,6 +1065,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Cloudroll é gratuito e de código aberto. Se ele for útil para você, uma gorjeta ajuda a cobrir os custos de desenvolvimento e as horas dedicadas a ele."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll è gratuito e open source. Se ti è utile, una mancia aiuta a coprire i costi di sviluppo e le ore che ci vengono dedicate."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll is gratis en open source. Heb je er iets aan, dan helpt een fooi de ontwikkelkosten en de uren die erin gaan te dekken."
           }
         }
       }
@@ -782,6 +1106,18 @@
             "state": "translated",
             "value": "O Cloudroll está bloqueado"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll è bloccato"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll is vergrendeld"
+          }
         }
       }
     },
@@ -809,6 +1145,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Cloudroll não tem permissão para adicionar fotos. Permita em Ajustes → Cloudroll → Fotos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll non ha il permesso di aggiungere foto. Consentilo in Impostazioni → Cloudroll → Foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll mag geen foto's toevoegen. Sta het toe via Instellingen → Cloudroll → Foto's."
           }
         }
       }
@@ -838,6 +1186,18 @@
             "state": "translated",
             "value": "O Cloudroll é bloqueado sempre que você sai dele. Seu código também funciona."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll si blocca ogni volta che lo lasci. Funziona anche il tuo codice."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll vergrendelt zodra je de app verlaat. Je toegangscode werkt ook."
+          }
         }
       }
     },
@@ -865,6 +1225,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajustes do Cloudroll"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni di Cloudroll"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll-instellingen"
           }
         }
       }
@@ -894,6 +1266,18 @@
             "state": "translated",
             "value": "O Cloudroll parou de tentar acessar %@. Verifique se ele está online e tente de novo, ou troque de conta nos Ajustes."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll ha smesso di provare a raggiungere %@. Controlla che sia online e riprova, oppure cambia account nelle impostazioni."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll probeert %@ niet meer te bereiken. Controleer of de server online is en probeer het opnieuw, of wissel van account in Instellingen."
+          }
         }
       }
     },
@@ -921,6 +1305,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Conectando a %@…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione a %@…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbinden met %@…"
           }
         }
       }
@@ -950,6 +1346,18 @@
             "state": "translated",
             "value": "Contraste"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrasto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contrast"
+          }
         }
       }
     },
@@ -977,6 +1385,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível alterar o ícone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile cambiare l'icona"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan symbool niet wijzigen"
           }
         }
       }
@@ -1006,6 +1426,18 @@
             "state": "translated",
             "value": "Não foi possível editar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile modificare"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan niet bewerken"
+          }
         }
       }
     },
@@ -1033,6 +1465,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível codificar a foto como JPEG."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile codificare la foto in JPEG."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de foto niet als JPEG coderen."
           }
         }
       }
@@ -1062,6 +1506,18 @@
             "state": "translated",
             "value": "Não foi possível encontrar onde o servidor publica os scripts do Memories."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile trovare dove il server pubblica gli script di Memories."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan niet vinden waar de server de scripts van Memories publiceert."
+          }
         }
       }
     },
@@ -1089,6 +1545,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível carregar o Memories"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile caricare Memories"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan Memories niet laden"
           }
         }
       }
@@ -1118,6 +1586,18 @@
             "state": "translated",
             "value": "Não foi possível carregar a foto: %@"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile caricare la foto: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de foto niet laden: %@"
+          }
         }
       }
     },
@@ -1145,6 +1625,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível abrir a foto para edição: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire la foto per modificarla: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de foto niet openen om te bewerken: %@"
           }
         }
       }
@@ -1174,6 +1666,18 @@
             "state": "translated",
             "value": "Não foi possível abrir a página de login."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire la pagina di accesso."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de inlogpagina niet openen."
+          }
         }
       }
     },
@@ -1201,6 +1705,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível preparar os arquivos: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile preparare i file: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de bestanden niet voorbereiden: %@"
           }
         }
       }
@@ -1230,6 +1746,18 @@
             "state": "translated",
             "value": "Não foi possível salvar a escolha de álbuns: %@"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile salvare la scelta degli album: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de albumkeuze niet bewaren: %@"
+          }
         }
       }
     },
@@ -1257,6 +1785,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível salvar a Live Photo: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile salvare la Live Photo: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan de Live Photo niet bewaren: %@"
           }
         }
       }
@@ -1286,6 +1826,18 @@
             "state": "translated",
             "value": "Recortar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ritaglia"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snijd bij"
+          }
         }
       }
     },
@@ -1313,6 +1865,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Conta atual"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Account attuale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huidige account"
           }
         }
       }
@@ -1342,6 +1906,18 @@
             "state": "translated",
             "value": "Apagar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijder"
+          }
         }
       }
     },
@@ -1369,6 +1945,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apagar só do Nextcloud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina solo da Nextcloud"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijder alleen uit Nextcloud"
           }
         }
       }
@@ -1398,6 +1986,18 @@
             "state": "translated",
             "value": "Apagar deste %@ e do Nextcloud"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina da questo %@ e da Nextcloud"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijder van deze %@ en uit Nextcloud"
+          }
         }
       }
     },
@@ -1425,6 +2025,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apagar só deste %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina solo da questo %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijder alleen van deze %@"
           }
         }
       }
@@ -1454,6 +2066,18 @@
             "state": "translated",
             "value": "Diagnóstico"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostica"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnose"
+          }
         }
       }
     },
@@ -1481,6 +2105,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Descartar alterações"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla modifiche"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwerp wijzigingen"
           }
         }
       }
@@ -1510,6 +2146,18 @@
             "state": "translated",
             "value": "Descartar as alterações?"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annullare le modifiche?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wijzigingen verwerpen?"
+          }
         }
       }
     },
@@ -1537,6 +2185,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OK"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gereed"
           }
         }
       }
@@ -1566,6 +2226,18 @@
             "state": "translated",
             "value": "O download"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il download"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden"
+          }
         }
       }
     },
@@ -1593,6 +2265,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O download de %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il download di %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden van %@"
           }
         }
       }
@@ -1622,6 +2306,18 @@
             "state": "translated",
             "value": "Baixando %lld arquivos…"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download di %lld file…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bestanden downloaden…"
+          }
         }
       }
     },
@@ -1649,6 +2345,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Para baixar é preciso o servidor local do Memories, que não está em execução."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per scaricare serve il server locale di Memories, che non è in esecuzione."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor downloaden is de lokale Memories-server nodig, maar die draait niet."
           }
         }
       }
@@ -1678,6 +2386,18 @@
             "state": "translated",
             "value": "Baixando…"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden…"
+          }
         }
       }
     },
@@ -1705,6 +2425,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Editar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifica"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wijzig"
           }
         }
       }
@@ -1734,6 +2466,18 @@
             "state": "translated",
             "value": "A edição não está disponível para esta foto."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La modifica non è disponibile per questa foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewerken is niet beschikbaar voor deze foto."
+          }
         }
       }
     },
@@ -1761,6 +2505,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Digite o endereço https:// completo do seu Nextcloud, por exemplo https://cloud.example.com"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci l'indirizzo https:// completo del tuo Nextcloud, ad esempio https://cloud.example.com"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voer het volledige https://-adres van je Nextcloud in, bijvoorbeeld https://cloud.example.com"
           }
         }
       }
@@ -1790,6 +2546,18 @@
             "state": "translated",
             "value": "Exposição"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esposizione"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belichting"
+          }
         }
       }
     },
@@ -1817,6 +2585,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Desbotado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbiadito"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vervagen"
           }
         }
       }
@@ -1846,6 +2626,18 @@
             "state": "translated",
             "value": "Favoritar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferito"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markeer als favoriet"
+          }
         }
       }
     },
@@ -1873,6 +2665,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favoritos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferiti"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorieten"
           }
         }
       }
@@ -1902,6 +2706,18 @@
             "state": "translated",
             "value": "A obtenção de um token de solicitação"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il recupero di un token di richiesta"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ophalen van een aanvraagtoken"
+          }
         }
       }
     },
@@ -1929,6 +2745,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Filme"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pellicola"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film"
           }
         }
       }
@@ -1958,6 +2786,18 @@
             "state": "translated",
             "value": "Filtros"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtri"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filters"
+          }
         }
       }
     },
@@ -1985,6 +2825,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A finalização do login"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il completamento dell'accesso"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afronden van het inloggen"
           }
         }
       }
@@ -2014,6 +2866,18 @@
             "state": "translated",
             "value": "Pastas"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartelle"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mappen"
+          }
         }
       }
     },
@@ -2041,6 +2905,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hora dourada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ora d'oro"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gouden uur"
           }
         }
       }
@@ -2070,6 +2946,18 @@
             "state": "translated",
             "value": "Grade"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Griglia"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raster"
+          }
         }
       }
     },
@@ -2094,6 +2982,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://cloud.example.com"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://cloud.example.com"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "https://cloud.example.com"
@@ -2126,6 +3026,18 @@
             "state": "translated",
             "value": "Informações"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
+          }
         }
       }
     },
@@ -2153,6 +3065,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Instantâneo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Istantanea"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant"
           }
         }
       }
@@ -2182,6 +3106,18 @@
             "state": "translated",
             "value": "Participar da beta"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partecipa alla beta"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doe mee aan de bèta"
+          }
         }
       }
     },
@@ -2210,6 +3146,18 @@
             "state": "translated",
             "value": "Lente"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obiettivo"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lens"
+          }
         }
       }
     },
@@ -2234,6 +3182,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Live"
@@ -2266,6 +3226,18 @@
             "state": "translated",
             "value": "O carregamento da Live Photo"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il caricamento della Live Photo"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden van de Live Photo"
+          }
         }
       }
     },
@@ -2293,6 +3265,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O carregamento da página do Memories"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il caricamento della pagina di Memories"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden van de Memories-pagina"
           }
         }
       }
@@ -2322,6 +3306,18 @@
             "state": "translated",
             "value": "O carregamento da foto"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il caricamento della foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden van de foto"
+          }
         }
       }
     },
@@ -2349,6 +3345,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Carregando gorjetas…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento mance…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fooien laden…"
           }
         }
       }
@@ -2378,6 +3386,18 @@
             "state": "translated",
             "value": "Mapa"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mappa"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaart"
+          }
         }
       }
     },
@@ -2405,6 +3425,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Memories não retornou detalhes desta foto."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories non ha restituito dettagli per questa foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories gaf geen details voor deze foto."
           }
         }
       }
@@ -2434,6 +3466,18 @@
             "state": "translated",
             "value": "O Memories não indicou quais arquivos compartilhar."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories non ha indicato quali file condividere."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories gaf niet aan welke bestanden gedeeld moeten worden."
+          }
         }
       }
     },
@@ -2461,6 +3505,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Memories não está instalado neste Nextcloud. Peça ao administrador para instalá-lo pela loja de apps do Nextcloud."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories non è installato su questo Nextcloud. Chiedi all'amministratore di installarlo dall'app store di Nextcloud."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories is niet geïnstalleerd op deze Nextcloud. Vraag je beheerder om het te installeren vanuit de Nextcloud-appstore."
           }
         }
       }
@@ -2490,6 +3546,18 @@
             "state": "translated",
             "value": "O Memories informou um endereço inesperado (%@), então ele não foi aberto."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories ha indicato un indirizzo inatteso (%@), quindi non è stato aperto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories meldde een onverwacht adres (%@), dus het is niet geopend."
+          }
         }
       }
     },
@@ -2518,6 +3586,18 @@
             "state": "translated",
             "value": "O Memories enviou uma lista de compartilhamento ilegível: %@"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories ha inviato un elenco di condivisione illeggibile: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories stuurde een onleesbare deellijst: %@"
+          }
         }
       }
     },
@@ -2542,6 +3622,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mono"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mono"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Mono"
@@ -2574,6 +3666,18 @@
             "state": "translated",
             "value": "Mais"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altro"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meer"
+          }
         }
       }
     },
@@ -2601,6 +3705,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Nextcloud não aceitou a senha de app salva. Ela pode ter sido revogada; saia e entre de novo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nextcloud non ha accettato la password app salvata. Potrebbe essere stata revocata: esci e accedi di nuovo."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nextcloud accepteerde het bewaarde app-wachtwoord niet. Het is misschien ingetrokken; log uit en weer in."
           }
         }
       }
@@ -2630,6 +3746,18 @@
             "state": "translated",
             "value": "Só Nextcloud"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo Nextcloud"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alleen Nextcloud"
+          }
         }
       }
     },
@@ -2657,6 +3785,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Servidor Nextcloud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server Nextcloud"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nextcloud-server"
           }
         }
       }
@@ -2686,6 +3826,18 @@
             "state": "translated",
             "value": "Sem detalhes"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun dettaglio"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen details"
+          }
         }
       }
     },
@@ -2713,6 +3865,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "nenhuma imagem retornada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nessuna immagine restituita"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "geen afbeelding ontvangen"
           }
         }
       }
@@ -2742,6 +3906,18 @@
             "state": "translated",
             "value": "Nenhuma foto do aparelho com AUID %@."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna foto del dispositivo con AUID %@."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen foto op het apparaat met AUID %@."
+          }
         }
       }
     },
@@ -2769,6 +3945,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma foto do aparelho com ID %lld."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna foto del dispositivo con ID %lld."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen foto op het apparaat met ID %lld."
           }
         }
       }
@@ -2798,6 +3986,18 @@
             "state": "translated",
             "value": "nenhuma foto retornada"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nessuna foto restituita"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "geen foto ontvangen"
+          }
         }
       }
     },
@@ -2826,6 +4026,18 @@
             "state": "translated",
             "value": "Nenhum problema registrado"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun problema registrato"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen problemen vastgelegd"
+          }
         }
       }
     },
@@ -2850,6 +4062,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noir"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noir"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Noir"
@@ -2882,6 +4106,18 @@
             "state": "translated",
             "value": "Agora não"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non ora"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet nu"
+          }
         }
       }
     },
@@ -2910,6 +4146,18 @@
             "state": "translated",
             "value": "Agora não"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non ora"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet nu"
+          }
         }
       }
     },
@@ -2934,6 +4182,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -2966,6 +4226,18 @@
             "state": "translated",
             "value": "Neste dia"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In questo giorno"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Op deze dag"
+          }
         }
       }
     },
@@ -2993,6 +4265,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abrir no Mapas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri in Mappe"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Kaarten"
           }
         }
       }
@@ -3022,6 +4306,18 @@
             "state": "translated",
             "value": "Ou toque e segure a foto."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppure tieni premuta la foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Of houd de foto ingedrukt."
+          }
         }
       }
     },
@@ -3049,6 +4345,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Original"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Origineel"
           }
         }
       }
@@ -3078,6 +4386,18 @@
             "state": "translated",
             "value": "Contorno"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contorno"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contour"
+          }
         }
       }
     },
@@ -3105,6 +4425,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Código"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codice"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toegangscode"
           }
         }
       }
@@ -3134,6 +4466,18 @@
             "state": "translated",
             "value": "Fototeca"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libreria foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotobibliotheek"
+          }
         }
       }
     },
@@ -3161,6 +4505,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "As fotos deste %@ não são alteradas. O Cloudroll esquece esta conta e revoga a senha de app dela."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le foto su questo %@ non vengono toccate. Cloudroll dimentica questo account e ne revoca la password app."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto's op deze %@ blijven ongewijzigd. Cloudroll vergeet deze account en trekt het app-wachtwoord in."
           }
         }
       }
@@ -3190,6 +4546,18 @@
             "state": "translated",
             "value": "Reproduzir Live Photo"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci Live Photo"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speel Live Photo af"
+          }
         }
       }
     },
@@ -3217,6 +4585,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Preparando %lld arquivos…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparazione di %lld file…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bestanden voorbereiden…"
           }
         }
       }
@@ -3246,6 +4626,18 @@
             "state": "translated",
             "value": "Preparando o Memories…"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparazione di Memories…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories voorbereiden…"
+          }
         }
       }
     },
@@ -3273,6 +4665,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Preparando…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparazione…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voorbereiden…"
           }
         }
       }
@@ -3302,6 +4706,18 @@
             "state": "translated",
             "value": "Privacidade"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
         }
       }
     },
@@ -3329,6 +4745,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Processo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Processo"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proces"
           }
         }
       }
@@ -3358,6 +4786,18 @@
             "state": "translated",
             "value": "Avaliar o Cloudroll"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valuta Cloudroll"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beoordeel Cloudroll"
+          }
         }
       }
     },
@@ -3385,6 +4825,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A leitura dos ajustes do Memories"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lettura delle impostazioni di Memories"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lezen van de Memories-instellingen"
           }
         }
       }
@@ -3414,6 +4866,18 @@
             "state": "translated",
             "value": "A leitura do nome da conta"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lettura del nome dell'account"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lezen van de accountnaam"
+          }
         }
       }
     },
@@ -3441,6 +4905,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Recentes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recenti"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent"
           }
         }
       }
@@ -3470,6 +4946,18 @@
             "state": "translated",
             "value": "O download de %@ foi recusado."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download di %@ rifiutato."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden van %@ geweigerd."
+          }
         }
       }
     },
@@ -3497,6 +4985,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exigir %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richiedi %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vereis %@"
           }
         }
       }
@@ -3526,6 +5026,18 @@
             "state": "translated",
             "value": "Redefinir"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herstel"
+          }
         }
       }
     },
@@ -3553,6 +5065,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tentar de novo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprova"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probeer opnieuw"
           }
         }
       }
@@ -3582,6 +5106,18 @@
             "state": "translated",
             "value": "Reverter"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zet terug"
+          }
         }
       }
     },
@@ -3609,6 +5145,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reverter ao original"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina originale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zet terug naar origineel"
           }
         }
       }
@@ -3638,6 +5186,18 @@
             "state": "translated",
             "value": "A revogação da senha de app"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La revoca della password app"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intrekken van het app-wachtwoord"
+          }
         }
       }
     },
@@ -3665,6 +5225,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Girar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruota"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draai"
           }
         }
       }
@@ -3694,6 +5266,18 @@
             "state": "translated",
             "value": "Saturação"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturazione"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzadiging"
+          }
         }
       }
     },
@@ -3721,6 +5305,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Salvar no Fotos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salva in Foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewaar in Foto's"
           }
         }
       }
@@ -3750,6 +5346,18 @@
             "state": "translated",
             "value": "%lld itens salvos no Fotos"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld elementi salvati in Foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld onderdelen bewaard in Foto's"
+          }
         }
       }
     },
@@ -3777,6 +5385,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "1 item salvo no Fotos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 elemento salvato in Foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 onderdeel bewaard in Foto's"
           }
         }
       }
@@ -3806,6 +5426,18 @@
             "state": "translated",
             "value": "Salvando %lld arquivos…"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvataggio di %lld file…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bestanden bewaren…"
+          }
         }
       }
     },
@@ -3833,6 +5465,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Salvando…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvataggio…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewaren…"
           }
         }
       }
@@ -3862,6 +5506,18 @@
             "state": "translated",
             "value": "Buscar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoek"
+          }
         }
       }
     },
@@ -3889,6 +5545,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Buscar nas suas fotos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca nelle tue foto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoek in je foto's"
           }
         }
       }
@@ -3918,6 +5586,18 @@
             "state": "translated",
             "value": "endereço do servidor"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "indirizzo del server"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "serveradres"
+          }
         }
       }
     },
@@ -3945,6 +5625,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Defina um código no app Ajustes para bloquear o Cloudroll."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imposta un codice nell'app Impostazioni per bloccare Cloudroll."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stel een toegangscode in via de Instellingen-app om Cloudroll te vergrendelen."
           }
         }
       }
@@ -3974,6 +5666,18 @@
             "state": "translated",
             "value": "Ajustes"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen"
+          }
         }
       }
     },
@@ -4001,6 +5705,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Compartilhar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deel"
           }
         }
       }
@@ -4030,6 +5746,18 @@
             "state": "translated",
             "value": "Mostrar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toon"
+          }
         }
       }
     },
@@ -4057,6 +5785,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostrar as fotos deste %@?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrare le foto di questo %@?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto's op deze %@ tonen?"
           }
         }
       }
@@ -4086,6 +5826,18 @@
             "state": "translated",
             "value": "Entrar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log in"
+          }
         }
       }
     },
@@ -4113,6 +5865,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sair"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log uit"
           }
         }
       }
@@ -4142,6 +5906,18 @@
             "state": "translated",
             "value": "Sair"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log uit"
+          }
         }
       }
     },
@@ -4169,6 +5945,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sair de %@?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uscire da %@?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uitloggen bij %@?"
           }
         }
       }
@@ -4198,6 +5986,18 @@
             "state": "translated",
             "value": "endpoint de login"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "endpoint di accesso"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "inlog-endpoint"
+          }
         }
       }
     },
@@ -4225,6 +6025,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "página de login"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pagina di accesso"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "inlogpagina"
           }
         }
       }
@@ -4254,6 +6066,18 @@
             "state": "translated",
             "value": "Você saiu, mas não foi possível revogar a senha de app no servidor (%@). Remova-a em Configurações pessoais → Segurança."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnesso, ma non è stato possibile revocare la password app sul server (%@). Rimuovila in Impostazioni personali → Sicurezza."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uitgelogd, maar het app-wachtwoord kon niet op de server worden ingetrokken (%@). Verwijder het via Persoonlijke instellingen → Beveiliging."
+          }
         }
       }
     },
@@ -4281,6 +6105,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Céu"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cielo"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lucht"
           }
         }
       }
@@ -4310,6 +6146,18 @@
             "state": "translated",
             "value": "Quadrado"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quadrato"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vierkant"
+          }
         }
       }
     },
@@ -4337,6 +6185,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O início do login"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'avvio dell'accesso"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten van het inloggen"
           }
         }
       }
@@ -4366,6 +6226,18 @@
             "state": "translated",
             "value": "Pôr do sol"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tramonto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zonsondergang"
+          }
         }
       }
     },
@@ -4393,6 +6265,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apoiar o Cloudroll"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sostieni Cloudroll"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steun Cloudroll"
           }
         }
       }
@@ -4422,6 +6306,18 @@
             "state": "translated",
             "value": "Tirar foto ou gravar vídeo"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scatta foto o video"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maak foto of video"
+          }
         }
       }
     },
@@ -4449,6 +6345,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Toque em uma conta para trocar. Deslize para a esquerda para sair."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca un account per passare a quello. Scorri a sinistra per uscire."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tik op een account om te wisselen. Veeg naar links om uit te loggen."
           }
         }
       }
@@ -4478,6 +6386,18 @@
             "state": "translated",
             "value": "Obrigado!"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grazie!"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bedankt!"
+          }
         }
       }
     },
@@ -4505,6 +6425,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A App Store não conseguiu verificar esta gorjeta. Tente de novo mais tarde."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'App Store non ha potuto verificare questa mancia. Riprova più tardi."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De App Store kon deze fooi niet verifiëren. Probeer het later opnieuw."
           }
         }
       }
@@ -4534,6 +6466,18 @@
             "state": "translated",
             "value": "O item não tem arquivo."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'elemento non ha un file."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het onderdeel heeft geen bestand."
+          }
         }
       }
     },
@@ -4561,6 +6505,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível abrir a Live Photo para edição."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire la Live Photo per modificarla."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De Live Photo kan niet worden geopend om te bewerken."
           }
         }
       }
@@ -4590,6 +6546,18 @@
             "state": "translated",
             "value": "O servidor local do Memories não conseguiu reiniciar: %@"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il server locale di Memories non è riuscito a riavviarsi: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De lokale Memories-server kon niet herstarten: %@"
+          }
         }
       }
     },
@@ -4617,6 +6585,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A foto do aparelho não tem data."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La foto del dispositivo non ha una data."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De foto op het apparaat heeft geen datum."
           }
         }
       }
@@ -4646,6 +6626,18 @@
             "state": "translated",
             "value": "Não foi possível decodificar a foto."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile decodificare la foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De foto kan niet worden gedecodeerd."
+          }
         }
       }
     },
@@ -4673,6 +6665,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível ler a foto para edição."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile leggere la foto per modificarla."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De foto kan niet worden gelezen om te bewerken."
           }
         }
       }
@@ -4702,6 +6706,18 @@
             "state": "translated",
             "value": "A foto volta a ser como foi tirada. Edições feitas no Fotos ou em outros apps também são removidas."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La foto torna com'era quando è stata scattata. Vengono rimosse anche le modifiche fatte in Foto o in altre app."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De foto gaat terug naar hoe hij is gemaakt. Bewerkingen in Foto's of andere apps worden ook verwijderd."
+          }
         }
       }
     },
@@ -4729,6 +6745,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "o servidor"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il server"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "de server"
           }
         }
       }
@@ -4758,6 +6786,18 @@
             "state": "translated",
             "value": "O servidor retornou um endereço que não é https (%@), então o login foi interrompido."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il server ha restituito un indirizzo non https (%@), quindi l'accesso è stato interrotto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De server gaf een adres zonder https (%@), dus het inloggen is gestopt."
+          }
         }
       }
     },
@@ -4785,6 +6825,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A gorjeta não foi concluída: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mancia non è andata a buon fine: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De fooi is niet gelukt: %@"
           }
         }
       }
@@ -4814,6 +6866,18 @@
             "state": "translated",
             "value": "O vídeo não tem arquivo original."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il video non ha un file originale."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De video heeft geen origineel bestand."
+          }
         }
       }
     },
@@ -4841,6 +6905,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Estas fotos já estão neste %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Queste foto sono già su questo %@."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deze foto's staan al op deze %@."
           }
         }
       }
@@ -4870,6 +6946,18 @@
             "state": "translated",
             "value": "Só este %@"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo questo %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alleen deze %@"
+          }
         }
       }
     },
@@ -4897,6 +6985,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Este aparelho não tem câmera."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questo dispositivo non ha una fotocamera."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit apparaat heeft geen camera."
           }
         }
       }
@@ -4926,6 +7026,18 @@
             "state": "translated",
             "value": "Esta foto já está neste %@."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa foto è già su questo %@."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deze foto staat al op deze %@."
+          }
         }
       }
     },
@@ -4953,6 +7065,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A linha do tempo mostra: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cronologia mostra: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tijdlijn toont: %@"
           }
         }
       }
@@ -4982,6 +7106,18 @@
             "state": "translated",
             "value": "As gorjetas são pagamentos únicos pela App Store."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mance sono pagamenti una tantum tramite l'App Store."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fooien zijn eenmalige betalingen via de App Store."
+          }
         }
       }
     },
@@ -5009,6 +7145,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "As gorjetas não estão disponíveis agora. Verifique sua conexão e tente de novo mais tarde."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mance non sono disponibili al momento. Controlla la connessione e riprova più tardi."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fooien zijn nu niet beschikbaar. Controleer je verbinding en probeer het later opnieuw."
           }
         }
       }
@@ -5038,6 +7186,18 @@
             "state": "translated",
             "value": "Tonal"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonaal"
+          }
         }
       }
     },
@@ -5065,6 +7225,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Transferência"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasferimento"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfer"
           }
         }
       }
@@ -5094,6 +7266,18 @@
             "state": "translated",
             "value": "Lixeira"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cestino"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prullenmand"
+          }
         }
       }
     },
@@ -5121,6 +7305,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Desfavoritar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi dai preferiti"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijder uit favorieten"
           }
         }
       }
@@ -5150,6 +7346,18 @@
             "state": "translated",
             "value": "erro desconhecido"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "errore sconosciuto"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "onbekende fout"
+          }
         }
       }
     },
@@ -5177,6 +7385,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Desbloquear com %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sblocca con %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontgrendel met %@"
           }
         }
       }
@@ -5206,6 +7426,18 @@
             "state": "translated",
             "value": "Enviar"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carica"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload"
+          }
         }
       }
     },
@@ -5233,6 +7465,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Falha no envio: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento non riuscito: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uploaden mislukt: %@"
           }
         }
       }
@@ -5262,6 +7506,18 @@
             "state": "translated",
             "value": "Enviando %1$lld de %2$lld…"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento %1$lld di %2$lld…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld van %2$lld uploaden…"
+          }
         }
       }
     },
@@ -5289,6 +7545,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Para enviar é preciso o servidor local do Memories, que não está em execução."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per caricare serve il server locale di Memories, che non è in esecuzione."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor uploaden is de lokale Memories-server nodig, maar die draait niet."
           }
         }
       }
@@ -5318,6 +7586,18 @@
             "state": "translated",
             "value": "Enviando…"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uploaden…"
+          }
         }
       }
     },
@@ -5345,6 +7625,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Usando a interface web do Memories: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viene usata l'interfaccia web di Memories: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De webinterface van Memories wordt gebruikt: %@"
           }
         }
       }
@@ -5374,6 +7666,18 @@
             "state": "translated",
             "value": "Versão"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versione"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versie"
+          }
         }
       }
     },
@@ -5401,6 +7705,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vídeos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video's"
           }
         }
       }
@@ -5430,6 +7746,18 @@
             "state": "translated",
             "value": "Temperatura"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calore"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warmte"
+          }
         }
       }
     },
@@ -5457,6 +7785,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Você vai entrar na página do seu servidor. O Cloudroll nunca vê sua senha."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accederai sulla pagina del tuo server. Cloudroll non vede mai la tua password."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je logt in op de pagina van je server. Cloudroll ziet je wachtwoord nooit."
           }
         }
       }
@@ -5486,6 +7826,18 @@
             "state": "translated",
             "value": "seu servidor"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il tuo server"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "je server"
+          }
         }
       }
     },
@@ -5514,6 +7866,18 @@
             "state": "translated",
             "value": "Sua gorjeta ajuda a manter o Cloudroll."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua mancia aiuta Cloudroll ad andare avanti."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je fooi helpt Cloudroll draaiende te houden."
+          }
         }
       }
     },
@@ -5541,6 +7905,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sua gorjeta está aguardando aprovação. Obrigado!"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua mancia è in attesa di approvazione. Grazie!"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je fooi wacht op goedkeuring. Bedankt!"
           }
         }
       }

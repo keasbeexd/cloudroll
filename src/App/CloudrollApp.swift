@@ -4,6 +4,7 @@ import SwiftUI
 struct CloudrollApp: App {
     init() {
         TipJar.shared.start()
+        DeviceMetrics.shared.start()
     }
 
     var body: some Scene {

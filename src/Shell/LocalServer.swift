@@ -110,7 +110,7 @@ struct LocalRequestHandler: HTTPHandler {
             let response = await forward(request)
             let elapsed = Date().timeIntervalSince(started)
             if elapsed >= Self.slowRequest {
-                DiagnosticsLog.record("timing", "\(request.method.rawValue) \(request.path) took \(StepTimer.milliseconds(elapsed)) to answer")
+                DiagnosticsLog.record("timing", "\(request.method.rawValue) \(request.path) started answering after \(StepTimer.milliseconds(elapsed))")
             }
             if response.statusCode.code >= 400 {
                 DiagnosticsLog.record("proxy", "\(request.method.rawValue) \(request.path) -> \(response.statusCode.code)")

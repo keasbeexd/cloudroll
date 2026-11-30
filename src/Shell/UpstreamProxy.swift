@@ -41,6 +41,7 @@ struct UpstreamProxy: Sendable {
     }
 
     func forward(_ request: HTTPRequest) async throws -> HTTPResponse {
+        let started = Date()
         let upstream = try await upstreamRequest(for: request)
         let (bytes, response) = try await session.bytes(for: upstream, delegate: NoRedirects.shared)
         guard let http = response as? HTTPURLResponse else {
@@ -54,9 +55,10 @@ struct UpstreamProxy: Sendable {
         }
         let status = HTTPStatusCode(http.statusCode, phrase: HTTPURLResponse.localizedString(forStatusCode: http.statusCode))
         let isEncoded = http.value(forHTTPHeaderField: "Content-Encoding") != nil
+        let streamed = StreamedBytes(bytes, label: "\(request.method.rawValue) \(request.path)", started: started)
         let body = isEncoded || http.expectedContentLength < 0
-            ? HTTPBodySequence(from: StreamedBytes(bytes))
-            : HTTPBodySequence(from: StreamedBytes(bytes), count: Int(http.expectedContentLength))
+            ? HTTPBodySequence(from: streamed)
+            : HTTPBodySequence(from: streamed, count: Int(http.expectedContentLength))
         return HTTPResponse(statusCode: status, headers: responseHeaders, body: body)
     }
 
@@ -244,20 +246,40 @@ struct StreamedBytes: AsyncBufferedSequence, @unchecked Sendable {
     typealias Element = UInt8
 
     private let bytes: URLSession.AsyncBytes
+    /// "GET /path" for Diagnostics; empty to skip the timing.
+    private let label: String
+    private let started: Date
 
-    init(_ bytes: URLSession.AsyncBytes) {
+    init(_ bytes: URLSession.AsyncBytes, label: String = "", started: Date = Date()) {
         self.bytes = bytes
+        self.label = label
+        self.started = started
     }
 
     func makeAsyncIterator() -> Iterator {
-        Iterator(base: bytes.makeAsyncIterator())
+        Iterator(base: bytes.makeAsyncIterator(), label: label, started: started)
     }
 
     struct Iterator: AsyncBufferedIteratorProtocol {
         var base: URLSession.AsyncBytes.AsyncIterator
+        let label: String
+        let started: Date
+        private var received = 0
+        private var finished = false
+
+        init(base: URLSession.AsyncBytes.AsyncIterator, label: String, started: Date) {
+            self.base = base
+            self.label = label
+            self.started = started
+        }
 
         mutating func next() async throws -> UInt8? {
-            try await base.next()
+            guard let byte = try await base.next() else {
+                finish()
+                return nil
+            }
+            received += 1
+            return byte
         }
 
         mutating func nextBuffer(suggested count: Int) async throws -> [UInt8]? {
@@ -266,7 +288,22 @@ struct StreamedBytes: AsyncBufferedSequence, @unchecked Sendable {
             while buffer.count < count, let byte = try await base.next() {
                 buffer.append(byte)
             }
-            return buffer.isEmpty ? nil : buffer
+            received += buffer.count
+            if buffer.isEmpty {
+                finish()
+                return nil
+            }
+            return buffer
+        }
+
+        /// Notes slow responses with their size, so Diagnostics shows whether the time
+        /// goes into waiting for the server or into passing the body through.
+        private mutating func finish() {
+            guard !finished, !label.isEmpty else { return }
+            finished = true
+            let elapsed = Date().timeIntervalSince(started)
+            guard elapsed >= LocalRequestHandler.slowRequest else { return }
+            DiagnosticsLog.record("timing", "\(label) finished after \(StepTimer.milliseconds(elapsed)), \(received / 1024) KB")
         }
     }
 }

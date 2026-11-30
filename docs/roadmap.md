@@ -94,15 +94,18 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] App Store listing (subtitle, promotional text, description, keywords, What's New) in German, French, Spanish and Portuguese (Brazil), in `docs/app-store/locales/`; the name stays "Cloudroll for Memories" everywhere
 - [ ] Localized screenshots (English ones are shown for now)
 
-### 1.3: Faster on slow servers
+### 1.3: Faster on slow servers, Italian and Dutch
 
 - [x] Version 1.3; TestFlight builds from here go to the beta group
 
-- [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today); the 1.2 timings measure headers only, so check body time first
+- [x] Diagnostics notes when a slow proxied response finishes, with its size, next to when it started answering, so body time shows up separately from the server's wait
+- [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today), if the beta's timings show body time matters
 - [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
 - [ ] Confirm the web view caches proxied previews between launches
-- [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
-- [ ] More languages (Italian, Dutch) with contributors through a translation platform (e.g. Weblate's free hosting for open source)
+- [x] MetricKit launch, resume, hang and crash reports in Diagnostics (`DeviceMetrics`; they stay on the device, so the privacy label doesn't change)
+- [x] Italian and Dutch, in the app and the App Store listing
+- [ ] More languages with contributors through a translation platform (e.g. Weblate's free hosting for open source)
+- [ ] 1.3 to the TestFlight beta group (its first external build goes through Beta App Review)
 
 ### 1.4: Widgets
 

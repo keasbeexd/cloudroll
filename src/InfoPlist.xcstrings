@@ -34,6 +34,18 @@
             "state": "translated",
             "value": "O Cloudroll usa a câmera quando você tira uma foto ou grava um vídeo para enviar ao seu Nextcloud."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll usa la fotocamera quando scatti una foto o registri un video da caricare sul tuo Nextcloud."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll gebruikt de camera als je een foto of video maakt om naar je Nextcloud te uploaden."
+          }
         }
       }
     },
@@ -69,6 +81,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Cloudroll grava o som dos vídeos que você faz para enviá-los ao seu Nextcloud."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll registra l'audio dei video che fai per caricarli sul tuo Nextcloud."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll neemt geluid op bij video's die je maakt om naar je Nextcloud te uploaden."
           }
         }
       }
@@ -106,6 +130,18 @@
             "state": "translated",
             "value": "O Cloudroll salva neste aparelho as fotos e vídeos que você escolhe do seu Nextcloud."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll salva su questo dispositivo le foto e i video che scegli dal tuo Nextcloud."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll bewaart de foto's en video's die je uit je Nextcloud kiest op dit apparaat."
+          }
         }
       }
     },
@@ -141,6 +177,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Cloudroll usa o Face ID para desbloquear quando você ativa o bloqueio nos ajustes dele."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll usa Face ID per sbloccarsi quando hai attivato il blocco nelle sue impostazioni."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll gebruikt Face ID om te ontgrendelen als je de vergrendeling in de instellingen hebt aangezet."
           }
         }
       }
@@ -178,6 +226,18 @@
             "state": "translated",
             "value": "O Cloudroll mostra as fotos e vídeos deste aparelho na sua linha do tempo do Memories, ao lado dos que estão no seu Nextcloud."
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll mostra le foto e i video di questo dispositivo nella tua cronologia di Memories, accanto a quelli sul tuo Nextcloud."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll toont de foto's en video's op dit apparaat in je Memories-tijdlijn, naast die op je Nextcloud."
+          }
         }
       }
     },
@@ -213,6 +273,18 @@
             "state": "translated",
             "value": "Cloudroll"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
         }
       }
     },
@@ -244,6 +316,18 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Cloudroll"
