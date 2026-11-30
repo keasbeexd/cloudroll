@@ -5,7 +5,7 @@ struct HTTPStatusError: LocalizedError {
     let status: Int
 
     var errorDescription: String? {
-        "\(context) failed: the server answered with HTTP \(status)."
+        String(localized: "\(context) failed: the server answered with HTTP \(status).")
     }
 }
 

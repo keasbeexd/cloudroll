@@ -82,7 +82,7 @@ struct TipJarView: View {
         do {
             message = await tips.complete(try await purchase(product))
         } catch {
-            message = "The tip didn't go through: \(error.localizedDescription)"
+            message = String(localized: "The tip didn't go through: \(error.localizedDescription)")
         }
     }
 }

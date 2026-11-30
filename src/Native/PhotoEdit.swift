@@ -26,7 +26,17 @@ struct PhotoEdit: Codable, Equatable {
         case none, mono, noir, tonal, chrome, fade, instant, process, transfer
 
         var title: String {
-            self == .none ? "Original" : rawValue.capitalized
+            switch self {
+            case .none: String(localized: "Original")
+            case .mono: String(localized: "Mono")
+            case .noir: String(localized: "Noir")
+            case .tonal: String(localized: "Tonal")
+            case .chrome: String(localized: "Chrome")
+            case .fade: String(localized: "Fade")
+            case .instant: String(localized: "Instant")
+            case .process: String(localized: "Process")
+            case .transfer: String(localized: "Transfer")
+            }
         }
 
         /// Core Image's photo effects, the same looks the Camera app used to offer.

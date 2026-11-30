@@ -40,7 +40,7 @@ final class ShareCenter {
             pendingBlobs = try JSONDecoder().decode([BlobObject].self, from: Data(json.utf8))
         } catch {
             pendingBlobs = nil
-            throw ShareError(reason: "Memories sent an unreadable share list: \(error.localizedDescription)")
+            throw ShareError(reason: String(localized: "Memories sent an unreadable share list: \(error.localizedDescription)"))
         }
     }
 
@@ -55,7 +55,7 @@ final class ShareCenter {
         let destination = nextDestination
         nextDestination = .shareSheet
         guard let blobs = pendingBlobs, !blobs.isEmpty else {
-            throw ShareError(reason: "Memories didn't say which files to share.")
+            throw ShareError(reason: String(localized: "Memories didn't say which files to share."))
         }
         pendingBlobs = nil
         switch destination {
@@ -86,14 +86,16 @@ final class ShareCenter {
         }
         let skipped = blobs.count - remote.count
         guard !remote.isEmpty else {
-            notice = blobs.count == 1 ? "This photo is already on this \(ThisDevice.name)." : "These photos are already on this \(ThisDevice.name)."
+            notice = blobs.count == 1
+                ? String(localized: "This photo is already on this \(ThisDevice.name).")
+                : String(localized: "These photos are already on this \(ThisDevice.name).")
             return
         }
         guard await PhotoLibrary.requestAddAccess() else {
-            throw ShareError(reason: "Cloudroll isn't allowed to add photos. Allow it under Settings → Cloudroll → Photos.")
+            throw ShareError(reason: String(localized: "Cloudroll isn't allowed to add photos. Allow it under Settings → Cloudroll → Photos."))
         }
 
-        busyMessage = remote.count == 1 ? "Saving…" : "Saving \(remote.count) files…"
+        busyMessage = remote.count == 1 ? String(localized: "Saving…") : String(localized: "Saving \(remote.count) files…")
         defer { busyMessage = nil }
         let folder = try Self.freshShareFolder()
         var files: [URL] = []
@@ -114,12 +116,12 @@ final class ShareCenter {
     }
 
     nonisolated static func saveSummary(saved: Int, skipped: Int, failed: Int) -> String {
-        var parts = [saved == 1 ? "Saved 1 item to Photos" : "Saved \(saved) items to Photos"]
+        var parts = [saved == 1 ? String(localized: "Saved 1 item to Photos") : String(localized: "Saved \(saved) items to Photos")]
         if skipped > 0 {
-            parts.append("\(skipped) already on this \(ThisDevice.name)")
+            parts.append(String(localized: "\(skipped) already on this \(ThisDevice.name)"))
         }
         if failed > 0 {
-            parts.append("\(failed) couldn't be downloaded")
+            parts.append(String(localized: "\(failed) couldn't be downloaded"))
         }
         return parts.joined(separator: ", ") + "."
     }
@@ -134,7 +136,7 @@ final class ShareCenter {
 
     /// Phone photos are shared from their originals; everything else downloads from Nextcloud.
     private func collect(_ blobs: [BlobObject], using proxy: UpstreamProxy, localOrigin: URL) async throws -> [URL] {
-        busyMessage = blobs.count == 1 ? "Preparing…" : "Preparing \(blobs.count) files…"
+        busyMessage = blobs.count == 1 ? String(localized: "Preparing…") : String(localized: "Preparing \(blobs.count) files…")
         defer { busyMessage = nil }
 
         let folder = try Self.freshShareFolder()
@@ -151,7 +153,7 @@ final class ShareCenter {
     }
 
     private func download(_ hrefs: [String], using proxy: UpstreamProxy, localOrigin: URL) async throws -> [URL] {
-        busyMessage = hrefs.count == 1 ? "Downloading…" : "Downloading \(hrefs.count) files…"
+        busyMessage = hrefs.count == 1 ? String(localized: "Downloading…") : String(localized: "Downloading \(hrefs.count) files…")
         defer { busyMessage = nil }
 
         let folder = try Self.freshShareFolder()
@@ -180,13 +182,13 @@ final class ShareCenter {
         guard let url = URL(string: href),
               url.scheme == localOrigin.scheme, url.host == localOrigin.host, url.port == localOrigin.port,
               var components = URLComponents(url: url, resolvingAgainstBaseURL: false)
-        else { throw ShareError(reason: "Refused to download \(href).") }
+        else { throw ShareError(reason: String(localized: "Refused to download \(href).")) }
         components.scheme = nil
         components.host = nil
         components.port = nil
         components.fragment = nil
         guard let target = components.string, target.hasPrefix("/") else {
-            throw ShareError(reason: "Refused to download \(href).")
+            throw ShareError(reason: String(localized: "Refused to download \(href)."))
         }
         return target
     }

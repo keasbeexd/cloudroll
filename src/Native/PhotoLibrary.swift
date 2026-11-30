@@ -104,12 +104,12 @@ actor PhotoLibrary {
     func folders() -> [LocalFolder] {
         guard Self.hasAccess else { return [] }
         let enabled = enabledFolderIDs()
-        var folders = [LocalFolder(id: Self.recentsID, name: "Recents", enabled: enabled.contains(Self.recentsID))]
+        var folders = [LocalFolder(id: Self.recentsID, name: String(localized: "Recents"), enabled: enabled.contains(Self.recentsID))]
         let albums = PHAssetCollection.fetchAssetCollections(with: .album, subtype: .any, options: nil)
         albums.enumerateObjects { album, _, _ in
             folders.append(LocalFolder(
                 id: album.localIdentifier,
-                name: album.localizedTitle ?? "Album",
+                name: album.localizedTitle ?? String(localized: "Album"),
                 enabled: enabled.contains(album.localIdentifier)
             ))
         }
@@ -261,14 +261,14 @@ actor PhotoLibrary {
         _ = buildIndex()
         guard let identifier = identifiers[fileID],
               let asset = PHAsset.fetchAssets(withLocalIdentifiers: [identifier], options: nil).firstObject
-        else { throw PhotoLibraryError(reason: "No phone photo with ID \(fileID).") }
+        else { throw PhotoLibraryError(reason: String(localized: "No phone photo with ID \(fileID).")) }
         return asset
     }
 
     private func asset(forAUID auid: String) throws -> PHAsset {
         guard let identifier = auids[auid],
               let asset = PHAsset.fetchAssets(withLocalIdentifiers: [identifier], options: nil).firstObject
-        else { throw PhotoLibraryError(reason: "No phone photo with AUID \(auid).") }
+        else { throw PhotoLibraryError(reason: String(localized: "No phone photo with AUID \(auid).")) }
         return asset
     }
 
@@ -319,13 +319,13 @@ actor PhotoLibrary {
                 } else {
                     let error = info?[PHImageErrorKey] as? Error
                     continuation.resume(throwing: PhotoLibraryError(
-                        reason: "Couldn't load the photo: \(error?.localizedDescription ?? "no image returned")"
+                        reason: String(localized: "Couldn't load the photo: \(error?.localizedDescription ?? String(localized: "no image returned"))")
                     ))
                 }
             }
         }
         guard let data = image.jpegData(compressionQuality: 0.85) else {
-            throw PhotoLibraryError(reason: "Couldn't encode the photo as JPEG.")
+            throw PhotoLibraryError(reason: String(localized: "Couldn't encode the photo as JPEG."))
         }
         return data
     }
@@ -391,7 +391,7 @@ actor PhotoLibrary {
               let date = asset.creationDate,
               let resource = Self.originalResource(of: asset),
               let file = try await exportOriginal(auid: auid, into: folder)
-        else { throw PhotoLibraryError(reason: "No phone photo with AUID \(auid).") }
+        else { throw PhotoLibraryError(reason: String(localized: "No phone photo with AUID \(auid).")) }
         let mimetype = UTType(resource.uniformTypeIdentifier)?.preferredMIMEType ?? "application/octet-stream"
         return (file, mimetype, LocalPhotoIDs.epoch(for: date))
     }
@@ -400,7 +400,7 @@ actor PhotoLibrary {
     func videoFile(fileID: Int) async throws -> URL {
         let asset = try asset(forFileID: fileID)
         guard let resource = Self.originalResource(of: asset) else {
-            throw PhotoLibraryError(reason: "The video has no original file.")
+            throw PhotoLibraryError(reason: String(localized: "The video has no original file."))
         }
         return try await copy(resource, name: "\(fileID)", defaultExtension: "mov")
     }
@@ -449,7 +449,7 @@ actor PhotoLibrary {
         let asset = try asset(forFileID: fileID)
         guard let date = asset.creationDate,
               let photo = describe(asset, dayID: LocalPhotoIDs.dayID(for: date))
-        else { throw PhotoLibraryError(reason: "The phone photo has no date.") }
+        else { throw PhotoLibraryError(reason: String(localized: "The phone photo has no date.")) }
 
         let local = date.addingTimeInterval(Double(TimeZone.current.secondsFromGMT(for: date)))
         var exif: [String: Any] = ["DateTimeOriginal": Self.exifDate(local)]

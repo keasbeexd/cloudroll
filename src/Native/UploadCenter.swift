@@ -25,7 +25,7 @@ final class UploadCenter {
     /// Returns a message for the user when something went wrong, nil on success or cancel.
     func upload(from source: Source, folder: String?) async -> String? {
         guard let context = ShellHost.shared.uploadContext else {
-            return "Uploading needs the local Memories server, which isn't running."
+            return String(localized: "Uploading needs the local Memories server, which isn't running.")
         }
         let staging = FileManager.default.temporaryDirectory.appending(path: "native-uploads/\(UUID().uuidString)", directoryHint: .isDirectory)
         defer {
@@ -46,7 +46,7 @@ final class UploadCenter {
             defer { self.presenter = nil }
             files = try await presenter.pick(source)
         } catch {
-            return "Couldn't prepare the files: \(error.localizedDescription)"
+            return String(localized: "Couldn't prepare the files: \(error.localizedDescription)")
         }
         guard !files.isEmpty else { return nil }
 
@@ -59,7 +59,7 @@ final class UploadCenter {
             }
             let now = Int(Date().timeIntervalSince1970)
             for (index, file) in files.enumerated() {
-                progress = files.count == 1 ? "Uploading…" : "Uploading \(index + 1) of \(files.count)…"
+                progress = files.count == 1 ? String(localized: "Uploading…") : String(localized: "Uploading \(index + 1) of \(files.count)…")
                 let path = (destination.hasSuffix("/") ? destination : destination + "/") + file.lastPathComponent
                 let type = UTType(filenameExtension: file.pathExtension)?.preferredMIMEType ?? "application/octet-stream"
                 _ = try await context.proxy.upload(
@@ -72,7 +72,7 @@ final class UploadCenter {
         } catch {
             progress = nil
             DiagnosticsLog.shared.add("upload", "Upload failed: \(error.localizedDescription)")
-            return "Upload failed: \(error.localizedDescription)"
+            return String(localized: "Upload failed: \(error.localizedDescription)")
         }
     }
 }
@@ -103,7 +103,7 @@ private final class PickerPresenter: NSObject, PHPickerViewControllerDelegate,
             picker = controller
         case .camera:
             guard UIImagePickerController.isSourceTypeAvailable(.camera) else {
-                throw PhotoLibraryError(reason: "This device has no camera.")
+                throw PhotoLibraryError(reason: String(localized: "This device has no camera."))
             }
             let controller = UIImagePickerController()
             controller.sourceType = .camera
@@ -155,7 +155,7 @@ private final class PickerPresenter: NSObject, PHPickerViewControllerDelegate,
         return try await withCheckedThrowingContinuation { continuation in
             _ = provider.loadFileRepresentation(forTypeIdentifier: type) { url, error in
                 guard let url else {
-                    continuation.resume(throwing: error ?? PhotoLibraryError(reason: "The item has no file."))
+                    continuation.resume(throwing: error ?? PhotoLibraryError(reason: String(localized: "The item has no file.")))
                     return
                 }
                 let ext = url.pathExtension.isEmpty ? (UTType(type)?.preferredFilenameExtension ?? "") : url.pathExtension

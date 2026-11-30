@@ -27,6 +27,14 @@ struct PhotoEditorView: View {
         case filters = "Filters"
         case crop = "Crop"
 
+        var title: String {
+            switch self {
+            case .adjust: String(localized: "Adjust")
+            case .filters: String(localized: "Filters")
+            case .crop: String(localized: "Crop")
+            }
+        }
+
         var symbol: String {
             switch self {
             case .adjust: "dial.medium"
@@ -41,6 +49,15 @@ struct PhotoEditorView: View {
         case contrast = "Contrast"
         case saturation = "Saturation"
         case warmth = "Warmth"
+
+        var title: String {
+            switch self {
+            case .exposure: String(localized: "Exposure")
+            case .contrast: String(localized: "Contrast")
+            case .saturation: String(localized: "Saturation")
+            case .warmth: String(localized: "Warmth")
+            }
+        }
 
         var symbol: String {
             switch self {
@@ -63,7 +80,7 @@ struct PhotoEditorView: View {
 
     /// Aspect ratios offered for cropping; nil is the photo's own.
     private static let aspects: [(String, CGFloat?)] = [
-        ("Original", nil), ("Square", 1), ("4:3", 4.0 / 3), ("3:4", 3.0 / 4), ("16:9", 16.0 / 9), ("9:16", 9.0 / 16),
+        (String(localized: "Original"), nil), (String(localized: "Square"), 1), ("4:3", 4.0 / 3), ("3:4", 3.0 / 4), ("16:9", 16.0 / 9), ("9:16", 9.0 / 16),
     ]
 
     /// The crop is drawn over the whole rotated photo, so it's left out while cropping.
@@ -166,7 +183,7 @@ struct PhotoEditorView: View {
                     Button { mode = item } label: {
                         VStack(spacing: 4) {
                             Image(systemName: item.symbol).font(.system(size: 19))
-                            Text(item.rawValue).font(.caption2)
+                            Text(item.title).font(.caption2)
                         }
                         .frame(maxWidth: .infinity)
                         .foregroundStyle(mode == item ? Color.yellow : Color.secondary)
@@ -187,14 +204,14 @@ struct PhotoEditorView: View {
                     Button { adjustment = item } label: {
                         VStack(spacing: 4) {
                             Image(systemName: item.symbol).font(.system(size: 17))
-                            Text(value == 0 ? item.rawValue : "\(Int((value * 100).rounded()))")
+                            Text(value == 0 ? item.title : "\(Int((value * 100).rounded()))")
                                 .font(.caption2.monospacedDigit())
                         }
                         .frame(maxWidth: .infinity, minHeight: 48)
                         .background(adjustment == item ? Color.white.opacity(0.15) : .clear, in: RoundedRectangle(cornerRadius: 10))
                         .foregroundStyle(value == 0 ? Color.primary : Color.yellow)
                     }
-                    .accessibilityLabel(item.rawValue)
+                    .accessibilityLabel(item.title)
                 }
             }
             HStack(spacing: 12) {

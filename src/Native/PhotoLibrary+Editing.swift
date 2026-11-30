@@ -44,7 +44,7 @@ extension PhotoLibrary {
                 } else {
                     let error = info[PHContentEditingInputErrorKey] as? Error
                     continuation.resume(throwing: PhotoLibraryError(
-                        reason: "Couldn't open the photo for editing: \(error?.localizedDescription ?? "no photo returned")"
+                        reason: String(localized: "Couldn't open the photo for editing: \(error?.localizedDescription ?? String(localized: "no photo returned"))")
                     ))
                 }
             }
@@ -58,7 +58,7 @@ extension PhotoLibrary {
         guard let url = input.fullSizeImageURL,
               let source = CGImageSourceCreateWithURL(url as CFURL, nil),
               let thumbnail = CGImageSourceCreateThumbnailAtIndex(source, 0, thumbnailOptions as CFDictionary)
-        else { throw PhotoLibraryError(reason: "The photo couldn't be read for editing.") }
+        else { throw PhotoLibraryError(reason: String(localized: "The photo couldn't be read for editing.")) }
 
         let resources = PHAssetResource.assetResources(for: asset)
         return PhotoEditSession(
@@ -101,7 +101,7 @@ extension PhotoLibrary {
 
     private func renderStill(_ edit: PhotoEdit, input: PHContentEditingInput, into output: PHContentEditingOutput) throws {
         guard let url = input.fullSizeImageURL, let original = CIImage(contentsOf: url) else {
-            throw PhotoLibraryError(reason: "The photo couldn't be read for editing.")
+            throw PhotoLibraryError(reason: String(localized: "The photo couldn't be read for editing."))
         }
         let edited = edit.apply(to: original.oriented(Self.orientation(of: input)))
             .settingProperties(Self.uprightProperties(original.properties))
@@ -118,7 +118,7 @@ extension PhotoLibrary {
     /// Live Photo keeps its orientation.
     private func renderLive(_ edit: PhotoEdit, input: PHContentEditingInput, into output: PHContentEditingOutput) async throws {
         guard let context = PHLivePhotoEditingContext(livePhotoEditingInput: input) else {
-            throw PhotoLibraryError(reason: "The Live Photo couldn't be opened for editing.")
+            throw PhotoLibraryError(reason: String(localized: "The Live Photo couldn't be opened for editing."))
         }
         let orientation = context.orientation
         context.frameProcessor = { frame, _ in
@@ -131,7 +131,7 @@ extension PhotoLibrary {
                     continuation.resume()
                 } else {
                     continuation.resume(throwing: PhotoLibraryError(
-                        reason: "Couldn't save the Live Photo: \(error?.localizedDescription ?? "unknown error")"
+                        reason: String(localized: "Couldn't save the Live Photo: \(error?.localizedDescription ?? String(localized: "unknown error"))")
                     ))
                 }
             }

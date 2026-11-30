@@ -78,7 +78,7 @@ struct SettingsView: View {
             }
             .sheet(isPresented: $showsAddAccount) {
                 ServerSetupView(
-                    title: "Add Account",
+                    title: String(localized: "Add Account"),
                     isBusy: model.isSigningIn,
                     onCancel: { showsAddAccount = false }
                 ) { input in

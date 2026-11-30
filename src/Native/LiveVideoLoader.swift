@@ -30,7 +30,7 @@ actor LiveVideoLoader {
         let folder = folder
         let task = Task<URL, Error> {
             let (download, response) = try await session.download(from: url)
-            try HTTP.require(200, response, context: "Loading the Live Photo")
+            try HTTP.require(200, response, context: String(localized: "Loading the Live Photo"))
             // AVPlayer picks the format from the extension.
             let ext = response.mimeType == "video/quicktime" ? "mov" : "mp4"
             try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)

@@ -51,16 +51,16 @@ struct HeaderState: Decodable, Equatable {
         case "places" where parts.count >= 2, "tags" where parts.count >= 2:
             return parts.last ?? ""
         case "folders":
-            return parts.count > 1 ? parts.last ?? "" : "Folders"
+            return parts.count > 1 ? parts.last ?? "" : String(localized: "Folders")
         case "search":
             let q = URLComponents(string: "?" + query)?.queryItems?.first { $0.name == "q" }?.value
-            return q.map { "“\($0)”" } ?? "Search"
-        case "favorites": return "Favorites"
-        case "videos": return "Videos"
-        case "archive": return "Archive"
-        case "thisday": return "On this day"
-        case "map": return "Map"
-        case "trash": return "Trash"
+            return q.map { "“\($0)”" } ?? String(localized: "Search")
+        case "favorites": return String(localized: "Favorites")
+        case "videos": return String(localized: "Videos")
+        case "archive": return String(localized: "Archive")
+        case "thisday": return String(localized: "On this day")
+        case "map": return String(localized: "Map")
+        case "trash": return String(localized: "Trash")
         default: return ""
         }
     }

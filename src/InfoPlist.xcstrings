@@ -1,0 +1,256 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "comment": "Cloudroll uses the camera when you take a photo or video to upload to your Nextcloud.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll uses the camera when you take a photo or video to upload to your Nextcloud."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll verwendet die Kamera, wenn du ein Foto oder Video aufnimmst, um es in deine Nextcloud hochzuladen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll utilise l’appareil photo lorsque vous prenez une photo ou une vidéo à envoyer sur votre Nextcloud."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll usa la cámara cuando haces una foto o un vídeo para subirlo a tu Nextcloud."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll usa a câmera quando você tira uma foto ou grava um vídeo para enviar ao seu Nextcloud."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Cloudroll records sound with videos you take to upload to your Nextcloud.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll records sound with videos you take to upload to your Nextcloud."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll nimmt den Ton zu Videos auf, die du aufnimmst, um sie in deine Nextcloud hochzuladen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll enregistre le son des vidéos que vous filmez pour les envoyer sur votre Nextcloud."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll graba el sonido de los vídeos que haces para subirlos a tu Nextcloud."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll grava o som dos vídeos que você faz para enviá-los ao seu Nextcloud."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "comment": "Cloudroll saves the photos and videos you choose from your Nextcloud to this device.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll saves the photos and videos you choose from your Nextcloud to this device."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll sichert die Fotos und Videos, die du aus deiner Nextcloud auswählst, auf diesem Gerät."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll enregistre sur cet appareil les photos et vidéos que vous choisissez dans votre Nextcloud."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll guarda en este dispositivo las fotos y vídeos que eliges de tu Nextcloud."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll salva neste aparelho as fotos e vídeos que você escolhe do seu Nextcloud."
+          }
+        }
+      }
+    },
+    "NSFaceIDUsageDescription": {
+      "comment": "Cloudroll uses Face ID to unlock when you've turned on the lock in its settings.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll uses Face ID to unlock when you've turned on the lock in its settings."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll verwendet Face ID zum Entsperren, wenn du die Sperre in den Einstellungen aktiviert hast."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll utilise Face ID pour se déverrouiller lorsque vous avez activé le verrouillage dans ses réglages."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll usa Face ID para desbloquearse cuando has activado el bloqueo en sus ajustes."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll usa o Face ID para desbloquear quando você ativa o bloqueio nos ajustes dele."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "comment": "Cloudroll shows the photos and videos on this device in your Memories timeline, next to the ones on your Nextcloud.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll shows the photos and videos on this device in your Memories timeline, next to the ones on your Nextcloud."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll zeigt die Fotos und Videos auf diesem Gerät in deiner Memories-Zeitleiste neben denen in deiner Nextcloud."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll affiche les photos et vidéos de cet appareil dans votre chronologie Memories, à côté de celles de votre Nextcloud."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll muestra las fotos y vídeos de este dispositivo en tu cronología de Memories, junto a los de tu Nextcloud."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll mostra as fotos e vídeos deste aparelho na sua linha do tempo do Memories, ao lado dos que estão no seu Nextcloud."
+          }
+        }
+      }
+    },
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
