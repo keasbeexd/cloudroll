@@ -60,53 +60,56 @@ Released 2026-11-18: https://apps.apple.com/us/app/cloudroll-for-memories/id6834
 - [ ] Check the layout on iPad and iPhone Duo:
   - [x] iPad portrait and iPhone Duo closed, in the simulator
   - [ ] Portrait and landscape on iPad and iPhone: run the Screenshots workflow with suite `layout` (`LayoutTests`) and review the shots
-  - [ ] Split View and Stage Manager on iPad, iPhone Duo open: XCUITest on CI can't resize the window or open the Duo, and there's no iPad, Duo or Mac to check by hand. Ask the 1.2 TestFlight testers with those devices instead
+  - [ ] Split View and Stage Manager on iPad, iPhone Duo open: XCUITest on CI can't resize the window or open the Duo, and there's no iPad, Duo or Mac to check by hand. Ask the TestFlight beta testers with those devices instead
 - [x] 13-inch iPad screenshots (required for a universal app) and iPhone Duo outer display screenshots (badge now, required from April 2027), from the Screenshots workflow; the Duo simulator can't be opened from CI, so there are no inner display shots
 - [x] Product page header asset (5244 x 2950) in the App Store "Header and Search Results" slot
 
-### 1.2: Faster
+### 1.2: Faster, and the public beta
 
-The first connection and thumbnails sometimes take a while. Measure first, then fix the slowest step.
+The first connection and thumbnails sometimes take a while. Measure first, then fix the slowest step. Kept small so it ships after one TestFlight week; anything that can't be tested here waits for the beta testers.
 
 - [x] Timing in Diagnostics: the steps of opening an account (describe, assets, local server), the shell page's wait for the request token, and any proxied request slower than 500 ms
-- [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
 - [x] Load the whole Memories page (to find where the scripts are) only when the assets need downloading, not on every launch
 - [x] Fetch the request token while the assets are checked, which also opens the proxy's connection and Nextcloud session early
-- [ ] Share one connection between `describe` and the proxy, if the timings show the second TLS handshake matters
-- [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today)
 - [x] Phone thumbnails: no iCloud download unless PhotoKit has no local version, and a memory cache of encoded thumbnails
-- [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
-- [ ] Confirm the web view caches proxied previews between launches
-- [ ] Open the last known shell straight away and check `describe` in the background, reloading only when Memories changed (last: the riskiest change)
 - [x] Version 1.2; the App Store upload workflow takes the version from `config/project.yml` unless one is typed in
-- [ ] About a week of internal TestFlight testing (the maintainer only) before App Review
+- [x] "Join the Beta" row in Settings with the external group's public link (`Beta.joinURL`), hidden in TestFlight builds; the link in the README
+- [ ] The link on the site
+- [ ] About a week of internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics
+- [ ] At most one more speed fix before App Review, whichever the timings point to (see 1.3)
 
-### 1.3: Backup and the public beta
-
-- [x] "Join the Beta" row in Settings (`Beta.joinURL`), hidden while the link is nil and in TestFlight builds
-- [ ] External testing group in TestFlight (its first build goes through Beta App Review), then its public link in `Beta.joinURL`, the README and on the site
-
-- [ ] Camera roll backup to Nextcloud in the background (background URLSession, `BGProcessingTask`), never overwriting, into the timeline folder
-- [ ] Share extension: "Upload to Nextcloud" from Photos and other apps
-
-### Translations
+### 1.3: Translations
 
 Cloudroll's own text is English only, though the listing is in 174 countries and many Nextcloud users are in Germany and France. Memories' web interface is already translated by its own `memories-l10n.js`.
 
 - [ ] Move the app's text to a String Catalog (`Localizable.xcstrings`), with `InfoPlist.xcstrings` for the permission texts
 - [ ] Check that Memories' web interface follows the iPhone's language in the shell page
-- [ ] German and French first, then Spanish, Italian, Dutch; contributors through a translation platform (e.g. Weblate's free hosting for open source)
+- [ ] German and French first, checked by native-speaking beta testers; then Spanish, Italian, Dutch, with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [ ] Translated App Store listing and screenshots for those languages
+- [ ] Speed fixes the 1.2 timings call for:
+  - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today)
+  - [ ] Share one connection between `describe` and the proxy, if the second TLS handshake shows up
+  - [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
+  - [ ] Confirm the web view caches proxied previews between launches
+- [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
 
-### Widgets
+### 1.4: Widgets
 
 - [ ] Widget extension with an App Group shared with the app (the credential stays in a shared Keychain group)
 - [ ] "On this day" and random photo widgets, small to large, plus a Lock Screen size; tapping opens the photo in the viewer
 - [ ] Thumbnails cached on disk by the app for the widget, since a widget has little time and memory to fetch from Nextcloud
 
+### 1.5: Backup
+
+The biggest feature, and the one that can lose or duplicate photos if it's wrong, so it goes to the beta group for longer than one week.
+
+- [ ] Camera roll backup to Nextcloud in the background (background URLSession, `BGProcessingTask`), never overwriting, into the timeline folder
+- [ ] Share extension: "Upload to Nextcloud" from Photos and other apps
+
 ### Later
 
-- [ ] Mac (iPad app on Apple Silicon): check the layout, then allow it in App Store Connect
+- [ ] Open the last known shell straight away and check `describe` in the background, reloading only when Memories changed (the riskiest speed change)
+- [ ] Mac (iPad app on Apple Silicon): check the layout with beta testers on a Mac, then allow it in App Store Connect
 - [ ] Offline albums served by the local server
 - [ ] Shortcuts and Siri actions
 - [ ] AirPlay and slideshows

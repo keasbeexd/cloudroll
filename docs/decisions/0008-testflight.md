@@ -23,7 +23,7 @@ Date: 2026-10-27
 
 Version 1.0 is submitted for review straight from the uploaded build, without a TestFlight round (decided 2026-11-13); TestFlight starts with the next update.
 
-From 1.2 each version gets about a week in TestFlight's internal group (the maintainer) before App Review. From 1.3 an external group with a public link joins; Settings offers that link as "Join the Beta" once `Beta.joinURL` is set, except in TestFlight builds. The workflow's version input defaults to `MARKETING_VERSION` in `config/project.yml`, so the version is bumped there.
+From 1.2 each version gets about a week in TestFlight's internal group (the maintainer) before App Review. An external group with a public link (https://testflight.apple.com/join/sQmpDCBZ) is open from 1.2; Settings offers it as "Join the Beta" (`Beta.joinURL`), except in TestFlight builds, which already are the beta. Each new version's first build for the external group goes through Beta App Review. The workflow's version input defaults to `MARKETING_VERSION` in `config/project.yml`, so the version is bumped there.
 
 ## Consequences
 

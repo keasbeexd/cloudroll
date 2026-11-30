@@ -1,11 +1,10 @@
 import Foundation
 import StoreKit
 
-/// The public TestFlight beta (roadmap 1.3).
+/// The public TestFlight beta.
 enum Beta {
-    /// The external group's public link. Nil until that group opens, which hides
-    /// "Join the Beta" in Settings.
-    static let joinURL: URL? = nil
+    /// The external group's public link. Setting it to nil hides "Join the Beta" in Settings.
+    static let joinURL: URL? = URL(string: "https://testflight.apple.com/join/sQmpDCBZ")
 
     /// TestFlight builds already are the beta, so they don't offer to join it.
     static var isTestFlight: Bool {
