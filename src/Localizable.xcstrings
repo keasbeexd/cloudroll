@@ -1,7 +1,7 @@
 {
   "sourceLanguage": "en",
   "strings": {
-    "%1$@ failed: the server answered with HTTP %2$lld.": {
+    "%@ failed: the server answered with HTTP %lld.": {
       "localizations": {
         "de": {
           "stringUnit": {
@@ -13,38 +13,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ a échoué : le serveur a répondu HTTP %2$lld."
-          }
-        }
-      }
-    },
-    "%1$@ · %2$@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@"
-          }
-        }
-      }
-    },
-    "%1$lld already on this %2$@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$lld schon auf diesem %2$@"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$lld déjà sur cet %2$@"
           }
         }
       }
@@ -77,6 +45,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ n’est pas disponible ici."
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%lld already on this %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld schon auf diesem %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld déjà sur cet %2$@"
           }
         }
       }
@@ -1633,22 +1633,6 @@
         }
       }
     },
-    "None": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aucun"
-          }
-        }
-      }
-    },
     "Not Now": {
       "localizations": {
         "de": {
@@ -3009,7 +2993,7 @@
         }
       }
     },
-    "Uploading %1$lld of %2$lld…": {
+    "Uploading %lld of %lld…": {
       "localizations": {
         "de": {
           "stringUnit": {

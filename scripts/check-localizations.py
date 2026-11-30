@@ -25,11 +25,14 @@ def main() -> int:
             for unit in file.iter(f"{{{NS['x']}}}trans-unit"):
                 if unit.get("translate") == "no":
                     continue
+                source = unit.find("x:source", NS)
+                # Empty strings (e.g. a blank title) need no translation.
+                if source is None or not (source.text or "").strip():
+                    continue
                 total += 1
                 target = unit.find("x:target", NS)
                 if target is None or not (target.text or "").strip():
-                    source = unit.find("x:source", NS)
-                    missing.append(f"{file.get('original')}: {source.text if source is not None else unit.get('id')}")
+                    missing.append(f"{file.get('original')}: {source.text}")
         print(f"== {xliff.name} ({language}): {total} strings, {len(missing)} without a translation")
         for line in missing:
             print("   " + line)
