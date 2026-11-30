@@ -1041,6 +1041,46 @@
         }
       }
     },
+    "Cloudroll follows the language chosen for it in the Settings app. Memories follows the language in your Nextcloud account's personal settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll folgt der Sprache, die in der App „Einstellungen“ dafür gewählt ist. Memories folgt der Sprache in den persönlichen Einstellungen deines Nextcloud-Accounts."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll suit la langue choisie pour lui dans l’app Réglages. Memories suit la langue des paramètres personnels de votre compte Nextcloud."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll usa el idioma elegido para él en la app Ajustes. Memories usa el idioma de la configuración personal de tu cuenta de Nextcloud."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll usa o idioma escolhido para ele no app Ajustes. O Memories usa o idioma das configurações pessoais da sua conta do Nextcloud."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll usa la lingua scelta per lui nell'app Impostazioni. Memories usa la lingua delle impostazioni personali del tuo account Nextcloud."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll volgt de taal die je ervoor kiest in de Instellingen-app. Memories volgt de taal in de persoonlijke instellingen van je Nextcloud-account."
+          }
+        }
+      }
+    },
     "Cloudroll is free and open source. If it's useful to you, a tip helps cover development costs and the hours that go into it.": {
       "localizations": {
         "de": {
@@ -3117,6 +3157,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Doe mee aan de bèta"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprache"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lingua"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taal"
           }
         }
       }

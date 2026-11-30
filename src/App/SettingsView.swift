@@ -49,6 +49,21 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    // iOS's own page for Cloudroll, where its language is chosen.
+                    Link(destination: URL(string: UIApplication.openSettingsURLString)!) {
+                        HStack {
+                            Label("Language", systemImage: "globe")
+                                .foregroundStyle(.primary)
+                            Spacer()
+                            Text(Self.currentLanguage)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                } footer: {
+                    Text("Cloudroll follows the language chosen for it in the Settings app. Memories follows the language in your Nextcloud account's personal settings.")
+                }
+
+                Section {
                     NavigationLink {
                         AppIconPicker(selected: $icon)
                     } label: {
@@ -102,6 +117,13 @@ struct SettingsView: View {
                 Text("Photos on this \(ThisDevice.name) aren't touched. Cloudroll forgets this account and revokes its app password.")
             }
         }
+    }
+
+    /// The language Cloudroll is shown in, named in that language (e.g. "Deutsch").
+    private static var currentLanguage: String {
+        let code = Bundle.main.preferredLocalizations.first ?? "en"
+        let locale = Locale(identifier: code)
+        return locale.localizedString(forIdentifier: code)?.localizedCapitalized ?? code
     }
 
     private var accountsSection: some View {
