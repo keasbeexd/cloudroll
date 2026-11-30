@@ -25,6 +25,8 @@ Version 1.0 is submitted for review straight from the uploaded build, without a 
 
 From 1.2 each version gets about a week in TestFlight's internal group (the maintainer) before App Review. An external group with a public link (https://testflight.apple.com/join/sQmpDCBZ) is open from 1.2; Settings offers it as "Join the Beta" (`Beta.joinURL`), except in TestFlight builds, which already are the beta. Each new version's first build for the external group goes through Beta App Review. The workflow's version input defaults to `MARKETING_VERSION` in `config/project.yml`, so the version is bumped there.
 
+From 1.2 a second workflow, App Store release (`.github/workflows/app-store-release.yml`, `scripts/asc-release.py`), does what used to be done by hand in App Store Connect: it creates or finds the version, attaches the newest processed build, writes the listing in every language from `docs/app-store/locales/`, copies the App Review details from the live version, and with `submit` sends it to App Review. It uses the same API key. Run it once without `submit` to check the result in App Store Connect first.
+
 ## Consequences
 
 - The first run may fail if the account still has an agreement to accept (Paid Apps agreement for tips) or no app record; App Store Connect shows what's missing.

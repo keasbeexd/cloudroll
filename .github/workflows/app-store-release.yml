@@ -1,0 +1,57 @@
+name: App Store release
+
+# Started by hand (Actions → App Store release → Run workflow), after App Store upload
+# has delivered the build and App Store Connect has processed it. Prepares the App Store
+# version: attaches the newest build, writes the listing in every language from
+# docs/app-store/locales/, and carries over the App Review details. With "submit" it
+# also sends the version to App Review. Uses the same API key secrets as the upload
+# (docs/decisions/0008-testflight.md); scripts/asc-release.py does the work.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "App version to release (e.g. 1.2)"
+        required: true
+      submit:
+        description: "Send it to App Review (leave off to only prepare it)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check secrets
+        run: |
+          for name in ASC_KEY_ID ASC_ISSUER_ID; do
+            if [ -z "${!name}" ]; then echo "Missing secret $name" >&2; exit 1; fi
+          done
+      - name: Install the API key
+        run: |
+          mkdir -p "$RUNNER_TEMP/asc"
+          printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey.p8"
+          echo "ASC_KEY_PATH=$RUNNER_TEMP/asc/AuthKey.p8" >> "$GITHUB_ENV"
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      - name: Install PyJWT
+        run: python3 -m pip install --quiet "pyjwt[crypto]==2.10.1"
+      - name: Prepare or submit
+        run: |
+          if [ "$SUBMIT" = "true" ]; then
+            python3 scripts/asc-release.py --version "$VERSION" --submit
+          else
+            python3 scripts/asc-release.py --version "$VERSION"
+          fi
+        env:
+          VERSION: ${{ inputs.version }}
+          SUBMIT: ${{ inputs.submit }}
+      - name: Remove the API key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/asc"
