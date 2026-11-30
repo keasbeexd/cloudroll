@@ -14,6 +14,18 @@
             "state": "translated",
             "value": "%1$@ a échoué : le serveur a répondu HTTP %2$lld."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ falló: el servidor respondió con HTTP %2$lld."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ falhou: o servidor respondeu com HTTP %2$lld."
+          }
         }
       }
     },
@@ -29,6 +41,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ n’est pas disponible pour cette photo."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ no está disponible para esta foto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ não está disponível para esta foto."
           }
         }
       }
@@ -46,6 +70,18 @@
             "state": "translated",
             "value": "%@ n’est pas disponible ici."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ no está disponible aquí."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ não está disponível aqui."
+          }
         }
       }
     },
@@ -58,6 +94,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ · %2$@"
@@ -78,6 +126,18 @@
             "state": "translated",
             "value": "%1$lld déjà sur cet %2$@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld ya en este %2$@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld já neste %2$@"
+          }
         }
       }
     },
@@ -93,6 +153,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld n’ont pas pu être téléchargés"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld no se pudieron descargar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld não puderam ser baixados"
           }
         }
       }
@@ -110,6 +182,18 @@
             "state": "translated",
             "value": "Comptes"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuentas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contas"
+          }
         }
       }
     },
@@ -125,6 +209,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajouter un compte"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir cuenta"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar conta"
           }
         }
       }
@@ -142,6 +238,18 @@
             "state": "translated",
             "value": "Ajouter à l’album"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir al álbum"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar ao álbum"
+          }
         }
       }
     },
@@ -157,6 +265,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajuster"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustar"
           }
         }
       }
@@ -174,6 +294,18 @@
             "state": "translated",
             "value": "Album"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Álbum"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Álbum"
+          }
         }
       }
     },
@@ -189,6 +321,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Toutes les photos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las fotos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as fotos"
           }
         }
       }
@@ -206,6 +350,18 @@
             "state": "translated",
             "value": "Autoriser l’accès"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir acceso"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir acesso"
+          }
         }
       }
     },
@@ -221,6 +377,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ouverture"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apertura"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abertura"
           }
         }
       }
@@ -238,6 +406,18 @@
             "state": "translated",
             "value": "Icône de l’app"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icono de la app"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ícone do app"
+          }
         }
       }
     },
@@ -253,6 +433,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Archives"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archivo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arquivo"
           }
         }
       }
@@ -270,6 +462,18 @@
             "state": "translated",
             "value": "Format"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proporción"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proporção"
+          }
         }
       }
     },
@@ -285,6 +489,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Retour"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrás"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar"
           }
         }
       }
@@ -302,6 +518,18 @@
             "state": "translated",
             "value": "Annuler"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
         }
       }
     },
@@ -317,6 +545,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Annuler la sélection"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar selección"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar seleção"
           }
         }
       }
@@ -334,6 +574,18 @@
             "state": "translated",
             "value": "La vérification de Memories"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La comprobación de Memories"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A verificação do Memories"
+          }
         }
       }
     },
@@ -349,6 +601,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Choisir des fichiers"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir archivos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolher arquivos"
           }
         }
       }
@@ -366,6 +630,18 @@
             "state": "translated",
             "value": "Chrome"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cromo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cromo"
+          }
         }
       }
     },
@@ -382,6 +658,18 @@
             "state": "translated",
             "value": "Fermer"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar"
+          }
         }
       }
     },
@@ -394,6 +682,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Cloudroll"
@@ -414,6 +714,18 @@
             "state": "translated",
             "value": "Cloudroll peut afficher les photos et vidéos de cet %@ dans votre chronologie Memories. Les photos déjà sur votre serveur n’apparaissent qu’une fois. Rien n’est envoyé."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll puede mostrar las fotos y vídeos de este %@ en tu cronología de Memories. Las fotos que ya están en tu servidor aparecen solo una vez. No se sube nada."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll pode mostrar as fotos e vídeos deste %@ na sua linha do tempo do Memories. Fotos que já estão no seu servidor aparecem só uma vez. Nada é enviado."
+          }
         }
       }
     },
@@ -429,6 +741,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cloudroll est gratuit et open source. S’il vous est utile, un pourboire aide à couvrir les frais de développement et les heures qui y sont consacrées."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll es gratuito y de código abierto. Si te resulta útil, una propina ayuda a cubrir los costes de desarrollo y las horas que se le dedican."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll é gratuito e de código aberto. Se ele for útil para você, uma gorjeta ajuda a cobrir os custos de desenvolvimento e as horas dedicadas a ele."
           }
         }
       }
@@ -446,6 +770,18 @@
             "state": "translated",
             "value": "Cloudroll est verrouillé"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll está bloqueado"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll está bloqueado"
+          }
         }
       }
     },
@@ -461,6 +797,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cloudroll n’est pas autorisé à ajouter des photos. Autorisez-le dans Réglages → Cloudroll → Photos."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll no tiene permiso para añadir fotos. Permítelo en Ajustes → Cloudroll → Fotos."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll não tem permissão para adicionar fotos. Permita em Ajustes → Cloudroll → Fotos."
           }
         }
       }
@@ -478,6 +826,18 @@
             "state": "translated",
             "value": "Cloudroll se verrouille dès que vous le quittez. Votre code fonctionne aussi."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll se bloquea cada vez que sales. Tu código también funciona."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll é bloqueado sempre que você sai dele. Seu código também funciona."
+          }
         }
       }
     },
@@ -493,6 +853,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réglages de Cloudroll"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de Cloudroll"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes do Cloudroll"
           }
         }
       }
@@ -510,6 +882,18 @@
             "state": "translated",
             "value": "Cloudroll a cessé d’essayer de joindre %@. Vérifiez qu’il est en ligne, puis réessayez, ou changez de compte dans les réglages."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudroll dejó de intentar conectar con %@. Comprueba que esté en línea y vuelve a intentarlo, o cambia de cuenta en Ajustes."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Cloudroll parou de tentar acessar %@. Verifique se ele está online e tente de novo, ou troque de conta nos Ajustes."
+          }
         }
       }
     },
@@ -526,6 +910,18 @@
             "state": "translated",
             "value": "Connexion à %@…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando con %@…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando a %@…"
+          }
         }
       }
     },
@@ -538,6 +934,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraste"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contraste"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Contraste"
@@ -558,6 +966,18 @@
             "state": "translated",
             "value": "Impossible de changer l’icône"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo cambiar el icono"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível alterar o ícone"
+          }
         }
       }
     },
@@ -573,6 +993,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modification impossible"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo editar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível editar"
           }
         }
       }
@@ -590,6 +1022,18 @@
             "state": "translated",
             "value": "Impossible d’encoder la photo en JPEG."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo codificar la foto como JPEG."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível codificar a foto como JPEG."
+          }
         }
       }
     },
@@ -605,6 +1049,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible de trouver où le serveur publie les scripts de Memories."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró dónde publica el servidor los scripts de Memories."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível encontrar onde o servidor publica os scripts do Memories."
           }
         }
       }
@@ -622,6 +1078,18 @@
             "state": "translated",
             "value": "Impossible de charger Memories"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo cargar Memories"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar o Memories"
+          }
         }
       }
     },
@@ -637,6 +1105,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible de charger la photo : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo cargar la foto: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar a foto: %@"
           }
         }
       }
@@ -654,6 +1134,18 @@
             "state": "translated",
             "value": "Impossible d’ouvrir la photo pour la modifier : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo abrir la foto para editarla: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir a foto para edição: %@"
+          }
         }
       }
     },
@@ -669,6 +1161,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible d’ouvrir la page de connexion."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo abrir la página de inicio de sesión."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir a página de login."
           }
         }
       }
@@ -686,6 +1190,18 @@
             "state": "translated",
             "value": "Impossible de préparer les fichiers : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron preparar los archivos: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível preparar os arquivos: %@"
+          }
         }
       }
     },
@@ -701,6 +1217,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible d’enregistrer le choix d’albums : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo guardar la selección de álbumes: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível salvar a escolha de álbuns: %@"
           }
         }
       }
@@ -718,6 +1246,18 @@
             "state": "translated",
             "value": "Impossible d’enregistrer la Live Photo : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo guardar la Live Photo: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível salvar a Live Photo: %@"
+          }
         }
       }
     },
@@ -733,6 +1273,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Recadrer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recortar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recortar"
           }
         }
       }
@@ -750,6 +1302,18 @@
             "state": "translated",
             "value": "Compte actuel"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuenta actual"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conta atual"
+          }
         }
       }
     },
@@ -765,6 +1329,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar"
           }
         }
       }
@@ -782,6 +1358,18 @@
             "state": "translated",
             "value": "Supprimer de Nextcloud uniquement"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar solo de Nextcloud"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar só do Nextcloud"
+          }
         }
       }
     },
@@ -797,6 +1385,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer de cet %@ et de Nextcloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar de este %@ y de Nextcloud"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar deste %@ e do Nextcloud"
           }
         }
       }
@@ -814,6 +1414,18 @@
             "state": "translated",
             "value": "Supprimer de cet %@ uniquement"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar solo de este %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar só deste %@"
+          }
         }
       }
     },
@@ -829,6 +1441,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diagnostic"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnóstico"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnóstico"
           }
         }
       }
@@ -846,6 +1470,18 @@
             "state": "translated",
             "value": "Ignorer les modifications"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar cambios"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar alterações"
+          }
         }
       }
     },
@@ -862,6 +1498,18 @@
             "state": "translated",
             "value": "Ignorer vos modifications ?"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Descartar los cambios?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar as alterações?"
+          }
         }
       }
     },
@@ -874,6 +1522,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -894,6 +1554,18 @@
             "state": "translated",
             "value": "Le téléchargement"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La descarga"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O download"
+          }
         }
       }
     },
@@ -909,6 +1581,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le téléchargement de %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La descarga de %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O download de %@"
           }
         }
       }
@@ -926,6 +1610,18 @@
             "state": "translated",
             "value": "Téléchargement de %lld fichiers…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargando %lld archivos…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixando %lld arquivos…"
+          }
         }
       }
     },
@@ -941,6 +1637,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le téléchargement nécessite le serveur Memories local, qui ne fonctionne pas."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para descargar se necesita el servidor local de Memories, que no está en marcha."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para baixar é preciso o servidor local do Memories, que não está em execução."
           }
         }
       }
@@ -958,6 +1666,18 @@
             "state": "translated",
             "value": "Téléchargement…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargando…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixando…"
+          }
         }
       }
     },
@@ -973,6 +1693,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modifier"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
           }
         }
       }
@@ -990,6 +1722,18 @@
             "state": "translated",
             "value": "La modification n’est pas disponible pour cette photo."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La edición no está disponible para esta foto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A edição não está disponível para esta foto."
+          }
         }
       }
     },
@@ -1005,6 +1749,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez l’adresse https:// complète de votre Nextcloud, par exemple https://cloud.example.com"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce la dirección https:// completa de tu Nextcloud, por ejemplo https://cloud.example.com"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite o endereço https:// completo do seu Nextcloud, por exemplo https://cloud.example.com"
           }
         }
       }
@@ -1022,6 +1778,18 @@
             "state": "translated",
             "value": "Exposition"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exposición"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exposição"
+          }
         }
       }
     },
@@ -1037,6 +1805,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fondu"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desvanecer"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbotado"
           }
         }
       }
@@ -1054,6 +1834,18 @@
             "state": "translated",
             "value": "Favori"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorito"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoritar"
+          }
         }
       }
     },
@@ -1069,6 +1861,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favoris"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoritos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoritos"
           }
         }
       }
@@ -1086,6 +1890,18 @@
             "state": "translated",
             "value": "La récupération d’un jeton de requête"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La obtención de un token de solicitud"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A obtenção de um token de solicitação"
+          }
         }
       }
     },
@@ -1101,6 +1917,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pellicule"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Película"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filme"
           }
         }
       }
@@ -1118,6 +1946,18 @@
             "state": "translated",
             "value": "Filtres"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtros"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtros"
+          }
         }
       }
     },
@@ -1133,6 +1973,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La finalisation de la connexion"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La finalización del inicio de sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A finalização do login"
           }
         }
       }
@@ -1150,6 +2002,18 @@
             "state": "translated",
             "value": "Dossiers"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carpetas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pastas"
+          }
         }
       }
     },
@@ -1165,6 +2029,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Heure dorée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora dorada"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora dourada"
           }
         }
       }
@@ -1182,6 +2058,18 @@
             "state": "translated",
             "value": "Grille"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuadrícula"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grade"
+          }
         }
       }
     },
@@ -1194,6 +2082,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://cloud.example.com"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://cloud.example.com"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "https://cloud.example.com"
@@ -1214,6 +2114,18 @@
             "state": "translated",
             "value": "Infos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Información"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informações"
+          }
         }
       }
     },
@@ -1229,6 +2141,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Instantané"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantánea"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantâneo"
           }
         }
       }
@@ -1246,6 +2170,18 @@
             "state": "translated",
             "value": "Rejoindre la bêta"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unirse a la beta"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Participar da beta"
+          }
         }
       }
     },
@@ -1262,6 +2198,18 @@
             "state": "translated",
             "value": "Objectif"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetivo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lente"
+          }
         }
       }
     },
@@ -1274,6 +2222,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Live"
@@ -1294,6 +2254,18 @@
             "state": "translated",
             "value": "Le chargement de la Live Photo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La carga de la Live Photo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O carregamento da Live Photo"
+          }
         }
       }
     },
@@ -1309,6 +2281,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le chargement de la page Memories"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La carga de la página de Memories"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O carregamento da página do Memories"
           }
         }
       }
@@ -1326,6 +2310,18 @@
             "state": "translated",
             "value": "Le chargement de la photo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La carga de la foto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O carregamento da foto"
+          }
         }
       }
     },
@@ -1341,6 +2337,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chargement des pourboires…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando propinas…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregando gorjetas…"
           }
         }
       }
@@ -1358,6 +2366,18 @@
             "state": "translated",
             "value": "Carte"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa"
+          }
         }
       }
     },
@@ -1373,6 +2393,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Memories n’a renvoyé aucun détail pour cette photo."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories no devolvió detalles de esta foto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Memories não retornou detalhes desta foto."
           }
         }
       }
@@ -1390,6 +2422,18 @@
             "state": "translated",
             "value": "Memories n’a pas indiqué quels fichiers partager."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories no indicó qué archivos compartir."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Memories não indicou quais arquivos compartilhar."
+          }
         }
       }
     },
@@ -1405,6 +2449,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Memories n’est pas installé sur ce Nextcloud. Demandez à votre administrateur de l’installer depuis la boutique d’apps Nextcloud."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories no está instalado en este Nextcloud. Pide a tu administrador que lo instale desde la tienda de apps de Nextcloud."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Memories não está instalado neste Nextcloud. Peça ao administrador para instalá-lo pela loja de apps do Nextcloud."
           }
         }
       }
@@ -1422,6 +2478,18 @@
             "state": "translated",
             "value": "Memories a indiqué une adresse inattendue (%@) ; elle n’a donc pas été ouverte."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories indicó una dirección inesperada (%@), así que no se abrió."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Memories informou um endereço inesperado (%@), então ele não foi aberto."
+          }
         }
       }
     },
@@ -1438,6 +2506,18 @@
             "state": "translated",
             "value": "Memories a envoyé une liste de partage illisible : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories envió una lista de archivos para compartir ilegible: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Memories enviou uma lista de compartilhamento ilegível: %@"
+          }
         }
       }
     },
@@ -1450,6 +2530,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mono"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mono"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Mono"
@@ -1470,6 +2562,18 @@
             "state": "translated",
             "value": "Plus"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais"
+          }
         }
       }
     },
@@ -1485,6 +2589,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nextcloud n’a pas accepté le mot de passe d’application enregistré. Il a peut-être été révoqué ; déconnectez-vous puis reconnectez-vous."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nextcloud no aceptó la contraseña de app guardada. Puede que se haya revocado; cierra sesión y vuelve a iniciarla."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Nextcloud não aceitou a senha de app salva. Ela pode ter sido revogada; saia e entre de novo."
           }
         }
       }
@@ -1502,6 +2618,18 @@
             "state": "translated",
             "value": "Nextcloud uniquement"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo Nextcloud"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só Nextcloud"
+          }
         }
       }
     },
@@ -1517,6 +2645,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Serveur Nextcloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor Nextcloud"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor Nextcloud"
           }
         }
       }
@@ -1534,6 +2674,18 @@
             "state": "translated",
             "value": "Aucun détail"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin detalles"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem detalhes"
+          }
         }
       }
     },
@@ -1549,6 +2701,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "aucune image renvoyée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no se devolvió ninguna imagen"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nenhuma imagem retornada"
           }
         }
       }
@@ -1566,6 +2730,18 @@
             "state": "translated",
             "value": "Aucune photo de l’appareil avec l’AUID %@."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ninguna foto del dispositivo con AUID %@."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma foto do aparelho com AUID %@."
+          }
         }
       }
     },
@@ -1581,6 +2757,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aucune photo de l’appareil avec l’ID %lld."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ninguna foto del dispositivo con ID %lld."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma foto do aparelho com ID %lld."
           }
         }
       }
@@ -1598,6 +2786,18 @@
             "state": "translated",
             "value": "aucune photo renvoyée"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no se devolvió ninguna foto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nenhuma foto retornada"
+          }
         }
       }
     },
@@ -1614,6 +2814,18 @@
             "state": "translated",
             "value": "Aucun problème enregistré"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se han registrado problemas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum problema registrado"
+          }
         }
       }
     },
@@ -1626,6 +2838,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noir"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noir"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Noir"
@@ -1646,6 +2870,18 @@
             "state": "translated",
             "value": "Plus tard"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agora não"
+          }
         }
       }
     },
@@ -1662,6 +2898,18 @@
             "state": "translated",
             "value": "Plus tard"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agora não"
+          }
         }
       }
     },
@@ -1674,6 +2922,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -1694,6 +2954,18 @@
             "state": "translated",
             "value": "Ce jour-là"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tal día como hoy"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neste dia"
+          }
         }
       }
     },
@@ -1709,6 +2981,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ouvrir dans Plans"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en Mapas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir no Mapas"
           }
         }
       }
@@ -1726,6 +3010,18 @@
             "state": "translated",
             "value": "Ou touchez la photo de manière prolongée."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O mantén pulsada la foto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ou toque e segure a foto."
+          }
         }
       }
     },
@@ -1738,6 +3034,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Original"
@@ -1758,6 +3066,18 @@
             "state": "translated",
             "value": "Contour"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contorno"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contorno"
+          }
         }
       }
     },
@@ -1773,6 +3093,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código"
           }
         }
       }
@@ -1790,6 +3122,18 @@
             "state": "translated",
             "value": "Photothèque"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fototeca"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fototeca"
+          }
         }
       }
     },
@@ -1805,6 +3149,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Les photos de cet %@ ne sont pas touchées. Cloudroll oublie ce compte et révoque son mot de passe d’application."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las fotos de este %@ no se tocan. Cloudroll olvida esta cuenta y revoca su contraseña de app."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As fotos deste %@ não são alteradas. O Cloudroll esquece esta conta e revoga a senha de app dela."
           }
         }
       }
@@ -1822,6 +3178,18 @@
             "state": "translated",
             "value": "Lire la Live Photo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproducir Live Photo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduzir Live Photo"
+          }
         }
       }
     },
@@ -1837,6 +3205,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Préparation de %lld fichiers…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando %lld archivos…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando %lld arquivos…"
           }
         }
       }
@@ -1854,6 +3234,18 @@
             "state": "translated",
             "value": "Préparation de Memories…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando Memories…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando o Memories…"
+          }
         }
       }
     },
@@ -1869,6 +3261,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Préparation…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando…"
           }
         }
       }
@@ -1886,6 +3290,18 @@
             "state": "translated",
             "value": "Confidentialité"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidade"
+          }
         }
       }
     },
@@ -1901,6 +3317,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Traitement"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proceso"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Processo"
           }
         }
       }
@@ -1918,6 +3346,18 @@
             "state": "translated",
             "value": "Noter Cloudroll"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valorar Cloudroll"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaliar o Cloudroll"
+          }
         }
       }
     },
@@ -1933,6 +3373,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La lecture des réglages de Memories"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lectura de los ajustes de Memories"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A leitura dos ajustes do Memories"
           }
         }
       }
@@ -1950,6 +3402,18 @@
             "state": "translated",
             "value": "La lecture du nom du compte"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lectura del nombre de la cuenta"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A leitura do nome da conta"
+          }
         }
       }
     },
@@ -1965,6 +3429,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Récents"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recientes"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recentes"
           }
         }
       }
@@ -1982,6 +3458,18 @@
             "state": "translated",
             "value": "Téléchargement de %@ refusé."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se rechazó la descarga de %@."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O download de %@ foi recusado."
+          }
         }
       }
     },
@@ -1997,6 +3485,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exiger %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requerir %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exigir %@"
           }
         }
       }
@@ -2014,6 +3514,18 @@
             "state": "translated",
             "value": "Réinitialiser"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir"
+          }
         }
       }
     },
@@ -2029,6 +3541,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réessayer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reintentar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tentar de novo"
           }
         }
       }
@@ -2046,6 +3570,18 @@
             "state": "translated",
             "value": "Rétablir"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revertir"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reverter"
+          }
         }
       }
     },
@@ -2061,6 +3597,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rétablir l’original"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver al original"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reverter ao original"
           }
         }
       }
@@ -2078,6 +3626,18 @@
             "state": "translated",
             "value": "La révocation du mot de passe d’application"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La revocación de la contraseña de app"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A revogação da senha de app"
+          }
         }
       }
     },
@@ -2093,6 +3653,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faire pivoter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Girar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Girar"
           }
         }
       }
@@ -2110,6 +3682,18 @@
             "state": "translated",
             "value": "Saturation"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturación"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturação"
+          }
         }
       }
     },
@@ -2125,6 +3709,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enregistrer dans Photos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar en Fotos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar no Fotos"
           }
         }
       }
@@ -2142,6 +3738,18 @@
             "state": "translated",
             "value": "%lld éléments enregistrés dans Photos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld elementos guardados en Fotos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld itens salvos no Fotos"
+          }
         }
       }
     },
@@ -2157,6 +3765,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "1 élément enregistré dans Photos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 elemento guardado en Fotos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 item salvo no Fotos"
           }
         }
       }
@@ -2174,6 +3794,18 @@
             "state": "translated",
             "value": "Enregistrement de %lld fichiers…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardando %lld archivos…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvando %lld arquivos…"
+          }
         }
       }
     },
@@ -2189,6 +3821,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enregistrement…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardando…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvando…"
           }
         }
       }
@@ -2206,6 +3850,18 @@
             "state": "translated",
             "value": "Rechercher"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
         }
       }
     },
@@ -2221,6 +3877,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rechercher dans vos photos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar en tus fotos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar nas suas fotos"
           }
         }
       }
@@ -2238,6 +3906,18 @@
             "state": "translated",
             "value": "adresse du serveur"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dirección del servidor"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "endereço do servidor"
+          }
         }
       }
     },
@@ -2253,6 +3933,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Définissez un code dans l’app Réglages pour verrouiller Cloudroll."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura un código en la app Ajustes para bloquear Cloudroll."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Defina um código no app Ajustes para bloquear o Cloudroll."
           }
         }
       }
@@ -2270,6 +3962,18 @@
             "state": "translated",
             "value": "Réglages"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
         }
       }
     },
@@ -2285,6 +3989,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Partager"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartilhar"
           }
         }
       }
@@ -2302,6 +4018,18 @@
             "state": "translated",
             "value": "Afficher"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar"
+          }
         }
       }
     },
@@ -2317,6 +4045,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Afficher les photos de cet %@ ?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Mostrar las fotos de este %@?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar as fotos deste %@?"
           }
         }
       }
@@ -2334,6 +4074,18 @@
             "state": "translated",
             "value": "Se connecter"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrar"
+          }
         }
       }
     },
@@ -2349,6 +4101,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se déconnecter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sair"
           }
         }
       }
@@ -2366,6 +4130,18 @@
             "state": "translated",
             "value": "Se déconnecter"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sair"
+          }
         }
       }
     },
@@ -2381,6 +4157,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se déconnecter de %@ ?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Cerrar sesión en %@?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sair de %@?"
           }
         }
       }
@@ -2398,6 +4186,18 @@
             "state": "translated",
             "value": "point de terminaison de connexion"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "punto de acceso de inicio de sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "endpoint de login"
+          }
         }
       }
     },
@@ -2413,6 +4213,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "page de connexion"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "página de inicio de sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "página de login"
           }
         }
       }
@@ -2430,6 +4242,18 @@
             "state": "translated",
             "value": "Déconnecté, mais le mot de passe d’application n’a pas pu être révoqué sur le serveur (%@). Supprimez-le dans Paramètres personnels → Sécurité."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se cerró la sesión, pero no se pudo revocar la contraseña de app en el servidor (%@). Elimínala en Configuración personal → Seguridad."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você saiu, mas não foi possível revogar a senha de app no servidor (%@). Remova-a em Configurações pessoais → Segurança."
+          }
         }
       }
     },
@@ -2445,6 +4269,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ciel"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cielo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Céu"
           }
         }
       }
@@ -2462,6 +4298,18 @@
             "state": "translated",
             "value": "Carré"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuadrado"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quadrado"
+          }
         }
       }
     },
@@ -2477,6 +4325,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le démarrage de la connexion"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El inicio de sesión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O início do login"
           }
         }
       }
@@ -2494,6 +4354,18 @@
             "state": "translated",
             "value": "Coucher de soleil"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atardecer"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pôr do sol"
+          }
         }
       }
     },
@@ -2509,6 +4381,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Soutenir Cloudroll"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apoyar Cloudroll"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apoiar o Cloudroll"
           }
         }
       }
@@ -2526,6 +4410,18 @@
             "state": "translated",
             "value": "Prendre une photo ou une vidéo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hacer foto o vídeo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tirar foto ou gravar vídeo"
+          }
         }
       }
     },
@@ -2541,6 +4437,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Touchez un compte pour en changer. Balayez vers la gauche pour vous déconnecter."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca una cuenta para cambiar a ella. Desliza a la izquierda para cerrar sesión."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque em uma conta para trocar. Deslize para a esquerda para sair."
           }
         }
       }
@@ -2558,6 +4466,18 @@
             "state": "translated",
             "value": "Merci !"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Gracias!"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obrigado!"
+          }
         }
       }
     },
@@ -2573,6 +4493,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "L’App Store n’a pas pu vérifier ce pourboire. Réessayez plus tard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El App Store no pudo verificar esta propina. Inténtalo de nuevo más tarde."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A App Store não conseguiu verificar esta gorjeta. Tente de novo mais tarde."
           }
         }
       }
@@ -2590,6 +4522,18 @@
             "state": "translated",
             "value": "L’élément n’a pas de fichier."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El elemento no tiene archivo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O item não tem arquivo."
+          }
         }
       }
     },
@@ -2605,6 +4549,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible d’ouvrir la Live Photo pour la modifier."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo abrir la Live Photo para editarla."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir a Live Photo para edição."
           }
         }
       }
@@ -2622,6 +4578,18 @@
             "state": "translated",
             "value": "Le serveur Memories local n’a pas pu redémarrer : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servidor local de Memories no pudo reiniciarse: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O servidor local do Memories não conseguiu reiniciar: %@"
+          }
         }
       }
     },
@@ -2637,6 +4605,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La photo de l’appareil n’a pas de date."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La foto del dispositivo no tiene fecha."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A foto do aparelho não tem data."
           }
         }
       }
@@ -2654,6 +4634,18 @@
             "state": "translated",
             "value": "Impossible de décoder la photo."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo decodificar la foto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível decodificar a foto."
+          }
         }
       }
     },
@@ -2669,6 +4661,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible de lire la photo pour la modifier."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo leer la foto para editarla."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler a foto para edição."
           }
         }
       }
@@ -2686,6 +4690,18 @@
             "state": "translated",
             "value": "La photo revient à son état d’origine. Les modifications faites dans Photos ou d’autres apps sont aussi supprimées."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La foto vuelve a como se hizo. También se eliminan las ediciones hechas en Fotos u otras apps."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A foto volta a ser como foi tirada. Edições feitas no Fotos ou em outros apps também são removidas."
+          }
         }
       }
     },
@@ -2701,6 +4717,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "le serveur"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "el servidor"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o servidor"
           }
         }
       }
@@ -2718,6 +4746,18 @@
             "state": "translated",
             "value": "Le serveur a renvoyé une adresse non https (%@) ; la connexion a donc été interrompue."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servidor devolvió una dirección que no es https (%@), así que se detuvo el inicio de sesión."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O servidor retornou um endereço que não é https (%@), então o login foi interrompido."
+          }
         }
       }
     },
@@ -2733,6 +4773,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le pourboire n’a pas abouti : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La propina no se completó: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gorjeta não foi concluída: %@"
           }
         }
       }
@@ -2750,6 +4802,18 @@
             "state": "translated",
             "value": "La vidéo n’a pas de fichier original."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El vídeo no tiene archivo original."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O vídeo não tem arquivo original."
+          }
         }
       }
     },
@@ -2765,6 +4829,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ces photos sont déjà sur cet %@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estas fotos ya están en este %@."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estas fotos já estão neste %@."
           }
         }
       }
@@ -2782,6 +4858,18 @@
             "state": "translated",
             "value": "Cet %@ uniquement"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo este %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só este %@"
+          }
         }
       }
     },
@@ -2797,6 +4885,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cet appareil n’a pas d’appareil photo."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este dispositivo no tiene cámara."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este aparelho não tem câmera."
           }
         }
       }
@@ -2814,6 +4914,18 @@
             "state": "translated",
             "value": "Cette photo est déjà sur cet %@."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta foto ya está en este %@."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta foto já está neste %@."
+          }
         }
       }
     },
@@ -2829,6 +4941,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La chronologie affiche : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cronología muestra: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A linha do tempo mostra: %@"
           }
         }
       }
@@ -2846,6 +4970,18 @@
             "state": "translated",
             "value": "Les pourboires sont des paiements uniques via l’App Store."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las propinas son pagos únicos a través del App Store."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As gorjetas são pagamentos únicos pela App Store."
+          }
         }
       }
     },
@@ -2862,6 +4998,18 @@
             "state": "translated",
             "value": "Les pourboires ne sont pas disponibles pour le moment. Vérifiez votre connexion et réessayez plus tard."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las propinas no están disponibles ahora. Comprueba tu conexión e inténtalo de nuevo más tarde."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As gorjetas não estão disponíveis agora. Verifique sua conexão e tente de novo mais tarde."
+          }
         }
       }
     },
@@ -2874,6 +5022,18 @@
           }
         },
         "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonal"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Tonal"
@@ -2894,6 +5054,18 @@
             "state": "translated",
             "value": "Transfert"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transferencia"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transferência"
+          }
         }
       }
     },
@@ -2909,6 +5081,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Corbeille"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papelera"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lixeira"
           }
         }
       }
@@ -2926,6 +5110,18 @@
             "state": "translated",
             "value": "Retirer des favoris"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de favoritos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desfavoritar"
+          }
         }
       }
     },
@@ -2941,6 +5137,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "erreur inconnue"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "error desconocido"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "erro desconhecido"
           }
         }
       }
@@ -2958,6 +5166,18 @@
             "state": "translated",
             "value": "Déverrouiller avec %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear con %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desbloquear com %@"
+          }
         }
       }
     },
@@ -2973,6 +5193,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Envoyer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subir"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
           }
         }
       }
@@ -2990,6 +5222,18 @@
             "state": "translated",
             "value": "Échec de l’envoi : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al subir: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha no envio: %@"
+          }
         }
       }
     },
@@ -3005,6 +5249,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Envoi de %1$lld sur %2$lld…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subiendo %1$lld de %2$lld…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviando %1$lld de %2$lld…"
           }
         }
       }
@@ -3022,6 +5278,18 @@
             "state": "translated",
             "value": "L’envoi nécessite le serveur Memories local, qui ne fonctionne pas."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para subir se necesita el servidor local de Memories, que no está en marcha."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para enviar é preciso o servidor local do Memories, que não está em execução."
+          }
         }
       }
     },
@@ -3037,6 +5305,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Envoi…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subiendo…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviando…"
           }
         }
       }
@@ -3054,6 +5334,18 @@
             "state": "translated",
             "value": "Utilisation de l’interface web de Memories : %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se usa la interfaz web de Memories: %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usando a interface web do Memories: %@"
+          }
         }
       }
     },
@@ -3069,6 +5361,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Version"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versión"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão"
           }
         }
       }
@@ -3086,6 +5390,18 @@
             "state": "translated",
             "value": "Vidéos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vídeos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vídeos"
+          }
         }
       }
     },
@@ -3101,6 +5417,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chaleur"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calidez"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura"
           }
         }
       }
@@ -3118,6 +5446,18 @@
             "state": "translated",
             "value": "Vous vous connecterez sur la page de votre serveur. Cloudroll ne voit jamais votre mot de passe."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciarás sesión en la página de tu servidor. Cloudroll nunca ve tu contraseña."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você vai entrar na página do seu servidor. O Cloudroll nunca vê sua senha."
+          }
         }
       }
     },
@@ -3133,6 +5473,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "votre serveur"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tu servidor"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "seu servidor"
           }
         }
       }
@@ -3150,6 +5502,18 @@
             "state": "translated",
             "value": "Votre pourboire aide Cloudroll à continuer."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu propina ayuda a que Cloudroll siga adelante."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua gorjeta ajuda a manter o Cloudroll."
+          }
         }
       }
     },
@@ -3165,6 +5529,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Votre pourboire est en attente d’approbation. Merci !"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu propina está pendiente de aprobación. ¡Gracias!"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua gorjeta está aguardando aprovação. Obrigado!"
           }
         }
       }

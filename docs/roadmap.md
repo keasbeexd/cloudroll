@@ -64,7 +64,7 @@ Released 2026-11-18: https://apps.apple.com/us/app/cloudroll-for-memories/id6834
 - [x] 13-inch iPad screenshots (required for a universal app) and iPhone Duo outer display screenshots (badge now, required from April 2027), from the Screenshots workflow; the Duo simulator can't be opened from CI, so there are no inner display shots
 - [x] Product page header asset (5244 x 2950) in the App Store "Header and Search Results" slot
 
-### 1.2: Faster, and the public beta
+### 1.2: Faster, translated, and the public beta
 
 The first connection and thumbnails sometimes take a while. Measure first, then fix the slowest step. Kept small so it ships after one TestFlight week; anything that can't be tested here waits for the beta testers.
 
@@ -76,25 +76,29 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 - [x] "Join the Beta" row in Settings with the external group's public link (`Beta.joinURL`), hidden in TestFlight builds; the link in the README
 - [ ] The link on the site
 - [ ] About a week of internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics
-- [x] First timings (2026-11-30, Storage Share): describe 1035 ms, request token 416 ms more, days 515 ms, thumbnail batches 550 to 650 ms, assets and local server 12 ms. The server's own response time dominates; no further speed fix in 1.2, so the TestFlight build stays as it is
+- [x] One connection for `describe`, the script lookup, the request token and the proxy (saves the second TLS handshake)
+- [ ] A second TestFlight build with the translations and the shared connection, then App Review
+- [x] First timings (2026-11-30, Storage Share): describe 1035 ms, request token 416 ms more, days 515 ms, thumbnail batches 550 to 650 ms, assets and local server 12 ms. The server's own response time dominates
 
-### 1.3: Translations
+#### Translations
 
-Cloudroll's own text is English only, though the listing is in 174 countries and many Nextcloud users are in Germany and France. Memories' web interface is already translated by its own `memories-l10n.js`.
+The listing is in 174 countries, and many Nextcloud users are in Germany and France. Memories' web interface is already translated by its own `memories-l10n.js`.
 
 - [x] App text through `String(localized:)` and SwiftUI literals; what's translated and what stays English ([0011](decisions/0011-translations.md))
-- [x] `InfoPlist.xcstrings` with the permission texts in German and French
-- [x] Localizations workflow: exports the strings on CI and lists what German and French are missing
-- [x] German and French in `Localizable.xcstrings`, from the CI export; the Localizations job now fails when a string has no translation
-- [ ] Check that Memories' web interface follows the iPhone's language in the shell page
-- [ ] German and French checked by native-speaking beta testers; then Spanish, Italian, Dutch, with contributors through a translation platform (e.g. Weblate's free hosting for open source)
-- [ ] Translated App Store listing and screenshots for those languages
-- [ ] Speed fixes the 1.2 timings call for:
-  - [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today); the 1.2 timings measure headers only, so check body time first
-  - [x] One connection for `describe`, the script lookup, the request token and the proxy (saves the second TLS handshake)
-  - [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
-  - [ ] Confirm the web view caches proxied previews between launches
+- [x] `InfoPlist.xcstrings` with the permission texts in all four languages
+- [x] Localizations workflow: exports the strings on CI and fails when a language is missing a string
+- [x] German, French, Spanish and Portuguese (Brazil) in `Localizable.xcstrings`, from the CI export; the Localizations job fails when a string has no translation
+- [x] Memories' interface in the shell: Memories sets its own language from the Nextcloud account's language setting (`src/native/shell.ts`, its config's `language`), so it follows Nextcloud, while Cloudroll's text follows the iPhone
+- [ ] Checked by native-speaking beta testers before App Review
+- [ ] App Store listing (name, subtitle, description, keywords, What's New) in German, French, Spanish and Portuguese (Brazil)
+
+### 1.3: Faster on slow servers
+
+- [ ] Stream proxied responses in chunks (`StreamedBytes` reads one byte per call today); the 1.2 timings measure headers only, so check body time first
+- [ ] Phone thumbnails: `PHCachingImageManager` warming the rows around the visible ones, if scrolling is still slow
+- [ ] Confirm the web view caches proxied previews between launches
 - [ ] MetricKit launch and hang reports shown in Diagnostics (stay on the device, so the privacy label doesn't change)
+- [ ] More languages (Italian, Dutch) with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 
 ### 1.4: Widgets
 

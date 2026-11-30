@@ -81,7 +81,7 @@ Cloudroll now runs on iPad and fills both screens on iPhone Duo. Alternate app i
 
 1.2 (draft; confirm the speed claim against the TestFlight week's timings):
 
-Cloudroll opens faster: it skips a server round trip on every launch and connects to Nextcloud while it gets ready. Thumbnails of photos on your iPhone load from the phone instead of waiting for iCloud. Want new features early? Join the beta from Settings.
+Cloudroll now speaks German, French, Spanish and Portuguese. It also opens faster: it skips a server round trip on every launch and connects to Nextcloud once while it gets ready. Thumbnails of photos on your iPhone load from the phone instead of waiting for iCloud. Want new features early? Join the beta from Settings.
 
 ## App Privacy
 
