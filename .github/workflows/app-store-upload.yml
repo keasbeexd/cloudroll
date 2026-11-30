@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "App version shown in the App Store (e.g. 1.0)"
-        required: true
-        default: "1.0"
+        description: "App version (e.g. 1.2). Leave empty for MARKETING_VERSION in config/project.yml"
+        required: false
+        default: ""
 
 jobs:
   upload:
@@ -43,17 +43,24 @@ jobs:
       - name: Archive
         run: |
           BUILD_NUMBER=$(date -u +%Y%m%d%H%M)
-          echo "Version ${{ inputs.version }} ($BUILD_NUMBER)"
+          VERSION="$INPUT_VERSION"
+          if [ -z "$VERSION" ]; then
+            VERSION=$(sed -n 's/^ *MARKETING_VERSION: *"\(.*\)"$/\1/p' config/project.yml | head -1)
+          fi
+          if [ -z "$VERSION" ]; then echo "No version given or found in config/project.yml" >&2; exit 1; fi
+          echo "Version $VERSION ($BUILD_NUMBER)"
           xcodebuild -project Cloudroll.xcodeproj -scheme Cloudroll \
             -destination 'generic/platform=iOS' -configuration Release \
             -archivePath build/Cloudroll.xcarchive archive \
             DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic \
-            MARKETING_VERSION="${{ inputs.version }}" \
+            MARKETING_VERSION="$VERSION" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$ASC_KEY_PATH" \
             -authenticationKeyID "$ASC_KEY_ID" \
             -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
       - name: Upload to App Store Connect
         run: |
           cat > build/ExportOptions.plist <<PLIST

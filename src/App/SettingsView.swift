@@ -10,6 +10,7 @@ struct SettingsView: View {
     @State private var icon = AppIcon.current
     @State private var showsAddAccount = false
     @State private var signingOut: Account?
+    @State private var isTestFlight = true
 
     var body: some View {
         NavigationStack {
@@ -24,6 +25,11 @@ struct SettingsView: View {
                     }
                     Link(destination: ReviewPrompt.writeReviewURL) {
                         Label("Rate Cloudroll", systemImage: "star")
+                    }
+                    if let joinURL = Beta.joinURL, !isTestFlight {
+                        Link(destination: joinURL) {
+                            Label("Join the Beta", systemImage: "testtube.2")
+                        }
                     }
                 }
 
@@ -64,6 +70,7 @@ struct SettingsView: View {
             }
             .navigationTitle("Cloudroll")
             .navigationBarTitleDisplayMode(.inline)
+            .task { isTestFlight = await Beta.isTestFlight }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") { dismiss() }

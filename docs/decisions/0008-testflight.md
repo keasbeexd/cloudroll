@@ -23,6 +23,8 @@ Date: 2026-10-27
 
 Version 1.0 is submitted for review straight from the uploaded build, without a TestFlight round (decided 2026-11-13); TestFlight starts with the next update.
 
+From 1.2 each version gets about a week in TestFlight's internal group (the maintainer) before App Review. An external group with a public link (https://testflight.apple.com/join/sQmpDCBZ) is open from 1.2; Settings offers it as "Join the Beta" (`Beta.joinURL`), except in TestFlight builds, which already are the beta. Each new version's first build for the external group goes through Beta App Review. The workflow's version input defaults to `MARKETING_VERSION` in `config/project.yml`, so the version is bumped there.
+
 ## Consequences
 
 - The first run may fail if the account still has an agreement to accept (Paid Apps agreement for tips) or no app record; App Store Connect shows what's missing.
