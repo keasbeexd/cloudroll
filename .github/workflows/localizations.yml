@@ -1,7 +1,8 @@
 name: Localizations
 
 # Exports every translatable string (xcodebuild -exportLocalizations) and lists the
-# ones German and French don't have yet (scripts/check-localizations.py). The export
+# ones German and French don't have yet (scripts/check-localizations.py), failing when
+# any are missing. The export
 # is kept as an artifact for translators. See docs/decisions/0011-translations.md.
 on:
   workflow_dispatch:
@@ -26,7 +27,7 @@ jobs:
             -localizationPath "$RUNNER_TEMP/loc" -exportLanguage de -exportLanguage fr \
             CODE_SIGNING_ALLOWED=NO
       - name: List missing translations
-        run: python3 scripts/check-localizations.py "$RUNNER_TEMP/loc"
+        run: python3 scripts/check-localizations.py "$RUNNER_TEMP/loc" --strict
       - uses: actions/upload-artifact@v4
         with:
           name: localizations

@@ -85,7 +85,7 @@ Cloudroll's own text is English only, though the listing is in 174 countries and
 - [x] App text through `String(localized:)` and SwiftUI literals; what's translated and what stays English ([0011](decisions/0011-translations.md))
 - [x] `InfoPlist.xcstrings` with the permission texts in German and French
 - [x] Localizations workflow: exports the strings on CI and lists what German and French are missing
-- [ ] German and French in `Localizable.xcstrings`, from the CI export
+- [x] German and French in `Localizable.xcstrings`, from the CI export; the Localizations job now fails when a string has no translation
 - [ ] Check that Memories' web interface follows the iPhone's language in the shell page
 - [ ] German and French checked by native-speaking beta testers; then Spanish, Italian, Dutch, with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [ ] Translated App Store listing and screenshots for those languages

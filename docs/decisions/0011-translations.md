@@ -18,6 +18,6 @@ Date: 2026-11-30
 
 ## Consequences
 
-- Each new user-facing string needs a German and French entry; the Localizations workflow shows which are missing.
+- Each new user-facing string needs a German and French entry; the Localizations workflow fails and lists them when one is missing. German uses "du" and French "vous", as Apple's own apps do.
 - Test and screenshot runs use English simulators, so tests can keep comparing English text.
 - Native-speaking beta testers check the translations before the release that ships them.
