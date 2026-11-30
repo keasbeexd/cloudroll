@@ -75,9 +75,10 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 - [x] Version 1.2; the App Store upload workflow takes the version from `config/project.yml` unless one is typed in
 - [x] "Join the Beta" row in Settings with the external group's public link (`Beta.joinURL`), hidden in TestFlight builds; the link in the README
 - [ ] The link on the site
-- [ ] About a week of internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics
+- [x] Internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics; cut short to start the 1.3 beta sooner
 - [x] One connection for `describe`, the script lookup, the request token and the proxy (saves the second TLS handshake)
-- [ ] A second TestFlight build with the translations and the shared connection, then App Review
+- [x] A second TestFlight build with the translations and the shared connection
+- [ ] App Review, submitted by the App Store release workflow
 - [x] First timings (2026-11-30, Storage Share): describe 1035 ms, request token 416 ms more, days 515 ms, thumbnail batches 550 to 650 ms, assets and local server 12 ms. The server's own response time dominates
 
 #### Translations
@@ -89,8 +90,9 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Localizations workflow: exports the strings on CI and fails when a language is missing a string
 - [x] German, French, Spanish and Portuguese (Brazil) in `Localizable.xcstrings`, from the CI export; the Localizations job fails when a string has no translation
 - [x] Memories' interface in the shell: Memories sets its own language from the Nextcloud account's language setting (`src/native/shell.ts`, its config's `language`), so it follows Nextcloud, while Cloudroll's text follows the iPhone
-- [ ] Checked by native-speaking beta testers before App Review
-- [ ] App Store listing (name, subtitle, description, keywords, What's New) in German, French, Spanish and Portuguese (Brazil)
+- [ ] Checked by native-speaking beta testers (after release; fixes go into 1.3)
+- [x] App Store listing (subtitle, promotional text, description, keywords, What's New) in German, French, Spanish and Portuguese (Brazil), in `docs/app-store/locales/`; the name stays "Cloudroll for Memories" everywhere
+- [ ] Localized screenshots (English ones are shown for now)
 
 ### 1.3: Faster on slow servers
 

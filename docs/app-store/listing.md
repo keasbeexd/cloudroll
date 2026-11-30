@@ -1,6 +1,8 @@
-# App Store listing (draft)
+# App Store listing
 
-Paste into App Store Connect when the app record exists. Field limits are Apple's and are shown in brackets.
+The English listing and the fields that are set once in App Store Connect. Field limits are Apple's and are shown in brackets.
+
+The listing for each language (name, subtitle, promotional text, description, keywords, What's New, URLs) lives in [`locales/`](locales), one JSON file per App Store Connect locale: `en-US`, `de-DE`, `fr-FR`, `es-ES`, `pt-BR`. The App Store release workflow (`.github/workflows/app-store-release.yml`) writes them into App Store Connect, so edit the JSON files, not App Store Connect. Screenshots stay English for now; App Store Connect shows the primary language's screenshots for every language that has none.
 
 ## New App dialog (My Apps → + → New App)
 
@@ -79,9 +81,7 @@ nextcloud,memories,photos,gallery,self-hosted,photo backup,live photos,timeline,
 
 Cloudroll now runs on iPad and fills both screens on iPhone Duo. Alternate app icons work on iPad too. And if you're enjoying Cloudroll, there's a new Rate Cloudroll option in Settings.
 
-1.2 (draft; confirm the speed claim against the TestFlight week's timings):
-
-Cloudroll now speaks German, French, Spanish and Portuguese. It also opens faster: it skips a server round trip on every launch and connects to Nextcloud once while it gets ready. Thumbnails of photos on your iPhone load from the phone instead of waiting for iCloud. Want new features early? Join the beta from Settings.
+1.2: in `locales/*.json` (`whatsNew`), in all five languages. From 1.2 each version's What's New is written there.
 
 ## App Privacy
 
