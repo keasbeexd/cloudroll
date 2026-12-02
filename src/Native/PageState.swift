@@ -56,6 +56,28 @@ final class PageState {
         """)
     }
 
+    /// Memories' "Square grid mode" (`square_thumbs`) is a per-device setting it keeps in
+    /// browser storage, through @nextcloud/browser-storage for the app "memories" with
+    /// clearOnLogout (the volatile scope): `nextcloud_vol_<base64 "memories">_memories_<key>`.
+    static let squareThumbsKey = "nextcloud_vol_" + Data("memories".utf8).base64EncodedString() + "_memories_square_thumbs"
+
+    /// Nil while no page is loaded.
+    func squareThumbs() async -> Bool? {
+        guard let webView else { return nil }
+        do {
+            let value = try await webView.evaluateJavaScript("String(localStorage.getItem(\(ShellPage.jsString(Self.squareThumbsKey))))")
+            return (value as? String) == "true"
+        } catch {
+            DiagnosticsLog.shared.add("native", "Reading Memories' square grid setting failed: \(error.localizedDescription)")
+            return nil
+        }
+    }
+
+    /// Memories reads the setting once at startup, so the page reloads to apply it.
+    func setSquareThumbs(_ on: Bool) async {
+        await evaluate("localStorage.setItem(\(ShellPage.jsString(Self.squareThumbsKey)), '\(on)'); location.reload()")
+    }
+
     /// After access is first granted the timeline has to fetch days again.
     func reloadPage() {
         webView?.reload()
