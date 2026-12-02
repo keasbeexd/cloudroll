@@ -5881,6 +5881,46 @@
         }
       }
     },
+    "Shows every photo and video as a square, like the Photos app. This is Memories' Square grid mode, also under Explore → Settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeigt jedes Foto und Video als Quadrat, wie in der Fotos-App. Das ist der quadratische Rastermodus von Memories, auch unter Entdecken → Einstellungen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affiche chaque photo et vidéo en carré, comme l’app Photos. C’est le mode grille carrée de Memories, aussi dans Explorer → Paramètres."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra cada foto y vídeo como un cuadrado, como la app Fotos. Es el modo de cuadrícula cuadrada de Memories, también en Explorar → Configuración."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra cada foto e vídeo como um quadrado, como no app Fotos. É o modo de grade quadrada do Memories, também em Explorar → Configurações."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra ogni foto e video come un quadrato, come l'app Foto. È la modalità griglia quadrata di Memories, anche in Esplora → Impostazioni."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont elke foto en video als vierkant, zoals de Foto's-app. Dit is de vierkante rastermodus van Memories, ook te vinden onder Verkennen → Instellingen."
+          }
+        }
+      }
+    },
     "Sign in": {
       "localizations": {
         "de": {
@@ -6237,6 +6277,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vierkant"
+          }
+        }
+      }
+    },
+    "Square Thumbnails": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quadratische Vorschaubilder"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vignettes carrées"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miniaturas cuadradas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miniaturas quadradas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miniature quadrate"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vierkante miniaturen"
           }
         }
       }
@@ -7117,6 +7197,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deze foto staat al op deze %@."
+          }
+        }
+      }
+    },
+    "Timeline": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitleiste"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chronologie"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cronología"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linha do tempo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cronologia"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tijdlijn"
           }
         }
       }

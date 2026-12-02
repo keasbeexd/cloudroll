@@ -11,6 +11,8 @@ struct SettingsView: View {
     @State private var showsAddAccount = false
     @State private var signingOut: Account?
     @State private var isTestFlight = true
+    /// Memories' square grid setting; nil hides the row (no page loaded).
+    @State private var squareThumbs: Bool?
 
     var body: some View {
         NavigationStack {
@@ -30,6 +32,21 @@ struct SettingsView: View {
                         Link(destination: joinURL) {
                             Label("Join the Beta", systemImage: "testtube.2")
                         }
+                    }
+                }
+
+                if let squareThumbs {
+                    Section {
+                        Toggle(isOn: Binding(get: { squareThumbs }, set: { on in
+                            self.squareThumbs = on
+                            Task { await PageState.shared.setSquareThumbs(on) }
+                        })) {
+                            Label("Square Thumbnails", systemImage: "square.grid.3x3")
+                        }
+                    } header: {
+                        Text("Timeline")
+                    } footer: {
+                        Text("Shows every photo and video as a square, like the Photos app. This is Memories' Square grid mode, also under Explore → Settings.")
                     }
                 }
 
@@ -86,6 +103,7 @@ struct SettingsView: View {
             .navigationTitle("Cloudroll")
             .navigationBarTitleDisplayMode(.inline)
             .task { isTestFlight = await Beta.isTestFlight }
+            .task { squareThumbs = await PageState.shared.squareThumbs() }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") { dismiss() }

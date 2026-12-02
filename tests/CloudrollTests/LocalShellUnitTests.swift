@@ -79,4 +79,11 @@ final class LocalShellUnitTests: XCTestCase {
         let credential = Credential(server: try XCTUnwrap(URL(string: "https://cloud.example.com:8443/nextcloud")), loginName: "u", appPassword: "p")
         XCTAssertEqual(try UpstreamProxy(credential: credential).origin.absoluteString, "https://cloud.example.com:8443")
     }
+
+    /// Must match @nextcloud/browser-storage's key for Memories' square_thumbs, or the
+    /// Settings switch would write a value Memories never reads.
+    @MainActor
+    func testSquareThumbsStorageKey() {
+        XCTAssertEqual(PageState.squareThumbsKey, "nextcloud_vol_bWVtb3JpZXM=_memories_square_thumbs")
+    }
 }

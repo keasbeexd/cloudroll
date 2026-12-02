@@ -104,6 +104,7 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [ ] Confirm the web view caches proxied previews between launches
 - [x] MetricKit launch, resume, hang and crash reports in Diagnostics (`DeviceMetrics`; they stay on the device, so the privacy label doesn't change)
 - [x] Italian and Dutch, in the app and the App Store listing
+- [x] Square Thumbnails switch in Settings: Memories' own Square grid mode (a per-device setting in browser storage), easier to find; asked for by a beta tester
 - [x] Language row in Settings: shows Cloudroll's language, opens iOS's per-app language page, and says Memories follows Nextcloud's language
 - [ ] More languages with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [ ] 1.3 to the TestFlight beta group (its first external build goes through Beta App Review)
