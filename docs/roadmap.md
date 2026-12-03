@@ -74,7 +74,7 @@ The first connection and thumbnails sometimes take a while. Measure first, then 
 - [x] Phone thumbnails: no iCloud download unless PhotoKit has no local version, and a memory cache of encoded thumbnails
 - [x] Version 1.2; the App Store upload workflow takes the version from `config/project.yml` unless one is typed in
 - [x] "Join the Beta" row in Settings with the external group's public link (`Beta.joinURL`), hidden in TestFlight builds; the link in the README
-- [ ] The link on the site
+- [x] The link on the site (keasbeexd.github.io/cloudroll, "What you need")
 - [x] Internal TestFlight testing (the maintainer), reading the `timing` entries in Diagnostics; cut short to start the 1.3 beta sooner
 - [x] One connection for `describe`, the script lookup, the request token and the proxy (saves the second TLS handshake)
 - [x] A second TestFlight build with the translations and the shared connection
