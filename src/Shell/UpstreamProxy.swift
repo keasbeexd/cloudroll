@@ -23,8 +23,12 @@ struct UpstreamProxy: Sendable {
         self.origin = origin
         self.authorization = authorization
         // An ephemeral session keeps Nextcloud's session cookies in its own in-memory
-        // jar, separate from the web view.
-        session = URLSession(configuration: config)
+        // jar, separate from the web view. The delegate accepts a certificate the user trusted.
+        session = URLSession(
+            configuration: ServerTrust.configure(config),
+            delegate: ServerTrustDelegate.shared,
+            delegateQueue: nil
+        )
     }
 
     init(credential: Credential) throws {
@@ -237,6 +241,15 @@ private final class NoRedirects: NSObject, URLSessionTaskDelegate {
         newRequest request: URLRequest
     ) async -> URLRequest? {
         nil
+    }
+
+    /// A task delegate sees the task's challenges first, so it applies the same trust.
+    func urlSession(
+        _ session: URLSession,
+        task: URLSessionTask,
+        didReceive challenge: URLAuthenticationChallenge
+    ) async -> (URLSession.AuthChallengeDisposition, URLCredential?) {
+        ServerTrust.handle(challenge)
     }
 }
 

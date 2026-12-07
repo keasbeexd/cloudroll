@@ -6,6 +6,7 @@ struct ServerSetupView: View {
     var onCancel: (() -> Void)?
     let onConnect: (String) -> Void
 
+    @Environment(AppModel.self) private var model
     @State private var input = ""
 
     var body: some View {
@@ -35,6 +36,9 @@ struct ServerSetupView: View {
                 .disabled(isBusy)
             }
             .navigationTitle(title)
+            .certificatePrompt(Bindable(model).untrustedCertificate) { certificate in
+                if model.trust(certificate) { onConnect(input) }
+            }
             .toolbar {
                 if let onCancel {
                     ToolbarItem(placement: .cancellationAction) {

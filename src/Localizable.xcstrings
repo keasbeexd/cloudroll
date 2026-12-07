@@ -121,6 +121,46 @@
         }
       }
     },
+    "%@ presented a different certificate from the one you trusted. If you didn't replace it, someone may be intercepting the connection.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hat ein anderes Zertifikat vorgelegt als das, dem du vertraut hast. Wenn du es nicht ersetzt hast, fängt womöglich jemand die Verbindung ab."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ a présenté un certificat différent de celui auquel vous avez fait confiance. Si vous ne l’avez pas remplacé, quelqu’un intercepte peut-être la connexion."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ha presentado un certificado distinto del que aceptaste. Si no lo has cambiado tú, alguien podría estar interceptando la conexión."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ apresentou um certificado diferente daquele em que você confiou. Se você não o substituiu, alguém pode estar interceptando a conexão."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ha presentato un certificato diverso da quello che hai considerato attendibile. Se non l’hai sostituito tu, qualcuno potrebbe intercettare la connessione."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ gaf een ander certificaat dan het certificaat dat je vertrouwde. Als je het niet zelf hebt vervangen, onderschept iemand mogelijk de verbinding."
+          }
+        }
+      }
+    },
     "%@ · %@": {
       "localizations": {
         "de": {
@@ -797,6 +837,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Annuleer selectie"
+          }
+        }
+      }
+    },
+    "Certificate Changed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat geändert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificat modifié"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El certificado ha cambiado"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificado alterado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificato cambiato"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificaat gewijzigd"
           }
         }
       }
@@ -3117,6 +3197,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Instant"
+          }
+        }
+      }
+    },
+    "iOS doesn't trust the certificate of %@, for example because it's self-signed. Only trust it if this is your own server and the fingerprint matches its certificate.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS vertraut dem Zertifikat von %@ nicht, zum Beispiel weil es selbst signiert ist. Vertraue ihm nur, wenn das dein eigener Server ist und der Fingerabdruck zu seinem Zertifikat passt."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS ne fait pas confiance au certificat de %@, par exemple parce qu’il est autosigné. Ne lui faites confiance que s’il s’agit de votre propre serveur et que l’empreinte correspond à son certificat."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS no confía en el certificado de %@, por ejemplo porque es autofirmado. Confía en él solo si es tu propio servidor y la huella coincide con su certificado."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iOS não confia no certificado de %@, por exemplo porque ele é autoassinado. Só confie nele se este for o seu próprio servidor e a impressão digital corresponder ao certificado dele."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS non considera attendibile il certificato di %@, per esempio perché è autofirmato. Consideralo attendibile solo se è il tuo server e l’impronta corrisponde al suo certificato."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS vertrouwt het certificaat van %@ niet, bijvoorbeeld omdat het zelfondertekend is. Vertrouw het alleen als dit je eigen server is en de vingerafdruk overeenkomt met het certificaat."
           }
         }
       }
@@ -7477,6 +7597,86 @@
           "stringUnit": {
             "state": "translated",
             "value": "Prullenmand"
+          }
+        }
+      }
+    },
+    "Trust": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vertrauen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faire confiance"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confiar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confiar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Considera attendibile"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vertrouwen"
+          }
+        }
+      }
+    },
+    "Trust This Certificate?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesem Zertifikat vertrauen?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faire confiance à ce certificat ?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Confiar en este certificado?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confiar neste certificado?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Considerare attendibile questo certificato?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit certificaat vertrouwen?"
           }
         }
       }

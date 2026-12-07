@@ -8,9 +8,13 @@ struct SignedInView: View {
 
     @Environment(\.scenePhase) private var scenePhase
     @Environment(AppLock.self) private var lock
+    @Environment(AppModel.self) private var model
     @Environment(\.requestReview) private var requestReview
     @State private var source: MemoriesSource?
     @State private var loadError: String?
+    /// The server presented a certificate that isn't trusted (any more), and why opening failed.
+    @State private var untrustedCertificate: UntrustedCertificate?
+    @State private var certificateError: String?
     @State private var toast: String?
     @State private var themeColor: Color?
     @State private var navigation = WebNavigation()
@@ -97,9 +101,7 @@ struct SignedInView: View {
             )) {
                 Button("Retry") {
                     loadError = nil
-                    source = nil
-                    showsCancel = false
-                    reloadToken = UUID()
+                    retry()
                 }
                 Button("Settings") {
                     loadError = nil
@@ -112,6 +114,17 @@ struct SignedInView: View {
             } message: {
                 Text(loadError ?? "")
             }
+            .certificatePrompt($untrustedCertificate) {
+                loadError = certificateError
+            } onTrust: { certificate in
+                if model.trust(certificate) { retry() }
+            }
+    }
+
+    private func retry() {
+        source = nil
+        showsCancel = false
+        reloadToken = UUID()
     }
 
     @ViewBuilder
@@ -276,6 +289,7 @@ struct SignedInView: View {
         guard source == nil else { return }
         let token = reloadToken
         await PhotoLibrary.shared.use(account: account.id)
+        if let host = ServerTrust.key(for: account.credential.server) { TrustedCertificates.shared.clearRejected(host) }
         do {
             let prepared = try await ShellHost.shared.prepare(account.credential)
             // The user gave up on this attempt; a retry starts a new one.
@@ -286,7 +300,12 @@ struct SignedInView: View {
             // The view went away or a retry started a new attempt.
         } catch {
             guard cancelledToken != token else { return }
-            loadError = error.localizedDescription
+            if let certificate = error.untrustedCertificate(at: account.credential.server) {
+                certificateError = error.localizedDescription
+                untrustedCertificate = certificate
+            } else {
+                loadError = error.localizedDescription
+            }
         }
     }
 
