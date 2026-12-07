@@ -40,6 +40,9 @@ struct ViewerMedia: Equatable, Hashable {
     let preview: URL
     let full: URL
     let video: URL?
+    /// Memories' HLS stream of a server video, transcoded by its go-vod where the original's
+    /// codec can't be played here (VP9, for example); the original is streamed otherwise.
+    let transcoded: URL?
     /// The motion part of a server Live Photo. Phone Live Photos come from PhotoKit instead.
     let live: URL?
 
@@ -49,6 +52,7 @@ struct ViewerMedia: Equatable, Hashable {
         let full: String
         let video: String
         var live: String?
+        var transcoded: String?
         if photo.local {
             // The etag (the modification date) changes when the photo is edited.
             let etag = Self.encode(photo.etag)
@@ -58,9 +62,13 @@ struct ViewerMedia: Equatable, Hashable {
         } else {
             let api = "\(o)\(webRoot)/index.php/apps/memories/api"
             let etag = Self.encode(photo.etag)
-            preview = "\(api)/image/preview/\(photo.fileid)?c=\(etag)&x=1024&y=1024&a=0"
+            // `a=1` keeps the photo's shape; `a=0` would be a square crop, which then jumped to
+            // the real shape when the full image arrived (issue #20).
+            preview = "\(api)/image/preview/\(photo.fileid)?c=\(etag)&x=1024&y=1024&a=1"
             full = "\(api)/image/decodable/\(photo.fileid)?etag=\(etag)"
             video = "\(api)/stream/\(photo.fileid)"
+            // go-vod copies streams already in these codecs and transcodes the rest.
+            transcoded = "\(api)/video/transcode/\(VideoClient.id)/\(photo.fileid)/index.m3u8?codecs=h264,hevc"
             if let liveid = photo.liveid, !liveid.isEmpty, !photo.video {
                 live = "\(api)/video/livephoto/\(photo.fileid)?etag=\(etag)&liveid=\(Self.encode(liveid))"
             }
@@ -69,12 +77,19 @@ struct ViewerMedia: Equatable, Hashable {
         self.preview = previewURL
         self.full = fullURL
         self.video = photo.video ? URL(string: video) : nil
+        self.transcoded = photo.video ? transcoded.flatMap(URL.init(string:)) : nil
         self.live = live.flatMap(URL.init(string:))
     }
 
     private static func encode(_ value: String) -> String {
         value.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed.subtracting(CharacterSet(charactersIn: "&=?/+"))) ?? value
     }
+}
+
+/// Names this app run to Memories' transcoder, as each browser tab does: a random
+/// 32-digit hex id, so its transcodes are kept apart from other clients'.
+enum VideoClient {
+    static let id = (0..<16).map { _ in String(format: "%02x", UInt8.random(in: 0...255)) }.joined()
 }
 
 /// Drives Memories' hidden viewer (next/previous, close, actions) for the native one.

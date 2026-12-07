@@ -31,15 +31,20 @@ enum TimelineSource: String, CaseIterable, Identifiable {
         }
     }
 
-    /// The main timeline's day requests (the day list, `/days/<id>` for one day, and POST for
-    /// several) carry only layout parameters; any filter parameter (albums, folder, archive, …)
-    /// means another view, which is never hidden.
+    /// The main timeline's day requests (the day list, `/days/<id>` for one day or
+    /// `/days/<id>,<id>` for several, and POST) carry only layout parameters; any filter
+    /// parameter (albums, folder, archive, …) means another view, which is never hidden.
+    /// `hidden` is added for days that also have phone photos (so Memories can merge them with
+    /// their server copies) and `nopreload` when it skips preloading; neither changes the view.
     static func isMainTimelineDays(method: String, path: String, queryNames: [String], webRoot: String) -> Bool {
-        let layoutOnly: Set<String> = ["monthView", "reverse"]
+        let layoutOnly: Set<String> = ["monthView", "reverse", "hidden", "nopreload"]
         let isDaysPath = [webRoot + "/index.php/apps/memories/api/days", webRoot + "/apps/memories/api/days"].contains { base in
             guard path.hasPrefix(base) else { return false }
             let rest = path.dropFirst(base.count)
-            return rest.isEmpty || (rest.hasPrefix("/") && rest.dropFirst().allSatisfy(\.isNumber) && rest.count > 1)
+            guard !rest.isEmpty else { return true }
+            guard rest.hasPrefix("/") else { return false }
+            let ids = rest.dropFirst().split(separator: ",", omittingEmptySubsequences: false)
+            return !ids.isEmpty && ids.allSatisfy { !$0.isEmpty && $0.allSatisfy(\.isNumber) }
         }
         return isDaysPath && ["GET", "POST"].contains(method.uppercased()) && Set(queryNames).isSubset(of: layoutOnly)
     }

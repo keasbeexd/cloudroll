@@ -1,7 +1,10 @@
 import AVKit
+import Combine
+import CoreMedia
 import MapKit
 import SwiftUI
 import UIKit
+import VideoToolbox
 
 /// Full-screen native photo and video viewer. Memories' hidden viewer stays the source of
 /// truth for which photo is current; swipes and actions are forwarded to it.
@@ -332,11 +335,28 @@ struct NativeViewer: View {
         full = nil
         isZoomed = false
         if let video = media.video {
-            let cookies = HTTPCookie.cookies(withResponseHeaderFields: ["Set-Cookie": cookie], for: video)
-            let asset = AVURLAsset(url: video, options: [AVURLAssetHTTPCookiesKey: cookies])
-            let player = AVPlayer(playerItem: AVPlayerItem(asset: asset))
+            var asset = Self.asset(video, cookie: cookie)
+            var isTranscoded = false
+            // AVPlayer can't decode some codecs (VP9, issue #14); Memories' transcoding can.
+            if let transcoded = media.transcoded, !(await VideoCodecs.canPlay(asset)) {
+                DiagnosticsLog.shared.add("viewer", "\(photo.basename): codec not playable here, using Memories' transcoding")
+                asset = Self.asset(transcoded, cookie: cookie)
+                isTranscoded = true
+            }
+            guard !Task.isCancelled else { return }
+            let item = AVPlayerItem(asset: asset)
+            let player = AVPlayer(playerItem: item)
             self.player = player
             player.play()
+            // Anything else the original can't play shows up as a failed item.
+            guard !isTranscoded, let transcoded = media.transcoded else { return }
+            for await status in item.publisher(for: \.status).values where status != .unknown {
+                guard status == .failed, !Task.isCancelled, self.player === player else { break }
+                DiagnosticsLog.shared.add("viewer", "\(photo.basename): \(item.error?.localizedDescription ?? "playback failed"), using Memories' transcoding")
+                player.replaceCurrentItem(with: AVPlayerItem(asset: Self.asset(transcoded, cookie: cookie)))
+                player.play()
+                break
+            }
             return
         }
         do {
@@ -402,6 +422,41 @@ struct NativeViewer: View {
 }
 
 /// What the viewer loads, plus a revision for reloading the same photo after an edit.
+extension NativeViewer {
+    /// The shell's access cookie for every request of the asset, HLS segments included.
+    fileprivate static func asset(_ url: URL, cookie: String) -> AVURLAsset {
+        let cookies = HTTPCookie.cookies(withResponseHeaderFields: ["Set-Cookie": cookie + "; Path=/"], for: url)
+        return AVURLAsset(url: url, options: [AVURLAssetHTTPCookiesKey: cookies])
+    }
+}
+
+/// Which video codecs AVPlayer plays on this device.
+enum VideoCodecs {
+    /// False when a video track is in a codec AVPlayer doesn't play: VP8 and VP9 never,
+    /// AV1 only on devices that decode it in hardware. True if the tracks can't be read,
+    /// so AVPlayer gets to try (and report) it.
+    static func canPlay(_ asset: AVAsset) async -> Bool {
+        guard let tracks = try? await asset.loadTracks(withMediaType: .video) else { return true }
+        for track in tracks {
+            guard let formats = try? await track.load(.formatDescriptions) else { continue }
+            if formats.contains(where: { !isPlayable(CMFormatDescriptionGetMediaSubType($0)) }) { return false }
+        }
+        return true
+    }
+
+    static func isPlayable(_ codec: FourCharCode) -> Bool {
+        switch codec {
+        case fourCC("vp08"), fourCC("vp09"): false
+        case fourCC("av01"): VTIsHardwareDecodeSupported(codec)
+        default: true
+        }
+    }
+
+    static func fourCC(_ code: String) -> FourCharCode {
+        code.utf8.reduce(0) { $0 << 8 | FourCharCode($1) }
+    }
+}
+
 private struct MediaLoad: Hashable {
     let media: ViewerMedia
     let revision: Int

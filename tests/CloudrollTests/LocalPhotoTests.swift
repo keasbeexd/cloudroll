@@ -1,3 +1,4 @@
+import CoreMedia
 import XCTest
 @testable import Cloudroll
 
@@ -64,6 +65,13 @@ final class TimelineSourceTests: XCTestCase {
         XCTAssertTrue(isMain("GET", "/index.php/apps/memories/api/days/20747", []))
         XCTAssertFalse(isMain("GET", "/index.php/apps/memories/api/days/20747", ["albums"]))
         XCTAssertFalse(isMain("GET", "/index.php/apps/memories/api/days/", []))
+        // Several days at once, and days with phone photos (issue #22).
+        XCTAssertTrue(isMain("GET", "/index.php/apps/memories/api/days/20747,20748,20750", []))
+        XCTAssertTrue(isMain("GET", "/index.php/apps/memories/api/days/20747,20748", ["hidden"]))
+        XCTAssertTrue(isMain("GET", "/index.php/apps/memories/api/days/20747", ["hidden", "nopreload"]))
+        XCTAssertFalse(isMain("GET", "/index.php/apps/memories/api/days/20747,20748", ["hidden", "albums"]))
+        XCTAssertFalse(isMain("GET", "/index.php/apps/memories/api/days/20747,", []))
+        XCTAssertFalse(isMain("GET", "/index.php/apps/memories/api/days/20747,x", []))
         XCTAssertFalse(isMain("GET", "/index.php/apps/memories/api/daysx", []))
         XCTAssertFalse(isMain("DELETE", "/index.php/apps/memories/api/days", []))
     }
@@ -135,10 +143,31 @@ final class ViewerTests: XCTestCase {
 
     func testServerPhotoURLsGoThroughTheProxiedMemoriesAPI() throws {
         let media = try XCTUnwrap(ViewerMedia(photo: photo(local: false), origin: origin, webRoot: "/nc"))
-        XCTAssertEqual(media.preview.absoluteString, "http://127.0.0.1:47811/nc/index.php/apps/memories/api/image/preview/80?c=e%2F1&x=1024&y=1024&a=0")
+        XCTAssertEqual(media.preview.absoluteString, "http://127.0.0.1:47811/nc/index.php/apps/memories/api/image/preview/80?c=e%2F1&x=1024&y=1024&a=1")
         XCTAssertEqual(media.full.absoluteString, "http://127.0.0.1:47811/nc/index.php/apps/memories/api/image/decodable/80?etag=e%2F1")
         XCTAssertNil(media.video)
         XCTAssertNil(media.live)
+    }
+
+    func testServerVideoCanFallBackToMemoriesTranscoding() throws {
+        let media = try XCTUnwrap(ViewerMedia(photo: photo(local: false, video: true), origin: origin, webRoot: "/nc"))
+        XCTAssertEqual(media.video?.absoluteString, "http://127.0.0.1:47811/nc/index.php/apps/memories/api/stream/80")
+        XCTAssertEqual(
+            media.transcoded?.absoluteString,
+            "http://127.0.0.1:47811/nc/index.php/apps/memories/api/video/transcode/\(VideoClient.id)/80/index.m3u8?codecs=h264,hevc"
+        )
+        XCTAssertTrue(VideoClient.id.count == 32 && VideoClient.id.allSatisfy(\.isHexDigit))
+        XCTAssertNil(ViewerMedia(photo: photo(local: false), origin: origin, webRoot: "")?.transcoded)
+        XCTAssertNil(ViewerMedia(photo: photo(local: true, video: true), origin: origin, webRoot: "")?.transcoded)
+    }
+
+    func testVP9IsNeverPlayedNatively() {
+        XCTAssertEqual(VideoCodecs.fourCC("avc1"), kCMVideoCodecType_H264)
+        XCTAssertEqual(VideoCodecs.fourCC("hvc1"), kCMVideoCodecType_HEVC)
+        XCTAssertTrue(VideoCodecs.isPlayable(kCMVideoCodecType_H264))
+        XCTAssertTrue(VideoCodecs.isPlayable(kCMVideoCodecType_HEVC))
+        XCTAssertFalse(VideoCodecs.isPlayable(VideoCodecs.fourCC("vp09")))
+        XCTAssertFalse(VideoCodecs.isPlayable(VideoCodecs.fourCC("vp08")))
     }
 
     func testServerLivePhotoGetsItsMotionURL() throws {
