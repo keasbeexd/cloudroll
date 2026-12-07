@@ -109,7 +109,8 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Self-signed certificates: shows the fingerprint and asks once whether to trust it, then accepts that certificate for that server only; App Transport Security off for it ([0012](decisions/0012-self-signed-certificates.md)). Asked for by a user
 - [ ] Try self-signed sign-in on a device: the dev server without its root profile installed, both a first sign-in and a changed certificate
 - [ ] More languages with contributors through a translation platform (e.g. Weblate's free hosting for open source)
-- [ ] 1.3 to App Review, with the ATS justification from [0012](decisions/0012-self-signed-certificates.md#app-review) added to the review notes (the external TestFlight week is skipped for 1.3)
+- [x] Review notes kept in `docs/app-store/review-notes.txt` and written by the App Store release workflow, including the ATS justification ([0012](decisions/0012-self-signed-certificates.md#app-review))
+- [ ] 1.3 to App Review (the external TestFlight week is skipped for 1.3)
 
 ### 1.4: Widgets
 

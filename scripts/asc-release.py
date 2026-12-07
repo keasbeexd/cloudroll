@@ -10,7 +10,8 @@ and the listing for each language from docs/app-store/locales/<locale>.json.
 2. Attaches the newest processed build of that version.
 3. Writes name, subtitle and privacy URL (app info) and description, keywords,
    promotional text, What's New and URLs (version) for every locale file.
-4. Copies the App Review details from the live version if the new one has none.
+4. Copies the App Review details from the live version if the new one has none, and
+   sets their notes from docs/app-store/review-notes.txt.
 5. With --submit, adds the version to a review submission and submits it.
 
 Without --submit it only prepares, so the result can be checked in App Store Connect.
@@ -31,6 +32,7 @@ import jwt  # PyJWT
 API = "https://api.appstoreconnect.apple.com"
 BUNDLE_ID = "io.github.keasbeexd.cloudroll"
 LOCALES_DIR = os.path.join(os.path.dirname(__file__), "..", "docs", "app-store", "locales")
+REVIEW_NOTES = os.path.join(os.path.dirname(__file__), "..", "docs", "app-store", "review-notes.txt")
 EDITABLE_STATES = {
     "PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED",
     "INVALID_BINARY",
@@ -167,14 +169,21 @@ def main():
     if detail is None and live is not None:
         previous = asc.get(f"/v1/appStoreVersions/{live['id']}/appStoreReviewDetail").get("data")
         if previous is not None:
-            asc.call("POST", "/v1/appStoreReviewDetails", {"data": {
+            detail = asc.call("POST", "/v1/appStoreReviewDetails", {"data": {
                 "type": "appStoreReviewDetails",
                 "attributes": attributes(previous["attributes"], REVIEW_FIELDS),
-                "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": version["id"]}}}}})
-            detail = previous
+                "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": version["id"]}}}}})["data"]
             print("App Review details copied from the live version")
     if detail is None:
         sys.exit("The version has no App Review details (contact, demo account); add them in App Store Connect.")
+    # The notes for the reviewer live in the repo, so changes to them ship with the code.
+    with open(REVIEW_NOTES) as f:
+        notes = f.read().strip()
+    if detail["attributes"].get("notes") != notes:
+        asc.call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}", {"data": {
+            "type": "appStoreReviewDetails", "id": detail["id"], "attributes": {"notes": notes}}})
+        detail["attributes"]["notes"] = notes
+        print("App Review notes set from docs/app-store/review-notes.txt")
     if detail["attributes"].get("demoAccountRequired") and not detail["attributes"].get("demoAccountName"):
         sys.exit("App Review details say a demo account is required but name none; fix them in App Store Connect.")
 

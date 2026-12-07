@@ -19,6 +19,6 @@ Date: 2026-12-07
 
 ## App Review
 
-Turning ATS off needs a justification for App Review. In the review notes:
+Turning ATS off needs a justification for App Review. It's in the review notes ([`review-notes.txt`](../app-store/review-notes.txt), written by the App Store release workflow):
 
 > Cloudroll connects to Nextcloud servers that users host themselves, at addresses only the user knows, so ATS exceptions can't name the domains. NSAllowsArbitraryLoads is set only so that a user can accept their own server's self-signed certificate after Cloudroll shows them its SHA-256 fingerprint; that one certificate is then accepted for that one server. The app still connects to servers only over https with TLS 1.2 or later, and certificates iOS trusts are evaluated by iOS as before.
