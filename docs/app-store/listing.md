@@ -98,6 +98,7 @@ The three tips in [0006](../decisions/0006-donations.md#app-store-connect-setup)
 - Sign-in required: yes. Provide a demo account on the Storage Share (Nextcloud 34, Memories 10) with a few sample photos, including one Live Photo and one photo with a location. Server address, user name and password go in the App Review fields, not in this file.
 - Notes for the reviewer:
   > Cloudroll is a client for Nextcloud, a self-hosted cloud. To test it, enter the server address below on the first screen and sign in with the demo account in the browser sheet that opens (Nextcloud's own login page). After signing in, allow photo access to see the iPhone's photos in the same timeline. Tips are in Settings (gear icon on the timeline) and unlock nothing.
+- From 1.3, add the App Transport Security justification from [0012](../decisions/0012-self-signed-certificates.md#app-review) to the notes. The release workflow copies the notes from the live version, so add it in App Store Connect after preparing 1.3 and before submitting.
 - Contact: the developer's own name, phone and email (App Store Connect keeps these private).
 
 ## Screenshots

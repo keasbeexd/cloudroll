@@ -15,6 +15,7 @@ With Memories 9+ Cloudroll wraps Memories in native iOS controls:
 - Editing phone photos through PhotoKit, so the Photos app can revert the edit
 - Liquid Glass navigation, Face ID lock, alternate app icons
 - Several Nextcloud accounts, on one server or several
+- Servers with a self-signed certificate: Cloudroll shows its fingerprint and asks once whether to trust it ([0012](docs/decisions/0012-self-signed-certificates.md))
 
 With older Memories versions it shows Memories' own web interface. See the [roadmap](docs/roadmap.md) and [design decisions](docs/decisions).
 

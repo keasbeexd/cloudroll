@@ -106,8 +106,10 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Italian and Dutch, in the app and the App Store listing
 - [x] Square Thumbnails switch in Settings: Memories' own Square grid mode (a per-device setting in browser storage), easier to find; asked for by a beta tester
 - [x] Language row in Settings: shows Cloudroll's language, opens iOS's per-app language page, and says Memories follows Nextcloud's language
+- [x] Self-signed certificates: shows the fingerprint and asks once whether to trust it, then accepts that certificate for that server only; App Transport Security off for it ([0012](decisions/0012-self-signed-certificates.md)). Asked for by a user
+- [ ] Try self-signed sign-in on a device: the dev server without its root profile installed, both a first sign-in and a changed certificate
 - [ ] More languages with contributors through a translation platform (e.g. Weblate's free hosting for open source)
-- [ ] 1.3 to the TestFlight beta group (its first external build goes through Beta App Review)
+- [ ] 1.3 to App Review, with the ATS justification from [0012](decisions/0012-self-signed-certificates.md#app-review) added to the review notes (the external TestFlight week is skipped for 1.3)
 
 ### 1.4: Widgets
 

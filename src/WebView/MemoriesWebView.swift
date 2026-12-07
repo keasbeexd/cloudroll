@@ -188,8 +188,9 @@ struct MemoriesWebView: UIViewRepresentable {
                     await UIApplication.shared.open(Self.iOSEquivalent(of: target))
                     return .cancel
                 }
-                // Links the user taps to other sites open in Safari; redirects (e.g. SSO) stay in-app.
-                guard action.navigationType == .linkActivated else { return .allow }
+                // Links the user taps to other sites open in Safari; redirects (e.g. SSO) stay
+                // in-app, but only over https, which ATS no longer enforces (0012).
+                guard action.navigationType == .linkActivated || target.scheme?.lowercased() != "https" else { return .allow }
                 await UIApplication.shared.open(target)
                 return .cancel
             }
@@ -236,6 +237,20 @@ struct MemoriesWebView: UIViewRepresentable {
                       == "com.nextcloud.client"
             else { return url }
             return URL(string: "https://apps.apple.com/app/nextcloud/id1125420102")!
+        }
+
+        /// Direct mode talks to the server itself, so it accepts a certificate the user trusted.
+        /// The shell's page comes from 127.0.0.1 over http and never gets here.
+        func webView(
+            _ webView: WKWebView,
+            didReceive challenge: URLAuthenticationChallenge,
+            completionHandler: @escaping (URLSession.AuthChallengeDisposition, URLCredential?) -> Void
+        ) {
+            // Evaluating a certificate can block, so it's done off the main thread.
+            Task.detached {
+                let (disposition, credential) = ServerTrust.handle(challenge)
+                await MainActor.run { completionHandler(disposition, credential) }
+            }
         }
 
         func webView(_ webView: WKWebView, didFinish _: WKNavigation!) {

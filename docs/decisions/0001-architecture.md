@@ -10,7 +10,7 @@ Cloudroll is a native SwiftUI app that shows the Memories web interface and plug
 
 - Memories already has every gallery feature (timeline, map, faces, albums). Rebuilding them natively would take months, and the private Memories API they depend on changes between versions.
 - The web UI turns on native mode only when `window.nativex` exists, so it has no Android-only check (`src/native/api.ts`).
-- Since Memories 9, the Android app runs a local HTTP server on `127.0.0.1`. That server serves the web assets, which are downloaded from the user's server and checked against an Ed25519-signed manifest, and proxies everything else to Nextcloud, so the page and its native API share one origin. iOS allows the same design: an in-app listener on `127.0.0.1` with `NSAllowsLocalNetworking`. iOS cannot reproduce the older (Memories ≤ 8) design, which intercepted plain `http://127.0.0.1` requests from an https page.
+- Since Memories 9, the Android app runs a local HTTP server on `127.0.0.1`. That server serves the web assets, which are downloaded from the user's server and checked against an Ed25519-signed manifest, and proxies everything else to Nextcloud, so the page and its native API share one origin. iOS allows the same design: an in-app listener on `127.0.0.1` with `NSAllowsLocalNetworking` (since 1.3 covered by `NSAllowsArbitraryLoads`, [0012](0012-self-signed-certificates.md)). iOS cannot reproduce the older (Memories ≤ 8) design, which intercepted plain `http://127.0.0.1` requests from an https page.
 
 ## Consequences
 

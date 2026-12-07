@@ -37,7 +37,7 @@ struct LoginFlow {
         request.httpMethod = "POST"
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
 
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await ServerTrust.session.data(for: request)
         try HTTP.require(200, response, context: String(localized: "Starting sign-in"))
         let start = try JSONDecoder().decode(Start.self, from: data)
         try Self.requireHTTPS(start.login, String(localized: "sign-in page"))
@@ -57,7 +57,7 @@ struct LoginFlow {
 
         while true {
             try await Task.sleep(for: .seconds(2))
-            let (data, response) = try await URLSession.shared.data(for: request)
+            let (data, response) = try await ServerTrust.session.data(for: request)
             if HTTP.status(of: response) == 404 { continue }
             try HTTP.require(200, response, context: String(localized: "Finishing sign-in"))
 
