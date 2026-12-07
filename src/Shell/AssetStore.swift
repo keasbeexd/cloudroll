@@ -72,7 +72,7 @@ struct AssetStore {
     private static func fetch(_ asset: WebAsset, from scriptBase: URL, into directory: URL) async throws {
         var request = URLRequest(url: scriptBase.appending(path: asset.name))
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await ServerTrust.session.data(for: request)
         try HTTP.require(200, response, context: String(localized: "Downloading \(asset.name)"))
 
         guard data.count == asset.length else {

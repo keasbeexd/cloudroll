@@ -71,10 +71,15 @@ targets:
         NSPhotoLibraryAddUsageDescription: Cloudroll saves the photos and videos you choose from your Nextcloud to this device.
         NSFaceIDUsageDescription: Cloudroll uses Face ID to unlock when you've turned on the lock in its settings.
         NSPhotoLibraryUsageDescription: Cloudroll shows the photos and videos on this device in your Memories timeline, next to the ones on your Nextcloud.
-        # The web view loads the shell over plain http from 127.0.0.1; everything
-        # leaving the device still goes over https.
+        # ATS off, so a certificate the user trusted for their server (self-signed, or
+        # from their own CA) can be accepted: ATS refuses any certificate iOS doesn't
+        # trust, and servers can be any domain. iOS ignores NSAllowsArbitraryLoads while
+        # NSAllowsLocalNetworking is present, so that key is gone; this also covers the
+        # shell's plain http on 127.0.0.1. The app itself still allows only https to
+        # servers (ServerURL, LoginFlow) and TLS 1.2+ (ServerTrust.configure).
+        # See docs/decisions/0012-self-signed-certificates.md.
         NSAppTransportSecurity:
-          NSAllowsLocalNetworking: true
+          NSAllowsArbitraryLoads: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.keasbeexd.cloudroll

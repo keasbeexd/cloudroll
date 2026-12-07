@@ -7,7 +7,7 @@ enum NextcloudAPI {
 
     /// Authenticated so the response includes the user id; `manifest=1` asks Memories 9+
     /// for the signed asset manifest (older versions ignore it).
-    static func describeMemories(_ credential: Credential, session: URLSession = .shared) async throws -> MemoriesInfo {
+    static func describeMemories(_ credential: Credential, session: URLSession = ServerTrust.session) async throws -> MemoriesInfo {
         var components = URLComponents(url: ServerURL.memoriesDescribe(root: credential.server), resolvingAgainstBaseURL: false)
         components?.queryItems = [URLQueryItem(name: "manifest", value: "1")]
         guard let url = components?.url else {
@@ -24,7 +24,7 @@ enum NextcloudAPI {
     }
 
     /// Reads the folder Memories' scripts are served from out of the server's Memories page.
-    static func memoriesScriptBase(_ credential: Credential, page: URL, session: URLSession = .shared) async throws -> URL {
+    static func memoriesScriptBase(_ credential: Credential, page: URL, session: URLSession = ServerTrust.session) async throws -> URL {
         var request = URLRequest(url: page, timeoutInterval: connectTimeout)
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
         request.setValue(credential.authorizationHeader, forHTTPHeaderField: "Authorization")
@@ -53,7 +53,7 @@ enum NextcloudAPI {
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
 
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await ServerTrust.session.data(for: request)
         try HTTP.require(200, response, context: String(localized: "Reading the account name"))
         let name = try JSONDecoder().decode(Response.self, from: data).ocs.data.displayname
         return name?.isEmpty == false ? name : nil
@@ -67,7 +67,7 @@ enum NextcloudAPI {
         request.setValue("true", forHTTPHeaderField: "OCS-APIRequest")
         request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
 
-        let (_, response) = try await URLSession.shared.data(for: request)
+        let (_, response) = try await ServerTrust.session.data(for: request)
         try HTTP.require(200, response, context: String(localized: "Revoking the app password"))
     }
 }

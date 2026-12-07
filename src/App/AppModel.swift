@@ -11,6 +11,8 @@ final class AppModel {
     private(set) var session = UUID()
     private(set) var isSigningIn = false
     var errorMessage: String?
+    /// A certificate iOS doesn't trust met while signing in, for the user to decide on.
+    var untrustedCertificate: UntrustedCertificate?
 
     var current: Account? { accounts.first { $0.id == currentID } }
 
@@ -37,6 +39,7 @@ final class AppModel {
         }
         isSigningIn = true
         defer { isSigningIn = false }
+        if let host = ServerTrust.key(for: server) { TrustedCertificates.shared.clearRejected(host) }
 
         do {
             let privately = accounts.contains { $0.credential.server == server }
@@ -60,9 +63,24 @@ final class AppModel {
         } catch is CancellationError {
             // The user closed the sign-in sheet.
         } catch {
-            errorMessage = error.localizedDescription
+            if let certificate = error.untrustedCertificate(at: server) {
+                untrustedCertificate = certificate
+            } else {
+                errorMessage = error.localizedDescription
+            }
         }
         return false
+    }
+
+    /// Trusts a certificate the user accepted. False if it couldn't be stored.
+    func trust(_ certificate: UntrustedCertificate) -> Bool {
+        do {
+            try TrustedCertificates.shared.trust(certificate)
+            return true
+        } catch {
+            errorMessage = error.localizedDescription
+            return false
+        }
     }
 
     func open(_ id: UUID, force: Bool = false) async {
@@ -96,6 +114,11 @@ final class AppModel {
             try await NextcloudAPI.revokeAppPassword(account.credential)
         } catch {
             errorMessage = String(localized: "Signed out, but the app password couldn't be revoked on the server (\(error.localizedDescription)). Remove it under Personal settings → Security.")
+        }
+        // Revoking still needed the certificate; it goes once no account uses its server.
+        if let host = ServerTrust.key(for: account.credential.server),
+           !accounts.contains(where: { ServerTrust.key(for: $0.credential.server) == host }) {
+            TrustedCertificates.shared.forget(host)
         }
     }
 
