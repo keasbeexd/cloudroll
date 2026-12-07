@@ -111,7 +111,7 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [ ] More languages with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [x] Review notes kept in `docs/app-store/review-notes.txt` and written by the App Store release workflow, including the ATS justification ([0012](decisions/0012-self-signed-certificates.md#app-review))
 - [x] Bug fixes from GitHub issues: "This iPhone only" showed server photos on days that also have phone photos (#22); the viewer showed a square crop of Nextcloud photos before the full image (#20); VP9 and other codecs AVPlayer can't play go through Memories' HLS transcoding (#14)
-- [ ] 1.3 to App Review (the external TestFlight week is skipped for 1.3)
+- [x] Submitted to App Review on 2026-12-07 by the App Store release workflow (build 202612071355); the external TestFlight week was skipped for 1.3
 
 ### 1.4: Widgets
 
@@ -132,6 +132,7 @@ The biggest feature, and the one that can lose or duplicate photos if it's wrong
 - [ ] Offline albums served by the local server
 - [ ] Shortcuts and Siri actions
 - [ ] AirPlay and slideshows
+- [ ] Sync status on phone photos (already on Nextcloud or not) and a "Not on Nextcloud" timeline filter; asked for in #22
 
 ### Decided against
 
