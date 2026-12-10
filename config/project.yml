@@ -47,12 +47,6 @@ targets:
         product: FlyingFox
       # Embedded in the app's PlugIns folder.
       - target: CloudrollWidgets
-    # The widgets read thumbnails the app leaves in this App Group (decision 0013).
-    entitlements:
-      path: Cloudroll.entitlements
-      properties:
-        com.apple.security.application-groups:
-          - group.io.github.keasbeexd.cloudroll
     info:
       path: Info.plist
       properties:
@@ -100,7 +94,7 @@ targets:
         # XcodeGen writes info.path next to this spec but would reference it
         # relative to the generated project, which lives in the repo root.
         INFOPLIST_FILE: config/Info.plist
-        # Same for the entitlements XcodeGen writes next to this spec.
+        # The App Group the widgets read from (decision 0013); the file is kept in the repo, since XcodeGen would point at the wrong folder.
         CODE_SIGN_ENTITLEMENTS: config/Cloudroll.entitlements
         # iPhone and iPad. On iPad the alternate icons are only listed in CFBundleIcons~ipad,
         # which the asset compiler writes for universal targets only.
@@ -119,11 +113,6 @@ targets:
     sources:
       - path: ../src/Widgets
       - path: ../src/Shared
-    entitlements:
-      path: CloudrollWidgets.entitlements
-      properties:
-        com.apple.security.application-groups:
-          - group.io.github.keasbeexd.cloudroll
     info:
       path: WidgetInfo.plist
       properties:
