@@ -9,7 +9,10 @@ struct RootView: View {
         content
             .environment(lock)
             .environment(model)
-            .onChange(of: scenePhase, initial: true) { _, phase in lock.sceneChanged(to: phase) }
+            .onChange(of: scenePhase, initial: true) { _, phase in
+                lock.sceneChanged(to: phase)
+                widgetsSceneChanged(to: phase)
+            }
             .alert("Cloudroll", isPresented: Binding(
                 get: { model.errorMessage != nil },
                 set: { if !$0 { model.errorMessage = nil } }
@@ -18,6 +21,20 @@ struct RootView: View {
             } message: {
                 Text(model.errorMessage ?? "")
             }
+    }
+
+    /// Keeps the widgets current: a refresh when the app opens and when it leaves (which also
+    /// hides the photos once the app lock is on), and a background refresh for later.
+    private func widgetsSceneChanged(to phase: ScenePhase) {
+        switch phase {
+        case .active:
+            Task { await WidgetRefresher.shared.refreshCurrent() }
+        case .background:
+            WidgetRefresher.shared.scheduleBackgroundTask()
+            Task { await WidgetRefresher.shared.refreshCurrent() }
+        default:
+            break
+        }
     }
 
     @ViewBuilder

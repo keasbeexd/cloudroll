@@ -114,11 +114,14 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Submitted to App Review on 2026-12-07 by the App Store release workflow (build 202612071355); the external TestFlight week was skipped for 1.3
 - [x] Folders view had no back button: Memories shows a breadcrumb there instead of its own back arrow, so the glass header now adds one on every `/folders` route (reported by a user)
 
-### 1.4: Widgets
+### 1.4: Widgets (decision [0013](decisions/0013-widgets.md))
 
-- [ ] Widget extension with an App Group shared with the app (the credential stays in a shared Keychain group)
-- [ ] "On this day" and random photo widgets, small to large, plus a Lock Screen size; tapping opens the photo in the viewer
-- [ ] Thumbnails cached on disk by the app for the widget, since a widget has little time and memory to fetch from Nextcloud
+- [x] Widget extension with an App Group shared with the app. Changed from the plan: no shared Keychain; the app writes a cache and the widgets only read it, so the password stays in the app ([0013](decisions/0013-widgets.md))
+- [x] "On this day" and random photo widgets, small to large, plus a Lock Screen size
+- [x] Thumbnails cached on disk by the app for the widgets, refreshed on open, on leaving, on account changes and by a background task
+- [ ] Try on a device: signed build in TestFlight (App Group created by cloud signing?), background refresh, lock on and off, account switch, a server with a self-signed certificate
+- [ ] Tapping a widget opens that photo in the viewer (URL scheme plus opening a photo by id); it opens the app for now
+- [ ] Choose which account a widget shows, once more than the open one matters
 
 ### 1.5: Backup
 

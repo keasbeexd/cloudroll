@@ -26,7 +26,8 @@ targets:
     platform: iOS
     sources:
       - path: ../src
-        excludes: ["**/*.js", "PrivacyInfo.xcprivacy"]
+        # Widgets/ is its own target (the widget extension).
+        excludes: ["**/*.js", "PrivacyInfo.xcprivacy", "Widgets"]
       # Apple's privacy manifest; must ship as a resource at the bundle root.
       - path: ../src/PrivacyInfo.xcprivacy
         buildPhase: resources
@@ -44,6 +45,14 @@ targets:
     dependencies:
       - package: FlyingFox
         product: FlyingFox
+      # Embedded in the app's PlugIns folder.
+      - target: CloudrollWidgets
+    # The widgets read thumbnails the app leaves in this App Group (decision 0013).
+    entitlements:
+      path: Cloudroll.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.io.github.keasbeexd.cloudroll
     info:
       path: Info.plist
       properties:
@@ -66,6 +75,11 @@ targets:
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         ITSAppUsesNonExemptEncryption: false
+        # Refreshing the widgets' photos now and then while the app is closed.
+        UIBackgroundModes:
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - io.github.keasbeexd.cloudroll.widget-refresh
         NSCameraUsageDescription: Cloudroll uses the camera when you take a photo or video to upload to your Nextcloud.
         NSMicrophoneUsageDescription: Cloudroll records sound with videos you take to upload to your Nextcloud.
         NSPhotoLibraryAddUsageDescription: Cloudroll saves the photos and videos you choose from your Nextcloud to this device.
@@ -95,6 +109,33 @@ targets:
         ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES: "AppIcon-Sunset AppIcon-Sky AppIcon-Noir AppIcon-Lens AppIcon-Outline AppIcon-Film AppIcon-Aperture AppIcon-GoldenHour AppIcon-Instant AppIcon-Grid"
     scheme:
       testTargets: [CloudrollTests]
+  # "On This Day" and "Random Photo" widgets. They only read what the app caches in the
+  # App Group, so they never see the account's password (decision 0013).
+  CloudrollWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ../src/Widgets
+      - path: ../src/Shared
+    entitlements:
+      path: CloudrollWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.io.github.keasbeexd.cloudroll
+    info:
+      path: WidgetInfo.plist
+      properties:
+        CFBundleDisplayName: Cloudroll
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.keasbeexd.cloudroll.widgets
+        INFOPLIST_FILE: config/WidgetInfo.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
   CloudrollTests:
     type: bundle.unit-test
     platform: iOS
