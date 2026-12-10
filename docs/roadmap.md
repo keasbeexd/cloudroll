@@ -114,7 +114,7 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Submitted to App Review on 2026-12-07 by the App Store release workflow (build 202612071355); the external TestFlight week was skipped for 1.3
 - [x] Folders view had no back button: Memories shows a breadcrumb there instead of its own back arrow, so the glass header now adds one on every `/folders` route (reported by a user)
 
-### 1.4: Widgets (decision [0013](decisions/0013-widgets.md))
+### 1.4: Widgets (version 1.4 in `config/project.yml`; decision [0013](decisions/0013-widgets.md))
 
 - [x] Widget extension with an App Group shared with the app. Changed from the plan: no shared Keychain; the app writes a cache and the widgets only read it, so the password stays in the app ([0013](decisions/0013-widgets.md))
 - [x] "On this day" and random photo widgets, small to large, plus a Lock Screen size
