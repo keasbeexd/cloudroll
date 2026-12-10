@@ -90,6 +90,7 @@ final class AppModel {
         session = UUID()
         AccountStore.currentID = id
         await PhotoLibrary.shared.use(account: id)
+        await WidgetRefresher.shared.refreshCurrent(force: true)
     }
 
     func signOut(_ id: UUID) async {
@@ -109,6 +110,7 @@ final class AppModel {
             if let next = accounts.first { await open(next.id) }
         }
         AccountDataStore.clear(id)
+        await WidgetRefresher.shared.refreshCurrent(force: true)
 
         do {
             try await NextcloudAPI.revokeAppPassword(account.credential)

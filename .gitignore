@@ -9,3 +9,6 @@ config/dev-server/root.crt
 # Agent-local permission rules can hold tokens from "don't ask again" prompts
 .claude/settings.local.json
 __pycache__/
+config/Cloudroll.entitlements
+config/CloudrollWidgets.entitlements
+config/WidgetInfo.plist
