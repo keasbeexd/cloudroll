@@ -22,26 +22,33 @@ struct PhotoEntry: TimelineEntry {
     }
 
     let date: Date
-    let image: UIImage?
+    /// Only the file is kept here; the image is read when the widget draws, since a day of entries
+    /// would not fit in the extension's memory as decoded images.
+    let photo: WidgetPhoto?
+    var image: UIImage? {
+        photo.flatMap { WidgetStore.imageURL($0) }.flatMap { UIImage(contentsOfFile: $0.path) }
+    }
     /// Under the photo: the year for "On this day", the date for a random photo.
     let caption: String?
     let note: Note?
 }
 
 enum Entries {
-    /// A day of entries, a new photo every three hours.
-    static let steps = 8
-    static let interval: TimeInterval = 3 * 3600
+    /// A new photo every five minutes, for three hours; the app refreshes the photos behind them.
+    static let steps = 36
+    static let interval: TimeInterval = 5 * 60
 
     static func onThisDay(now: Date = .now) -> [PhotoEntry] {
         guard let manifest = WidgetStore.load() else { return [note(.openApp, now)] }
         if manifest.locked { return [note(.locked, now)] }
+        // Start somewhere new each time, so a reload doesn't always begin with the same photo.
+        let offset = Int.random(in: 0..<1000)
         return (0..<steps).map { step in
             let date = now.addingTimeInterval(Double(step) * interval)
             let todays = OnThisDay.photos(manifest.onThisDay, on: date)
             guard !todays.isEmpty else { return note(.noPhotosToday, date) }
-            let photo = todays[step % todays.count]
-            return PhotoEntry(date: date, image: image(photo), caption: String(OnThisDay.year(of: photo)), note: nil)
+            let photo = todays[(offset + step) % todays.count]
+            return PhotoEntry(date: date, photo: photo, caption: String(OnThisDay.year(of: photo)), note: nil)
         }
     }
 
@@ -49,23 +56,21 @@ enum Entries {
         guard let manifest = WidgetStore.load() else { return [note(.openApp, now)] }
         if manifest.locked { return [note(.locked, now)] }
         guard !manifest.random.isEmpty else { return [note(.openApp, now)] }
+        // Start somewhere new each time, so a reload doesn't always begin with the same photo.
+        let offset = Int.random(in: 0..<1000)
         return (0..<steps).map { step in
-            let photo = manifest.random[step % manifest.random.count]
+            let photo = manifest.random[(offset + step) % manifest.random.count]
             let date = now.addingTimeInterval(Double(step) * interval)
-            return PhotoEntry(date: date, image: image(photo), caption: caption(for: photo), note: nil)
+            return PhotoEntry(date: date, photo: photo, caption: caption(for: photo), note: nil)
         }
     }
 
     static func placeholder() -> PhotoEntry {
-        PhotoEntry(date: .now, image: nil, caption: nil, note: nil)
+        PhotoEntry(date: .now, photo: nil, caption: nil, note: nil)
     }
 
     private static func note(_ note: PhotoEntry.Note, _ date: Date) -> PhotoEntry {
-        PhotoEntry(date: date, image: nil, caption: nil, note: note)
-    }
-
-    private static func image(_ photo: WidgetPhoto) -> UIImage? {
-        WidgetStore.imageURL(photo).flatMap { UIImage(contentsOfFile: $0.path) }
+        PhotoEntry(date: date, photo: nil, caption: nil, note: note)
     }
 
     private static func caption(for photo: WidgetPhoto) -> String {
