@@ -115,7 +115,7 @@ private enum WidgetSync {
         var made: [Int: WidgetPhoto] = [:]
         for photo in wanted + wantedRandom where made[photo.fileid] == nil {
             try Task.checkCancellation()
-            let name = "\(photo.fileid)-\(photo.etag.filter(\.isLetterOrNumber).prefix(12)).jpg"
+            let name = "\(photo.fileid)-\(String(photo.etag.filter { $0.isLetter || $0.isNumber }.prefix(12))).jpg"
             let target = WidgetStore.directory?.appending(path: name)
             // A thumbnail from an earlier refresh is still right: the name carries the etag.
             if let target, FileManager.default.fileExists(atPath: target.path) {
