@@ -6,7 +6,7 @@ Cloudroll is free and open source, with no ads and no tracking. It's supported b
 
 ## Status
 
-**[Get Cloudroll on the App Store](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872)** (free, iOS 17+). To try new versions early, **[join the TestFlight beta](https://testflight.apple.com/join/sQmpDCBZ)**. Testers on iPad and iPhone Duo are especially welcome.
+[**Get Cloudroll on the App Store**](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872) (free, iOS 17+). To try new versions early, [**join the TestFlight beta**](https://testflight.apple.com/join/sQmpDCBZ). Testers on iPad and iPhone Duo are especially welcome.
 
 With Memories 9+ Cloudroll wraps Memories in native iOS controls:
 
@@ -45,8 +45,8 @@ Donations are optional and help cover development costs and the hours that go in
 
 What it costs to run each year:
 
-| Item | Cost |
-| --- | --- |
+| Item                    | Cost  |
+|-------------------------|-------|
 | Apple Developer Program | US$99 |
 
 What donations have paid for: nothing yet. This list is updated with each release.
