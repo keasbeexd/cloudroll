@@ -112,6 +112,7 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Review notes kept in `docs/app-store/review-notes.txt` and written by the App Store release workflow, including the ATS justification ([0012](decisions/0012-self-signed-certificates.md#app-review))
 - [x] Bug fixes from GitHub issues: "This iPhone only" showed server photos on days that also have phone photos (#22); the viewer showed a square crop of Nextcloud photos before the full image (#20); VP9 and other codecs AVPlayer can't play go through Memories' HLS transcoding (#14)
 - [x] Submitted to App Review on 2026-12-07 by the App Store release workflow (build 202612071355); the external TestFlight week was skipped for 1.3
+- [x] Folders view had no back button: Memories shows a breadcrumb there instead of its own back arrow, so the glass header now adds one on every `/folders` route (reported by a user)
 
 ### 1.4: Widgets
 

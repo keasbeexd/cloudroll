@@ -206,7 +206,10 @@ struct SignedInView: View {
             GlassTopBar(
                 title: navigation.headerTitle,
                 // Views without a back button of their own (e.g. search results) go back in history.
-                showsBack: header.back || (header.kind == "none" && navigation.currentTab == nil),
+                // Folders view shows a breadcrumb instead of a back button, so it always gets one.
+                showsBack: header.back
+                    || (header.kind == "none" && navigation.currentTab == nil)
+                    || HeaderState.folder(forPath: navigation.state.path) != nil,
                 showsSearch: header.kind == "timeline" || header.kind == "explore",
                 showsUpload: header.kind == "timeline",
                 actions: header.actions,
