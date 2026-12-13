@@ -13,6 +13,9 @@ struct SettingsView: View {
     @State private var isTestFlight = true
     /// Memories' square grid setting; nil hides the row (no page loaded).
     @State private var squareThumbs: Bool?
+    /// Whether the server has the optional Memories Power Tools app (0014).
+    @State private var hasPowerTools = false
+    @State private var showsPowerTools = false
 
     var body: some View {
         NavigationStack {
@@ -47,6 +50,18 @@ struct SettingsView: View {
                         Text("Timeline")
                     } footer: {
                         Text("Shows every photo and video as a square, like the Photos app. This is Memories' Square grid mode, also under Explore → Settings.")
+                    }
+                }
+
+                if hasPowerTools {
+                    Section {
+                        Button {
+                            showsPowerTools = true
+                        } label: {
+                            Label("Memories Power Tools", systemImage: "chart.bar.xaxis")
+                        }
+                    } footer: {
+                        Text("An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos, and appears here because it's installed on your server.")
                     }
                 }
 
@@ -104,6 +119,15 @@ struct SettingsView: View {
             .navigationBarTitleDisplayMode(.inline)
             .task { isTestFlight = await Beta.isTestFlight }
             .task { squareThumbs = await PageState.shared.squareThumbs() }
+            .task {
+                guard let credential = model.current?.credential else { return }
+                hasPowerTools = await NextcloudAPI.hasPowerTools(credential)
+            }
+            .sheet(isPresented: $showsPowerTools) {
+                if let credential = model.current?.credential {
+                    PowerToolsView(credential: credential)
+                }
+            }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") { dismiss() }

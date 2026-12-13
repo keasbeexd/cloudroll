@@ -46,4 +46,36 @@ final class ServerURLTests: XCTestCase {
             }
         }
     }
+
+    func testPowerToolsPage() throws {
+        let root = try XCTUnwrap(ServerURL.root(from: "https://cloud.example.com/nc"))
+        XCTAssertEqual(
+            ServerURL.powerTools(root: root).absoluteString,
+            "https://cloud.example.com/nc/index.php/apps/memories_power_tools/"
+        )
+    }
+
+    /// The web view may stay on Power Tools' pages on the signed-in server and nowhere else,
+    /// because the first request carries the app password.
+    func testPowerToolsNavigationStaysOnTheServersApp() throws {
+        let root = try XCTUnwrap(ServerURL.root(from: "https://cloud.example.com/nc"))
+        for allowed in [
+            "https://cloud.example.com/nc/index.php/apps/memories_power_tools/",
+            "https://cloud.example.com/nc/apps/memories_power_tools",
+            "https://cloud.example.com/nc/index.php/apps/memories_power_tools/api/analytics?year=2026",
+        ] {
+            XCTAssertTrue(ServerURL.isPowerToolsPage(try XCTUnwrap(URL(string: allowed)), root: root), allowed)
+        }
+        for refused in [
+            "http://cloud.example.com/nc/index.php/apps/memories_power_tools/",
+            "https://evil.example/nc/index.php/apps/memories_power_tools/",
+            "https://cloud.example.com:8443/nc/index.php/apps/memories_power_tools/",
+            "https://cloud.example.com/nc/index.php/apps/memories/",
+            "https://cloud.example.com/nc/index.php/apps/memories_power_tools_evil/",
+            "https://cloud.example.com/nc/index.php/login",
+            "https://cloud.example.com/index.php/apps/memories_power_tools/",
+        ] {
+            XCTAssertFalse(ServerURL.isPowerToolsPage(try XCTUnwrap(URL(string: refused)), root: root), refused)
+        }
+    }
 }
