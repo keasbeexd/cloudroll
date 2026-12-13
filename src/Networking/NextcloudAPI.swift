@@ -38,6 +38,22 @@ enum NextcloudAPI {
         return base
     }
 
+    /// Whether the server has Memories Power Tools for this user. Its page answers 200 when
+    /// the app is enabled; a missing or disabled app answers 404, and bad credentials end
+    /// on the login page. Any failure counts as "not installed" so Settings just hides the row.
+    static func hasPowerTools(_ credential: Credential) async -> Bool {
+        var request = URLRequest(url: ServerURL.powerTools(root: credential.server), timeoutInterval: connectTimeout)
+        request.setValue(HTTP.userAgent, forHTTPHeaderField: "User-Agent")
+        request.setValue(credential.authorizationHeader, forHTTPHeaderField: "Authorization")
+        request.setValue("text/html", forHTTPHeaderField: "Accept")
+
+        guard let (_, response) = try? await ServerTrust.session.data(for: request),
+              HTTP.status(of: response) == 200,
+              let final = response.url
+        else { return false }
+        return ServerURL.isPowerToolsPage(final, root: credential.server)
+    }
+
     /// The user's display name, for the account list. Nil if the server doesn't say.
     static func displayName(_ credential: Credential) async throws -> String? {
         struct Response: Decodable {

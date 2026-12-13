@@ -122,6 +122,8 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [ ] Try on a device: signed build in TestFlight (App Group created by cloud signing?), background refresh, lock on and off, account switch, a server with a self-signed certificate
 - [ ] Tapping a widget opens that photo in the viewer (URL scheme plus opening a photo by id); it opens the app for now
 - [ ] Choose which account a widget shows, once more than the open one matters
+- [x] Settings link to [Memories Power Tools](https://github.com/km-coded/memories_power_tools) (statistics about cameras and lenses, a separate optional Nextcloud app by another developer), shown only when the server has it, in a web view that leaves other links to the browser ([0014](decisions/0014-power-tools.md)). Asked for in #33
+- [ ] Try on a device with a server that has Power Tools: the row shows only then, the page signs in and loads, charts and the photo grid work, links to Memories and Files open in the browser, closing the sheet and reopening it works
 
 ### 1.5: Backup
 

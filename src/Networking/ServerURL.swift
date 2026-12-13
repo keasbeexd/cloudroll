@@ -24,3 +24,32 @@ enum ServerURL {
         root.appending(path: "index.php/apps/memories/api/describe")
     }
 }
+
+/// Memories Power Tools, an optional Nextcloud app by another developer that adds camera
+/// and lens statistics next to Memories. Cloudroll only links to its web page when the
+/// server has it. See docs/decisions/0014-power-tools.md.
+extension ServerURL {
+    static let powerToolsApp = "memories_power_tools"
+
+    /// Its page. `/index.php/` works with and without pretty URLs, as for Memories.
+    static func powerTools(root: URL) -> URL {
+        root.appending(path: "index.php/apps/\(powerToolsApp)/")
+    }
+
+    /// Whether `url` is a Power Tools page on `root`'s own server. The web view stays inside
+    /// these; any other link leaves Cloudroll for the browser, so the app password that
+    /// opened the first page is never sent anywhere else.
+    static func isPowerToolsPage(_ url: URL, root: URL) -> Bool {
+        guard url.scheme?.lowercased() == "https",
+              let key = ServerTrust.key(for: url), key == ServerTrust.key(for: root)
+        else { return false }
+        var base = root.path
+        while base.hasSuffix("/") {
+            base.removeLast()
+        }
+        return ["/index.php/apps/\(powerToolsApp)", "/apps/\(powerToolsApp)"].contains { suffix in
+            let prefix = base + suffix
+            return url.path == prefix || url.path.hasPrefix(prefix + "/")
+        }
+    }
+}

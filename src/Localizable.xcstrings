@@ -561,6 +561,46 @@
         }
       }
     },
+    "An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos, and appears here because it's installed on your server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine optionale Nextcloud-App eines anderen Entwicklers, die nicht zu Cloudroll gehört. Sie zeigt Statistiken zu Kameras, Objektiven und Belichtung deiner Fotos und erscheint hier, weil sie auf deinem Server installiert ist."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une app Nextcloud facultative, d’un autre développeur, qui ne fait pas partie de Cloudroll. Elle affiche des statistiques sur les appareils photo, les objectifs et l’exposition de vos photos, et apparaît ici parce qu’elle est installée sur votre serveur."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una app opcional de Nextcloud de otro desarrollador, que no forma parte de Cloudroll. Muestra estadísticas de cámaras, objetivos y exposición de tus fotos, y aparece aquí porque está instalada en tu servidor."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um app opcional do Nextcloud de outro desenvolvedor, que não faz parte do Cloudroll. Mostra estatísticas de câmeras, lentes e exposição das suas fotos e aparece aqui porque está instalado no seu servidor."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un’app Nextcloud facoltativa di un altro sviluppatore, che non fa parte di Cloudroll. Mostra statistiche su fotocamere, obiettivi ed esposizione delle tue foto e compare qui perché è installata sul tuo server."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een optionele Nextcloud-app van een andere ontwikkelaar, die geen deel uitmaakt van Cloudroll. Die toont statistieken over camera’s, lenzen en belichting van je foto’s en staat hier omdat die op je server is geïnstalleerd."
+          }
+        }
+      }
+    },
     "Aperture": {
       "localizations": {
         "de": {
@@ -1717,6 +1757,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kan de foto niet laden: %@"
+          }
+        }
+      }
+    },
+    "Couldn't open Memories Power Tools.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools konnte nicht geöffnet werden."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’ouvrir Memories Power Tools."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo abrir Memories Power Tools."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir o Memories Power Tools."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire Memories Power Tools."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools kon niet worden geopend."
           }
         }
       }
@@ -3717,6 +3797,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Memories is niet geïnstalleerd op deze Nextcloud. Vraag je beheerder om het te installeren vanuit de Nextcloud-appstore."
+          }
+        }
+      }
+    },
+    "Memories Power Tools": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories Power Tools"
           }
         }
       }
