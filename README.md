@@ -10,11 +10,11 @@ Cloudroll is free and open source, with no ads and no tracking. It's supported b
 
 [<img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="48">](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872)
 
+<img src="docs/screenshots/timeline.png" width="230" alt="Cloudroll on an iPhone: the photo timeline with Nextcloud and phone photos, and the Liquid Glass tab bar">
+
 [Website](https://keasbeexd.github.io/cloudroll/) · [Changelog](CHANGELOG.md) · [Roadmap](docs/roadmap.md)
 
 [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/keasbeexd) [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/keasbeexd)
-
-<img src="docs/screenshots/timeline.png" width="230" alt="Cloudroll on an iPhone: the photo timeline with Nextcloud and phone photos, and the Liquid Glass tab bar">
 
 </div>
 
