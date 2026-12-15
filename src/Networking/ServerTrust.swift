@@ -61,6 +61,13 @@ enum ServerTrust {
     /// Answers a URLSession or WKWebView authentication challenge.
     static func handle(_ challenge: URLAuthenticationChallenge) -> (URLSession.AuthChallengeDisposition, URLCredential?) {
         let space = challenge.protectionSpace
+        if space.authenticationMethod == NSURLAuthenticationMethodClientCertificate {
+            // The server asks for a client certificate (mTLS): present the one added for it, if any.
+            if let credential = ClientIdentities.shared.credential(for: key(host: space.host, port: space.port)) {
+                return (.useCredential, credential)
+            }
+            return (.performDefaultHandling, nil)
+        }
         guard space.authenticationMethod == NSURLAuthenticationMethodServerTrust, let trust = space.serverTrust else {
             return (.performDefaultHandling, nil)
         }

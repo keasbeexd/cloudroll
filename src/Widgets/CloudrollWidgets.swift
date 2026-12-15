@@ -126,6 +126,7 @@ struct PhotoWidgetView: View {
     var body: some View {
         content
             .containerBackground(for: .widget) { background }
+            .widgetURL(entry.photo.flatMap { WidgetLink.url(for: $0) })
     }
 
     @ViewBuilder

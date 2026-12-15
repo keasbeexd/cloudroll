@@ -15,9 +15,10 @@ struct BrowserLogin {
         let start = try await flow.start(server: server)
         let polling = Task { try await flow.waitForCredential(start.poll) }
 
-        // Safari doesn't know a certificate the user trusted in Cloudroll, so that server's
-        // sign-in page opens in the app instead.
-        if let host = ServerTrust.key(for: start.login), TrustedCertificates.shared.sha256(for: host) != nil {
+        // Safari doesn't know a certificate the user trusted or added in Cloudroll, so that
+        // server's sign-in page opens in the app instead.
+        if let host = ServerTrust.key(for: start.login),
+           TrustedCertificates.shared.sha256(for: host) != nil || ClientIdentities.shared.has(host) {
             let page = InAppLoginPage(url: start.login, privately: privately) { polling.cancel() }
             guard let presenter = Self.topViewController() else {
                 polling.cancel()

@@ -22,6 +22,10 @@ struct SettingsView: View {
             List {
                 accountsSection
 
+                if let server = model.current?.credential.server {
+                    ClientCertificateSection(serverKey: ServerTrust.key(for: server))
+                }
+
                 Section {
                     NavigationLink {
                         TipJarView()

@@ -121,6 +121,7 @@ final class AppModel {
         if let host = ServerTrust.key(for: account.credential.server),
            !accounts.contains(where: { ServerTrust.key(for: $0.credential.server) == host }) {
             TrustedCertificates.shared.forget(host)
+            ClientIdentities.shared.forget(host)
         }
     }
 

@@ -69,6 +69,11 @@ targets:
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         ITSAppUsesNonExemptEncryption: false
+        # Widgets open a photo through cloudroll://photo/<dayid>/<fileid> (WidgetLink).
+        CFBundleURLTypes:
+          - CFBundleURLName: io.github.keasbeexd.cloudroll
+            CFBundleURLSchemes:
+              - cloudroll
         # Refreshing the widgets' photos now and then while the app is closed.
         UIBackgroundModes:
           - fetch
