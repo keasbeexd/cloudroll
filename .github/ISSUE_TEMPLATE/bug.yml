@@ -1,0 +1,52 @@
+name: Bug report
+description: Something in Cloudroll isn't working.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A few quick questions help find it fast.
+  - type: input
+    id: version
+    attributes:
+      label: Cloudroll version
+      description: In Settings, or on the App Store page. Say if it's a TestFlight build.
+      placeholder: "1.4"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: "iPhone 16 Pro, iOS 26.1"
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Nextcloud and Memories versions
+      description: Leave empty if you don't know. Say if the server uses a self-signed certificate or a client certificate (mTLS).
+      placeholder: "Nextcloud 34, Memories 9.0"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps, if you know them.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Touch and hold the tab bar to open Diagnostics, share the log and paste the relevant lines. Look it over first and remove anything you don't want public, such as your server's address.
+      render: text
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Drag images here if they help. Please leave out photos you don't want public.
