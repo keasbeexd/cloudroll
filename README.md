@@ -4,6 +4,12 @@ An iPhone app for [Memories](https://memories.gallery), the photo gallery app fo
 
 Cloudroll is free and open source, with no ads and no tracking. It's supported by optional donations (see [Support](#support)).
 
+[<img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="48">](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872)
+
+[Website](https://keasbeexd.github.io/cloudroll/) · [Changelog](CHANGELOG.md) · [Roadmap](docs/roadmap.md)
+
+[![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/keasbeexd) [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/keasbeexd)
+
 ## Status
 
 [**Get Cloudroll on the App Store**](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872) (free, iOS 17+). To try new versions early, [**join the TestFlight beta**](https://testflight.apple.com/join/sQmpDCBZ). Testers on iPad and iPhone Duo are especially welcome.

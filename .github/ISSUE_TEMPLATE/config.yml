@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and help
+    url: https://keasbeexd.github.io/cloudroll/support/
+    about: "Setting up, sign-in problems, and how something works."
+  - name: Problem with Memories itself
+    url: https://github.com/pulsejet/memories/issues
+    about: "Bugs in the Memories server app (timeline, albums, search) belong to the Memories project."
