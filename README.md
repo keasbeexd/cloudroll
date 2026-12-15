@@ -4,6 +4,8 @@ An iPhone app for [Memories](https://memories.gallery), the photo gallery app fo
 
 Cloudroll is free and open source, with no ads and no tracking. It's supported by optional donations (see [Support](#support)).
 
+<div align="center">
+
 [<img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="48">](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872)
 
 [Website](https://keasbeexd.github.io/cloudroll/) · [Changelog](CHANGELOG.md) · [Roadmap](docs/roadmap.md)
@@ -13,6 +15,8 @@ Cloudroll is free and open source, with no ads and no tracking. It's supported b
 <img src="design/icons/default.svg" width="96" alt="The Cloudroll app icon: a cloud wound around a film reel">
 
 <img src="docs/screenshots/timeline.png" width="230" alt="Cloudroll on an iPhone: the photo timeline with Nextcloud and phone photos, and the Liquid Glass tab bar">
+
+</div>
 
 ## Status
 
