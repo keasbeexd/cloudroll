@@ -13,6 +13,9 @@ on:
         required: false
         default: ""
 
+permissions:
+  contents: read
+
 jobs:
   upload:
     # Xcode 27.1 (iOS 27.1 SDK): needed for the full iPhone Duo display (decision 0009).

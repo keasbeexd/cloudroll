@@ -30,6 +30,9 @@ on:
   push:
     branches: [screenshots]
 
+permissions:
+  contents: read
+
 jobs:
   capture:
     runs-on: ${{ inputs.runner || 'macos-26' }}
