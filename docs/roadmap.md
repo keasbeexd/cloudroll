@@ -122,9 +122,9 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [ ] Try on a device: signed build in TestFlight (App Group created by cloud signing?), background refresh, lock on and off, account switch, a server with a self-signed certificate
 - [x] Tapping a widget opens that photo in the viewer: `cloudroll://photo/<dayid>/<fileid>` (`WidgetLink`) sets Memories' `#v/<dayid>/<fileid>` fragment from the timeline tab. Confirmed on a device on 2026-12-14
 - [ ] Choose which account a widget shows, once more than the open one matters
-- [x] Settings link to [Memories Power Tools](https://github.com/km-coded/memories_power_tools) (statistics about cameras and lenses, a separate optional Nextcloud app by another developer), shown only when the server has it, in a web view that leaves other links to the browser ([0014](decisions/0014-power-tools.md)). Asked for in #33
+- [x] Settings row for [Memories Power Tools](https://github.com/km-coded/memories_power_tools) (statistics about cameras and lenses, a separate optional Nextcloud app by another developer), always shown: with the app on the server it opens its page in a web view that leaves other links to the browser, without it the row opens the project's GitHub page ([0014](decisions/0014-power-tools.md)). Asked for in #33
 - [ ] Client certificates (mTLS): add a `.p12` per server, presented when the server asks for one ([0015](decisions/0015-client-certificates.md)). Store, challenge handling and the add/remove UI (sign-in screen and Settings) written; waiting for a compile on CI and a device test against a server that enforces mTLS. Asked for in #35
-- [ ] Try on a device with a server that has Power Tools: the row shows only then, the page signs in and loads, charts and the photo grid work, links to Memories and Files open in the browser, closing the sheet and reopening it works
+- [ ] Try on a device with a server that has Power Tools: without it the row opens GitHub; with it the page signs in and loads, charts and the photo grid work, links to Memories and Files open in the browser, closing the sheet and reopening it works
 
 ### 1.5: Backup
 
