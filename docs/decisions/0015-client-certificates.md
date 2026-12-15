@@ -2,7 +2,7 @@
 
 Date: 2026-12-14
 
-Status: in progress. Asked for in #35.
+Status: written, not yet tested on a device or against a server that enforces mTLS. Asked for in #35.
 
 ## Decision
 

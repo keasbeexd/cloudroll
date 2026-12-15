@@ -106,3 +106,21 @@ enum OnThisDay {
         return min(gap, 366 - gap)
     }
 }
+
+/// The link a widget opens: `cloudroll://photo/<dayid>/<fileid>`. The app opens that photo in
+/// Memories' viewer, which fetches the day itself (route fragment `#v/<dayid>/<fileid>`).
+enum WidgetLink {
+    static let scheme = "cloudroll"
+
+    static func url(for photo: WidgetPhoto) -> URL? {
+        URL(string: "\(scheme)://photo/\(photo.dayid)/\(photo.fileid)")
+    }
+
+    /// Only whole numbers are accepted, so a link from outside can't put anything else into the page's route.
+    static func photo(from url: URL) -> (dayid: Int, fileid: Int)? {
+        guard url.scheme == scheme, url.host() == "photo" else { return nil }
+        let parts = url.pathComponents.filter { $0 != "/" }
+        guard parts.count == 2, let dayid = Int(parts[0]), let fileid = Int(parts[1]), fileid > 0 else { return nil }
+        return (dayid, fileid)
+    }
+}

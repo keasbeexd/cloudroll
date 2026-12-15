@@ -24,6 +24,7 @@ struct ServerSetupView: View {
                 } footer: {
                     Text("You'll sign in on your server's page. Cloudroll never sees your password.")
                 }
+                ClientCertificateSection(serverKey: ServerURL.root(from: input).flatMap { ServerTrust.key(for: $0) })
                 Button {
                     onConnect(input)
                 } label: {

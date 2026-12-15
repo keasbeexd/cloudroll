@@ -25,6 +25,29 @@ final class PageState {
             DiagnosticsLog.shared.add("native", "Encoding device folders failed: \(error.localizedDescription)")
         }
         observeLibraryIfAllowed()
+        await openPendingPhoto()
+    }
+
+    private var pendingPhoto: (dayid: Int, fileid: Int, since: Date)?
+
+    /// Opens a photo in the viewer (a widget was tapped). If the page isn't ready, as when the
+    /// app was started by the tap, it is tried again each time the page reports in, for 30 seconds.
+    func openPhoto(dayid: Int, fileid: Int) async {
+        pendingPhoto = (dayid, fileid, .now)
+        await openPendingPhoto()
+    }
+
+    private func openPendingPhoto() async {
+        guard let photo = pendingPhoto else { return }
+        guard Date.now.timeIntervalSince(photo.since) < 30 else {
+            pendingPhoto = nil
+            return
+        }
+        guard let webView else { return }
+        let script = "window.__cloudrollOpenPhoto ? window.__cloudrollOpenPhoto(\(photo.dayid), \(photo.fileid)) : false"
+        if (try? await webView.evaluateJavaScript(script)) as? Bool == true {
+            pendingPhoto = nil
+        }
     }
 
     /// Memories caches local days and clears them on `nativex:db:updated` (src/native/days.ts),

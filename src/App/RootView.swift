@@ -13,6 +13,10 @@ struct RootView: View {
                 lock.sceneChanged(to: phase)
                 widgetsSceneChanged(to: phase)
             }
+            .onOpenURL { url in
+                guard let photo = WidgetLink.photo(from: url) else { return }
+                Task { await PageState.shared.openPhoto(dayid: photo.dayid, fileid: photo.fileid) }
+            }
             .alert("Cloudroll", isPresented: Binding(
                 get: { model.errorMessage != nil },
                 set: { if !$0 { model.errorMessage = nil } }

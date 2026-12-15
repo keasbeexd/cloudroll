@@ -123,4 +123,28 @@
     dispatchEvent(new PopStateEvent('popstate', { state: null }));
     return true;
   };
+
+  // Opens a photo in the viewer from the timeline tab (a widget was tapped). Memories opens
+  // the viewer for a `#v/<dayid>/<key>` fragment, the key being the file id.
+  window.__cloudrollOpenPhoto = (dayid, fileid) => {
+    const root = tabs.find((tab) => tab.href.endsWith('/'));
+    if (!root) return false;
+    const open = () => {
+      location.hash = `#v/${dayid}/${fileid}`;
+    };
+    if (location.pathname === root.href) {
+      open();
+      return true;
+    }
+    window.__cloudrollSelectTab(root.href);
+    const started = Date.now();
+    const wait = setInterval(() => {
+      const there = location.pathname === root.href;
+      if (there || Date.now() - started > 5000) {
+        clearInterval(wait);
+        if (there) setTimeout(open, 300);
+      }
+    }, 100);
+    return true;
+  };
 })();
