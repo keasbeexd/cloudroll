@@ -1,3 +1,5 @@
+<div align="center">
+
 # Cloudroll
 
 An iPhone app for [Memories](https://memories.gallery), the photo gallery app for Nextcloud. Not affiliated with Nextcloud GmbH or the Memories project.
@@ -13,6 +15,8 @@ Cloudroll is free and open source, with no ads and no tracking. It's supported b
 <img src="design/icons/default.svg" width="96" alt="The Cloudroll app icon: a cloud wound around a film reel">
 
 <img src="docs/screenshots/timeline.png" width="230" alt="Cloudroll on an iPhone: the photo timeline with Nextcloud and phone photos, and the Liquid Glass tab bar">
+
+</div>
 
 ## Status
 
