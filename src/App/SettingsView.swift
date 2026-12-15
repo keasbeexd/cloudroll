@@ -14,7 +14,8 @@ struct SettingsView: View {
     /// Memories' square grid setting; nil hides the row (no page loaded).
     @State private var squareThumbs: Bool?
     /// Whether the server has the optional Memories Power Tools app (0014).
-    @State private var hasPowerTools = false
+    /// Nil while the check runs.
+    @State private var hasPowerTools: Bool?
     @State private var showsPowerTools = false
 
     var body: some View {
@@ -57,15 +58,38 @@ struct SettingsView: View {
                     }
                 }
 
-                if hasPowerTools {
+                if model.current != nil {
                     Section {
-                        Button {
-                            showsPowerTools = true
-                        } label: {
-                            Label("Memories Power Tools", systemImage: "chart.bar.xaxis")
+                        if hasPowerTools == true {
+                            Button {
+                                showsPowerTools = true
+                            } label: {
+                                Label("Memories Power Tools", systemImage: "chart.bar.xaxis")
+                            }
+                        } else {
+                            // Not installed (or not known yet): the row leads to the project's page instead.
+                            Link(destination: ServerURL.powerToolsHomepage) {
+                                HStack {
+                                    Label("Memories Power Tools", systemImage: "chart.bar.xaxis")
+                                        .foregroundStyle(.primary)
+                                    Spacer()
+                                    if hasPowerTools == nil {
+                                        ProgressView()
+                                    } else {
+                                        Image(systemName: "arrow.up.right")
+                                            .font(.footnote)
+                                            .foregroundStyle(.secondary)
+                                    }
+                                }
+                            }
+                            .disabled(hasPowerTools == nil)
                         }
                     } footer: {
-                        Text("An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos, and appears here because it's installed on your server.")
+                        if hasPowerTools == true {
+                            Text("An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos.")
+                        } else {
+                            Text("An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos. It isn't installed on your server: this opens its page on GitHub, which explains how to install it.")
+                        }
                     }
                 }
 

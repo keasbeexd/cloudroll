@@ -107,7 +107,7 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] Square Thumbnails switch in Settings: Memories' own Square grid mode (a per-device setting in browser storage), easier to find; asked for by a beta tester
 - [x] Language row in Settings: shows Cloudroll's language, opens iOS's per-app language page, and says Memories follows Nextcloud's language
 - [x] Self-signed certificates: shows the fingerprint and asks once whether to trust it, then accepts that certificate for that server only; App Transport Security off for it ([0012](decisions/0012-self-signed-certificates.md)). Asked for by a user
-- [ ] Try self-signed sign-in on a device: the dev server without its root profile installed, both a first sign-in and a changed certificate
+- [x] Try self-signed sign-in on a device: confirmed working by the maintainer on 2026-12-14
 - [ ] More languages with contributors through a translation platform (e.g. Weblate's free hosting for open source)
 - [x] Review notes kept in `docs/app-store/review-notes.txt` and written by the App Store release workflow, including the ATS justification ([0012](decisions/0012-self-signed-certificates.md#app-review))
 - [x] Bug fixes from GitHub issues: "This iPhone only" showed server photos on days that also have phone photos (#22); the viewer showed a square crop of Nextcloud photos before the full image (#20); VP9 and other codecs AVPlayer can't play go through Memories' HLS transcoding (#14)
@@ -120,7 +120,7 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [x] "On this day" and random photo widgets, small to large, plus a Lock Screen size
 - [x] Thumbnails cached on disk by the app for the widgets, refreshed on open, on leaving, on account changes and by a background task
 - [ ] Try on a device: signed build in TestFlight (App Group created by cloud signing?), background refresh, lock on and off, account switch, a server with a self-signed certificate
-- [x] Tapping a widget opens that photo in the viewer: `cloudroll://photo/<dayid>/<fileid>` (`WidgetLink`) sets Memories' `#v/<dayid>/<fileid>` fragment from the timeline tab. Written on 2026-12-14, not yet seen on a device
+- [x] Tapping a widget opens that photo in the viewer: `cloudroll://photo/<dayid>/<fileid>` (`WidgetLink`) sets Memories' `#v/<dayid>/<fileid>` fragment from the timeline tab. Confirmed on a device on 2026-12-14
 - [ ] Choose which account a widget shows, once more than the open one matters
 - [x] Settings link to [Memories Power Tools](https://github.com/km-coded/memories_power_tools) (statistics about cameras and lenses, a separate optional Nextcloud app by another developer), shown only when the server has it, in a web view that leaves other links to the browser ([0014](decisions/0014-power-tools.md)). Asked for in #33
 - [ ] Client certificates (mTLS): add a `.p12` per server, presented when the server asks for one ([0015](decisions/0015-client-certificates.md)). Store, challenge handling and the add/remove UI (sign-in screen and Settings) written; waiting for a compile on CI and a device test against a server that enforces mTLS. Asked for in #35

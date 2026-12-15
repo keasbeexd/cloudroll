@@ -561,46 +561,6 @@
         }
       }
     },
-    "An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos, and appears here because it's installed on your server.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine optionale Nextcloud-App eines anderen Entwicklers, die nicht zu Cloudroll gehört. Sie zeigt Statistiken zu Kameras, Objektiven und Belichtung deiner Fotos und erscheint hier, weil sie auf deinem Server installiert ist."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Une app Nextcloud facultative, d’un autre développeur, qui ne fait pas partie de Cloudroll. Elle affiche des statistiques sur les appareils photo, les objectifs et l’exposition de vos photos, et apparaît ici parce qu’elle est installée sur votre serveur."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una app opcional de Nextcloud de otro desarrollador, que no forma parte de Cloudroll. Muestra estadísticas de cámaras, objetivos y exposición de tus fotos, y aparece aquí porque está instalada en tu servidor."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Um app opcional do Nextcloud de outro desenvolvedor, que não faz parte do Cloudroll. Mostra estatísticas de câmeras, lentes e exposição das suas fotos e aparece aqui porque está instalado no seu servidor."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un’app Nextcloud facoltativa di un altro sviluppatore, che non fa parte di Cloudroll. Mostra statistiche su fotocamere, obiettivi ed esposizione delle tue foto e compare qui perché è installata sul tuo server."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Een optionele Nextcloud-app van een andere ontwikkelaar, die geen deel uitmaakt van Cloudroll. Die toont statistieken over camera’s, lenzen en belichting van je foto’s en staat hier omdat die op je server is geïnstalleerd."
-          }
-        }
-      }
-    },
     "Aperture": {
       "localizations": {
         "de": {
@@ -9037,6 +8997,86 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dit is geen certificaatbestand dat Cloudroll kan lezen."
+          }
+        }
+      }
+    },
+    "An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine optionale Nextcloud-App eines anderen Entwicklers, die nicht zu Cloudroll gehört. Sie zeigt Statistiken zu Kameras, Objektiven und Belichtung deiner Fotos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une app Nextcloud facultative, d’un autre développeur, qui ne fait pas partie de Cloudroll. Elle affiche des statistiques sur les appareils photo, les objectifs et l’exposition de vos photos."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una app opcional de Nextcloud de otro desarrollador, que no forma parte de Cloudroll. Muestra estadísticas de cámaras, objetivos y exposición de tus fotos."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um app opcional do Nextcloud de outro desenvolvedor, que não faz parte do Cloudroll. Mostra estatísticas de câmeras, lentes e exposição das suas fotos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un’app Nextcloud facoltativa di un altro sviluppatore, che non fa parte di Cloudroll. Mostra statistiche su fotocamere, obiettivi ed esposizione delle tue foto."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een optionele Nextcloud-app van een andere ontwikkelaar, die geen deel uitmaakt van Cloudroll. Die toont statistieken over camera’s, lenzen en belichting van je foto’s."
+          }
+        }
+      }
+    },
+    "An optional Nextcloud app from another developer, not part of Cloudroll. It shows camera, lens and exposure statistics for your photos. It isn't installed on your server: this opens its page on GitHub, which explains how to install it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine optionale Nextcloud-App eines anderen Entwicklers, die nicht zu Cloudroll gehört. Sie zeigt Statistiken zu Kameras, Objektiven und Belichtung deiner Fotos. Sie ist auf deinem Server nicht installiert: Das öffnet ihre Seite auf GitHub, die erklärt, wie man sie installiert."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une app Nextcloud facultative, d’un autre développeur, qui ne fait pas partie de Cloudroll. Elle affiche des statistiques sur les appareils photo, les objectifs et l’exposition de vos photos. Elle n’est pas installée sur votre serveur : cela ouvre sa page sur GitHub, qui explique comment l’installer."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una app opcional de Nextcloud de otro desarrollador, que no forma parte de Cloudroll. Muestra estadísticas de cámaras, objetivos y exposición de tus fotos. No está instalada en tu servidor: esto abre su página en GitHub, que explica cómo instalarla."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um app opcional do Nextcloud de outro desenvolvedor, que não faz parte do Cloudroll. Mostra estatísticas de câmeras, lentes e exposição das suas fotos. Ele não está instalado no seu servidor: isto abre a página dele no GitHub, que explica como instalar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un’app Nextcloud facoltativa di un altro sviluppatore, che non fa parte di Cloudroll. Mostra statistiche su fotocamere, obiettivi ed esposizione delle tue foto. Non è installata sul tuo server: questo apre la sua pagina su GitHub, che spiega come installarla."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een optionele Nextcloud-app van een andere ontwikkelaar, die geen deel uitmaakt van Cloudroll. Die toont statistieken over camera’s, lenzen en belichting van je foto’s. Die is niet op je server geïnstalleerd: dit opent de pagina op GitHub, waar staat hoe je de app installeert."
           }
         }
       }

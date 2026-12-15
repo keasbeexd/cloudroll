@@ -53,3 +53,8 @@ extension ServerURL {
         }
     }
 }
+
+extension ServerURL {
+    /// Where Power Tools is explained and downloaded, for servers that don't have it.
+    static let powerToolsHomepage = URL(string: "https://github.com/km-coded/memories_power_tools")!
+}

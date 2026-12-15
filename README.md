@@ -18,7 +18,7 @@ With Memories 9+ Cloudroll wraps Memories in native iOS controls:
 - Servers with a self-signed certificate: Cloudroll shows its fingerprint and asks once whether to trust it ([0012](docs/decisions/0012-self-signed-certificates.md))
 - Servers that require a client certificate (mTLS): add a .p12 file per server on the sign-in screen or in Settings ([0015](docs/decisions/0015-client-certificates.md))
 
-Cloudroll also works with [Memories Power Tools](https://github.com/km-coded/memories_power_tools), an optional Nextcloud app by another developer that shows camera and lens statistics. If your server has it, Settings gets a link that opens its page ([0014](docs/decisions/0014-power-tools.md)). Cloudroll doesn't need it.
+Cloudroll also works with [Memories Power Tools](https://github.com/km-coded/memories_power_tools), an optional Nextcloud app by another developer that shows camera and lens statistics. Settings has a row for it: if your server has it, the row opens its page; if not, it opens the project's GitHub page ([0014](docs/decisions/0014-power-tools.md)). Cloudroll doesn't need it.
 
 With older Memories versions it shows Memories' own web interface. See the [roadmap](docs/roadmap.md) and [design decisions](docs/decisions).
 
