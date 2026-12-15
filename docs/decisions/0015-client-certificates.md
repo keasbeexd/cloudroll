@@ -24,3 +24,11 @@ Status: written, not yet tested on a device or against a server that enforces mT
 
 - Whether a server that sends a client certificate request only on some paths (for example only for the web UI) behaves with a certificate stored per host. Needs a real server to test.
 - Whether the issuing CA's intermediate must be sent. Start with the leaf only and see what a real setup needs.
+
+## Security notes (audit 2026-12-14)
+
+- The certificate is offered only to the server it was added for: `ServerTrust.handle` looks it up by the challenge's own host and port, so a redirect or a link to another host gets none. The credential is not persisted by URLCredentialStorage, so removing the certificate takes effect at once.
+- The identity is stored `AfterFirstUnlockThisDeviceOnly`: not in backups, not on a new device. The `.p12` password is used once and cleared; the file itself stays wherever the user keeps it (Files, iCloud), which is outside Cloudroll's control.
+- Removing a server's certificate deletes the identity from the Keychain unless another server uses the same certificate (compared by certificate, not by reference bytes).
+- The `cloudroll://photo/<dayid>/<fileid>` link used by widgets accepts only whole numbers and only sets a route in Memories' own page; any app or web page can open it, but the server still decides whether the account may see that photo. Covered by `WidgetLinkTests`.
+- Not checked yet: expiry of the added certificate (a failed handshake just shows the usual connection error).

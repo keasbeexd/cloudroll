@@ -64,7 +64,11 @@ final class ClientIdentities: @unchecked Sendable {
         SecItemDelete(Self.itemQuery(host) as CFDictionary)
         lock.withLock { cache[host] = nil }
         guard let reference else { return }
-        let stillUsed = Self.allReferences().contains { $0 == reference }
+        // Two persistent references to one item needn't be equal bytes, so compare the certificates.
+        let gone = Self.load(reference).flatMap(Self.certificateData)
+        let stillUsed = gone != nil && Self.allReferences().contains { other in
+            Self.load(other).flatMap(Self.certificateData) == gone
+        }
         if !stillUsed {
             SecItemDelete([
                 kSecClass as String: kSecClassIdentity,
@@ -75,7 +79,8 @@ final class ClientIdentities: @unchecked Sendable {
 
     /// The URLCredential to answer a client certificate challenge with.
     func credential(for host: String) -> URLCredential? {
-        identity(for: host).map { URLCredential(identity: $0, certificates: nil, persistence: .forSession) }
+        // No persistence: URLCredentialStorage would keep using it after the user removed it.
+        identity(for: host).map { URLCredential(identity: $0, certificates: nil, persistence: .none) }
     }
 
     // MARK: Keychain
@@ -96,6 +101,12 @@ final class ClientIdentities: @unchecked Sendable {
         }
         guard status == errSecSuccess, let reference = result as? Data else { throw ImportError.keychain(status) }
         return reference
+    }
+
+    private static func certificateData(_ identity: SecIdentity) -> Data? {
+        var certificate: SecCertificate?
+        guard SecIdentityCopyCertificate(identity, &certificate) == errSecSuccess, let certificate else { return nil }
+        return SecCertificateCopyData(certificate) as Data
     }
 
     private static func load(_ reference: Data) -> SecIdentity? {
