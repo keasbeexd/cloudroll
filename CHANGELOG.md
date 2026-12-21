@@ -2,7 +2,7 @@
 
 Cloudroll updates come through the [App Store](https://apps.apple.com/us/app/cloudroll-for-memories/id6834525872). The [roadmap](docs/roadmap.md) has the full list of what each version holds and the [design decisions](docs/decisions) say why.
 
-## 1.4 (TestFlight beta)
+## 1.4 (in App Review)
 
 - Widgets: "On this day" and random photo, small to large, plus a Lock Screen size ([0013](docs/decisions/0013-widgets.md)). Tapping a widget opens the photo.
 - Servers that require a client certificate (mTLS): add a .p12 file per server ([0015](docs/decisions/0015-client-certificates.md)).
