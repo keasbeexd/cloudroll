@@ -81,7 +81,7 @@ nextcloud,memories,photos,gallery,self-hosted,photo backup,live photos,timeline,
 
 Cloudroll now runs on iPad and fills both screens on iPhone Duo. Alternate app icons work on iPad too. And if you're enjoying Cloudroll, there's a new Rate Cloudroll option in Settings.
 
-From 1.2: in `locales/*.json` (`whatsNew`), in every language. The files hold the What's New of the next version to submit (1.3 now).
+From 1.2: in `locales/*.json` (`whatsNew`), in every language. The files hold the What's New of the next version to submit (1.4 now).
 
 ## App Privacy
 
