@@ -126,12 +126,18 @@ The listing is in 174 countries, and many Nextcloud users are in Germany and Fra
 - [ ] Client certificates (mTLS): add a `.p12` per server, presented when the server asks for one ([0015](decisions/0015-client-certificates.md)). Store, challenge handling and the add/remove UI (sign-in screen and Settings) written; waiting for a compile on CI and a device test against a server that enforces mTLS. Asked for in #35
 - [ ] Try on a device with a server that has Power Tools: without it the row opens GitHub; with it the page signs in and loads, charts and the photo grid work, links to Memories and Files open in the browser, closing the sheet and reopening it works
 
-### 1.5: Backup
+- [x] Submitted to App Review by the App Store release workflow (build 202612151346)
+
+### 1.5: Share extension
+
+- [ ] "Upload to Nextcloud" from Photos and other apps (decision [0016](decisions/0016-share-extension.md))
+
+### 1.6: Backup
 
 The biggest feature, and the one that can lose or duplicate photos if it's wrong, so it goes to the beta group for longer than one week.
 
 - [ ] Camera roll backup to Nextcloud in the background (background URLSession, `BGProcessingTask`), never overwriting, into the timeline folder
-- [ ] Share extension: "Upload to Nextcloud" from Photos and other apps
+- [ ] Sync status on phone photos (already on Nextcloud or not) and a "Not on Nextcloud" timeline filter; asked for in #22
 
 ### Later
 
@@ -139,7 +145,6 @@ The biggest feature, and the one that can lose or duplicate photos if it's wrong
 - [ ] Offline albums served by the local server
 - [ ] Shortcuts and Siri actions
 - [ ] AirPlay and slideshows
-- [ ] Sync status on phone photos (already on Nextcloud or not) and a "Not on Nextcloud" timeline filter; asked for in #22
 
 ### Decided against
 
